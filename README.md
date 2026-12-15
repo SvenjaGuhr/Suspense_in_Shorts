@@ -32,10 +32,7 @@ Two research questions organize the work:
    annotations from different theories are compared?
 2. **Theory vs. intrinsic concept.** Can a large language model system be prompted
    to follow a specified theory of suspense, or does it fall back on its own
-   pretrained, everyday notion? This comparison uses headless runs of
-   [SuspenseLens](https://github.com/SvenjaGuhr/SuspenseLens) with five open-weight
-   models; the model annotations, scripts, and results are part of this repository
-   (see [Model annotation and evaluation](#model-annotation-and-evaluation-jcls-paper)).
+   pretrained, everyday notion? This comparison runs the annotation procedure of [SuspenseLens](https://github.com/SvenjaGuhr/SuspenseLens) as a script on a GPU server, with the same prompts and settings as the browser tool, for five open-weight models; the model annotations, scripts, and results are part of this repository (see [Model annotation and evaluation](#model-annotation-and-evaluation-jcls-paper)).
 
 ---
 

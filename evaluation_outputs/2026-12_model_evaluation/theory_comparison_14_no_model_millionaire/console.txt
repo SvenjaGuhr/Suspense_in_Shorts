@@ -1,0 +1,227 @@
+mode: Spearman's ρ
+models and runs: {'Gemma 4 31B': ['r1', 'r2', 'r3'], 'Mistral Small 3.2 24B': ['r1', 'r2', 'r3'], 'OLMo 3.1 32B': ['r1', 'r2', 'r3'], 'Qwen3.8 27B': ['r1', 'r2', 'r3'], 'Qwen3 4B': ['r1', 'r2', 'r3']}
+14 stories
+Anderson_Hippogriff: done
+Boogher_Unknown_Warrior: done
+Chesterton_The_Salad: done
+Christie_Missing_Will: done
+De_Ford_Oh_Rats: done
+Doyle_The_Contest: done
+Gaskell_The_old_nurses: done
+Hemingway_The_killers: done
+Marks_Wedding_Day: done
+Munro_Defensive_Diamond: done
+Nesbit_The_Semi-detached: done
+Wells_Diamond_Maker: done
+Wharton_Miss_Mary: done
+Wilde_Devoted_Friend: done
+
+A  Human annotator pairs (Spearman's ρ): diagonal = same theory, off-diagonal = different theories
+      T1    T2    T3    T4
+T1  0.29  0.10  0.19  0.30
+T2  0.10  0.18  0.10  0.12
+T3  0.19  0.10  0.18  0.25
+T4  0.30  0.12  0.25  0.37
+
+   Within minus between, per story (positive = higher agreement within the theory):
+theory versus  mean_diff  ci_low  ci_high  n_stories  positive  p_wilcoxon  p_holm
+    T1     T2      0.179   0.116    0.240         13        12       0.001   0.004
+    T1     T3      0.102   0.057    0.147         14        12       0.002   0.004
+    T1     T4     -0.012  -0.047    0.027         14         5       0.502   0.502
+    T2     T1      0.081   0.002    0.172         13        10       0.191   0.293
+    T2     T3      0.082   0.013    0.156         13         9       0.068   0.204
+    T2     T4      0.061  -0.013    0.136         13         8       0.146   0.293
+    T3     T1     -0.004  -0.063    0.062         14         6       0.855   0.855
+    T3     T2      0.095   0.037    0.156         13         9       0.021   0.064
+    T3     T4     -0.066  -0.111   -0.016         14         3       0.025   0.064
+    T4     T1      0.071   0.014    0.134         14        10       0.049   0.049
+    T4     T2      0.242   0.171    0.312         13        12       0.000   0.001
+    T4     T3      0.123   0.069    0.175         14        11       0.002   0.005
+
+B  Gold standards across theories: raw (upper) and corrected for gold reliability (lower; clipped to [-1, 1], empty if a gold reliability < MIN_RELIABILITY)
+      T1    T2    T3    T4
+T1   NaN  0.08  0.29  0.41
+T2  0.15   NaN  0.04  0.13
+T3  0.53  0.09   NaN  0.34
+T4  0.60  0.21  0.59   NaN
+   gold reliability (Spearman-Brown): {'T1': 0.64, 'T2': 0.49, 'T3': 0.47, 'T4': 0.71}
+
+C  Model output under theory (rows) vs. gold of theory (columns)
+
+   Gemma 4 31B
+      T1    T2    T3    T4
+T1  0.40  0.12  0.28  0.43
+T2  0.22  0.15  0.17  0.23
+T3  0.22  0.13  0.17  0.28
+T4  0.40  0.13  0.29  0.47
+
+   Mistral Small 3.2 24B
+      T1    T2    T3    T4
+T1  0.34  0.08  0.31  0.42
+T2  0.26  0.11  0.19  0.31
+T3  0.29  0.13  0.22  0.31
+T4  0.35  0.06  0.31  0.44
+
+   OLMo 3.1 32B
+      T1    T2    T3    T4
+T1  0.30  0.09  0.24  0.36
+T2  0.24  0.11  0.20  0.35
+T3  0.25  0.10  0.21  0.33
+T4  0.32  0.11  0.27  0.39
+
+   Qwen3.8 27B
+      T1    T2    T3    T4
+T1  0.41  0.08  0.30  0.46
+T2  0.29  0.09  0.17  0.30
+T3  0.26  0.10  0.16  0.32
+T4  0.44  0.11  0.30  0.50
+
+   Qwen3 4B
+      T1    T2    T3    T4
+T1  0.28  0.13  0.21  0.29
+T2  0.20  0.06  0.10  0.30
+T3  0.26  0.05  0.13  0.25
+T4  0.28  0.09  0.22  0.32
+
+   Fidelity contrast: agreement with own-theory gold minus agreement with T4 gold (Holm per theory)
+               source theory  mean_diff  ci_low  ci_high  n_stories  positive  p_wilcoxon  p_holm
+          Gemma 4 31B     T1     -0.040  -0.124    0.055         11         3       0.240   0.615
+          Gemma 4 31B     T2     -0.108  -0.281    0.040          7         4       0.688   0.719
+          Gemma 4 31B     T3     -0.077  -0.152   -0.001         11         4       0.147   0.147
+Mistral Small 3.2 24B     T1     -0.070  -0.149    0.005         11         3       0.123   0.615
+Mistral Small 3.2 24B     T2     -0.193  -0.308   -0.080          7         0       0.016   0.094
+Mistral Small 3.2 24B     T3     -0.095  -0.178   -0.015         11         3       0.067   0.135
+         OLMo 3.1 32B     T1     -0.073  -0.152    0.003         11         3       0.123   0.615
+         OLMo 3.1 32B     T2     -0.230  -0.297   -0.155          7         0       0.016   0.094
+         OLMo 3.1 32B     T3     -0.103  -0.174   -0.032         11         2       0.032   0.133
+          Qwen3.8 27B     T1     -0.061  -0.145    0.030         11         2       0.102   0.609
+          Qwen3.8 27B     T2     -0.214  -0.363   -0.073          7         1       0.047   0.141
+          Qwen3.8 27B     T3     -0.149  -0.233   -0.070         11         1       0.010   0.059
+             Qwen3 4B     T1     -0.038  -0.082   -0.002         11         4       0.123   0.615
+             Qwen3 4B     T2     -0.254  -0.364   -0.161          7         0       0.016   0.094
+             Qwen3 4B     T3     -0.117  -0.217   -0.025         11         3       0.042   0.133
+     Human annotators     T1      0.033  -0.025    0.100         11         6       0.638   0.638
+     Human annotators     T2      0.065  -0.078    0.206          9         5       0.359   0.719
+     Human annotators     T3     -0.072  -0.117   -0.029         13         3       0.027   0.133
+
+   Model contrast minus human contrast, per story (negative = model less theory-faithful; Holm over models)
+                model theory  mean_diff  ci_low  ci_high  n_stories  positive  p_wilcoxon  p_holm
+          Gemma 4 31B     T1     -0.073  -0.188    0.030         11         3       0.278   0.442
+          Gemma 4 31B     T2     -0.244  -0.402   -0.090          7         1       0.031   0.078
+          Gemma 4 31B     T3     -0.015  -0.118    0.079         11         5       0.898   1.000
+Mistral Small 3.2 24B     T1     -0.103  -0.201   -0.015         11         2       0.083   0.415
+Mistral Small 3.2 24B     T2     -0.329  -0.485   -0.182          7         0       0.016   0.078
+Mistral Small 3.2 24B     T3     -0.033  -0.146    0.066         11         4       0.765   1.000
+         OLMo 3.1 32B     T1     -0.106  -0.216   -0.016         11         3       0.083   0.415
+         OLMo 3.1 32B     T2     -0.366  -0.505   -0.213          7         0       0.016   0.078
+         OLMo 3.1 32B     T3     -0.041  -0.136    0.039         11         4       0.413   1.000
+          Qwen3.8 27B     T1     -0.094  -0.200   -0.002         11         3       0.175   0.442
+          Qwen3.8 27B     T2     -0.350  -0.508   -0.189          7         0       0.016   0.078
+          Qwen3.8 27B     T3     -0.087  -0.194    0.012         11         4       0.278   1.000
+             Qwen3 4B     T1     -0.071  -0.166   -0.002         11         3       0.147   0.442
+             Qwen3 4B     T2     -0.391  -0.549   -0.228          7         0       0.016   0.078
+             Qwen3 4B     T3     -0.055  -0.163    0.043         11         5       0.638   1.000
+
+D  Model output across theories (same model), compare with B
+
+   Gemma 4 31B
+      T1    T2    T3    T4
+T1   NaN  0.31  0.56  0.89
+T2  0.31   NaN  0.32  0.30
+T3  0.56  0.32   NaN  0.56
+T4  0.89  0.30  0.56   NaN
+
+   Mistral Small 3.2 24B
+      T1    T2    T3    T4
+T1   NaN  0.45  0.61  0.85
+T2  0.45   NaN  0.43  0.45
+T3  0.61  0.43   NaN  0.61
+T4  0.85  0.45  0.61   NaN
+
+   OLMo 3.1 32B
+      T1    T2    T3    T4
+T1   NaN  0.64  0.77  0.89
+T2  0.64   NaN  0.64  0.65
+T3  0.77  0.64   NaN  0.77
+T4  0.89  0.65  0.77   NaN
+
+   Qwen3.8 27B
+      T1    T2    T3    T4
+T1   NaN  0.47  0.62  0.90
+T2  0.47   NaN  0.42  0.46
+T3  0.62  0.42   NaN  0.61
+T4  0.90  0.46  0.61   NaN
+
+   Qwen3 4B
+      T1    T2    T3    T4
+T1   NaN  0.41  0.59  0.82
+T2  0.41   NaN  0.53  0.46
+T3  0.59  0.53   NaN  0.62
+T4  0.82  0.46  0.62   NaN
+
+E  Divergence from T4: per-story correlation of (model Tk - model T4) with (gold Tk - gold T4)
+   positive = the model moves away from its default in the same direction as the humans (Holm over models)
+                model theory  mean_rho  ci_low  ci_high  n_stories  positive  p_wilcoxon  p_holm
+          Gemma 4 31B     T1     0.054   0.018    0.086         14        10       0.013   0.054
+          Gemma 4 31B     T2     0.256   0.179    0.334         14        13       0.000   0.001
+          Gemma 4 31B     T3     0.130   0.049    0.230         14        11       0.013   0.067
+Mistral Small 3.2 24B     T1     0.036  -0.025    0.089         14         9       0.173   0.345
+Mistral Small 3.2 24B     T2     0.156   0.063    0.239         14        11       0.013   0.040
+Mistral Small 3.2 24B     T3     0.038  -0.039    0.122         14         7       0.542   1.000
+         OLMo 3.1 32B     T1     0.041   0.013    0.071         14        11       0.020   0.061
+         OLMo 3.1 32B     T2     0.004  -0.037    0.048         14         6       0.761   0.761
+         OLMo 3.1 32B     T3     0.014  -0.024    0.049         14         8       0.583   1.000
+          Qwen3.8 27B     T1     0.043  -0.055    0.133         14         9       0.502   0.502
+          Qwen3.8 27B     T2     0.259   0.153    0.354         14        13       0.003   0.012
+          Qwen3.8 27B     T3     0.089  -0.022    0.220         14        10       0.173   0.690
+             Qwen3 4B     T1     0.063   0.027    0.102         14        11       0.005   0.026
+             Qwen3 4B     T2    -0.089  -0.148   -0.029         14         4       0.025   0.049
+             Qwen3 4B     T3    -0.036  -0.107    0.033         14         5       0.391   1.000
+
+F  Mean difference Tk - T4 by relative position in the story (deciles; + = Tk higher than T4)
+
+   T1 - T4
+source  Gold (humans)  Gemma 4 31B  Mistral Small 3.2 24B  OLMo 3.1 32B  Qwen3 4B  Qwen3.8 27B
+decile                                                                                        
+1                0.05        -0.05                  -0.01          0.23      0.58         0.08
+2               -0.01        -0.02                   0.06          0.25      0.52         0.13
+3                0.24         0.01                   0.02          0.27      0.44         0.14
+4                0.16         0.03                   0.05          0.32      0.32         0.05
+5                0.02        -0.00                  -0.07          0.23      0.37         0.06
+6                0.03         0.01                  -0.09          0.22      0.29         0.04
+7               -0.14         0.07                  -0.01          0.26      0.40         0.04
+8               -0.05         0.00                  -0.00          0.33      0.31         0.11
+9               -0.05         0.06                  -0.02          0.24      0.25         0.11
+10               0.29         0.02                  -0.09          0.26      0.44         0.07
+
+   T2 - T4
+source  Gold (humans)  Gemma 4 31B  Mistral Small 3.2 24B  OLMo 3.1 32B  Qwen3 4B  Qwen3.8 27B
+decile                                                                                        
+1               -0.21        -0.50                  -0.32         -0.31     -1.21        -0.25
+2               -0.19        -0.63                  -0.47         -0.19     -1.35        -0.47
+3               -0.16        -0.72                  -0.34         -0.06     -0.80        -0.54
+4               -0.31        -0.75                  -0.24          0.11     -0.36        -0.61
+5               -0.49        -1.04                  -0.37          0.18      0.10        -0.84
+6               -0.57        -0.93                  -0.38          0.03      0.17        -0.84
+7               -0.58        -0.84                  -0.42          0.12      0.47        -0.65
+8               -0.47        -0.60                  -0.53          0.10      0.19        -0.41
+9               -0.56        -0.69                  -0.27         -0.05      0.76        -0.53
+10              -0.51        -0.45                  -0.59         -0.47      0.33        -0.18
+
+   T3 - T4
+source  Gold (humans)  Gemma 4 31B  Mistral Small 3.2 24B  OLMo 3.1 32B  Qwen3 4B  Qwen3.8 27B
+decile                                                                                        
+1               -0.02         0.06                  -0.27          0.13     -0.91         0.10
+2               -0.10         0.15                  -0.13          0.28     -0.95         0.04
+3               -0.02         0.02                  -0.14          0.41     -0.54        -0.11
+4               -0.12         0.10                  -0.04          0.34     -0.47        -0.14
+5               -0.24        -0.02                  -0.16          0.34     -0.27        -0.21
+6               -0.40        -0.12                  -0.15          0.34     -0.35        -0.36
+7               -0.34         0.06                  -0.15          0.48     -0.23        -0.12
+8               -0.39         0.38                  -0.19          0.43     -0.33         0.23
+9               -0.41         0.25                  -0.01          0.41     -0.14         0.40
+10              -0.39        -0.31                   0.59          0.30      0.69         0.22
+
+   1202 sentences where gold Tk and gold T4 differ by 2 or more levels: F_divergent_sentences_ordinal.csv
+
+written to theory_comparison_14_no_model_millionaire

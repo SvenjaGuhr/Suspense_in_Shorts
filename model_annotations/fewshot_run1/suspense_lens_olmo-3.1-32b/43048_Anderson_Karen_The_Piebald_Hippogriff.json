@@ -1,0 +1,4972 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Karen Anderson, The Piebald Hippogriff | exported 2026-12-06T04:48:35.182Z | T1: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-06T04:48:31.522Z, 134/134 sentences ; T2: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-05T00:23:06.056Z, 134/134 sentences ; T3: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-06T04:48:35.182Z, 134/134 sentences ; T4: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-05T00:32:03.198Z, 134/134 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-06T04:48:35.183Z",
+  "author": "Karen Anderson",
+  "title": "The Piebald Hippogriff",
+  "runs": {
+    "t1": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-06T04:48:21.137Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1241",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-05T00:14:49.763Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-05T00:19:02.265Z",
+        "sentences_total": 134,
+        "sentences_annotated": 130,
+        "sentences_without_answer": [
+          104,
+          125,
+          127,
+          131
+        ],
+        "requests": 45,
+        "seconds_per_request": 5.61
+      },
+      "status": "completed",
+      "finished": "2026-12-06T04:48:31.522Z",
+      "sentences_total": 134,
+      "sentences_annotated": 134,
+      "sentences_without_answer": [],
+      "requests": 4,
+      "seconds_per_request": 2.59
+    },
+    "t2": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-05T00:19:02.269Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-05T00:23:06.056Z",
+      "sentences_total": 134,
+      "sentences_annotated": 134,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 5.41
+    },
+    "t3": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-06T04:48:31.527Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1241",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-05T00:23:06.060Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-05T00:27:53.358Z",
+        "sentences_total": 134,
+        "sentences_annotated": 133,
+        "sentences_without_answer": [
+          41
+        ],
+        "requests": 45,
+        "seconds_per_request": 6.38
+      },
+      "status": "completed",
+      "finished": "2026-12-06T04:48:35.182Z",
+      "sentences_total": 134,
+      "sentences_annotated": 134,
+      "sentences_without_answer": [],
+      "requests": 1,
+      "seconds_per_request": 3.65
+    },
+    "t4": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-05T00:27:53.363Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-05T00:32:03.198Z",
+      "sentences_total": 134,
+      "sentences_annotated": 134,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 5.55
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "The Piebald Hippogriff"
+    },
+    {
+      "id": 1,
+      "text": "The edge of the world is fenced off stoutly enough, but the fence isn't\n\nmade that will stop a boy."
+    },
+    {
+      "id": 2,
+      "text": "Johnny tossed his pack and coil of rope over\n\nit and started climbing."
+    },
+    {
+      "id": 3,
+      "text": "The top three strands were barbed wire."
+    },
+    {
+      "id": 4,
+      "text": "He\n\ncaught his shirt as he went over, and had to stop for a moment to ease\n\nhimself off."
+    },
+    {
+      "id": 5,
+      "text": "Then he dropped lightly to the grass on the other side."
+    },
+    {
+      "id": 6,
+      "text": "The pack had landed in a clump of white clover."
+    },
+    {
+      "id": 7,
+      "text": "A cloud of disturbed\n\nbees hung above, and he snatched it away quickly lest they should notice\n\nthe honeycomb inside."
+    },
+    {
+      "id": 8,
+      "text": "For a minute he stood still, looking out over the edge."
+    },
+    {
+      "id": 9,
+      "text": "This was\n\ndifferent from looking through the fence, and when he moved it was\n\nslowly."
+    },
+    {
+      "id": 10,
+      "text": "He eased himself to the ground where a corner of rock rose clear\n\nof the thick larkspur and lay on his belly, the stone hard and cool\n\nunder his chin, and looked down."
+    },
+    {
+      "id": 11,
+      "text": "The granite cliff curved away out of sight, and he couldn't see if it\n\nhad a foot."
+    },
+    {
+      "id": 12,
+      "text": "He saw only endless blue, beyond, below, and on both sides."
+    },
+    {
+      "id": 13,
+      "text": "Clouds passed slowly."
+    },
+    {
+      "id": 14,
+      "text": "Directly beneath him there was a ledge covered with long grass where\n\nclusters of stars bloomed on tall, slender stalks."
+    },
+    {
+      "id": 15,
+      "text": "He uncoiled his rope and found a stout beech tree not too close to the\n\nedge."
+    },
+    {
+      "id": 16,
+      "text": "Doubling the rope around the bole, he tied one end around his\n\nwaist, slung the pack on his back, and belayed himself down the cliff."
+    },
+    {
+      "id": 17,
+      "text": "Pebbles clattered, saxifrage brushed his arms and tickled his ears; once\n\nhe groped for a hold with his face in a patch of rustling ferns."
+    },
+    {
+      "id": 18,
+      "text": "The climb was hard, but not too much."
+    },
+    {
+      "id": 19,
+      "text": "Less than half an hour later he\n\nwas stretched out on the grass with stars nodding about him."
+    },
+    {
+      "id": 20,
+      "text": "They had a\n\nsharp, gingery smell."
+    },
+    {
+      "id": 21,
+      "text": "He lay in the cool shadow of the world's edge for\n\na while, eating apples and honeycomb from his pack."
+    },
+    {
+      "id": 22,
+      "text": "When he was finished\n\nhe licked the honey off his fingers and threw the apple cores over,\n\nwatching them fall into the blue."
+    },
+    {
+      "id": 23,
+      "text": "Little islands floated along, rocking gently in air eddies."
+    },
+    {
+      "id": 24,
+      "text": "Sunlight\n\nflashed on glossy leaves of bushes growing there."
+    },
+    {
+      "id": 25,
+      "text": "When an island drifted\n\ninto the shadow of the cliff, the blossoming stars shone out."
+    },
+    {
+      "id": 26,
+      "text": "Beyond the\n\nshadows, deep in the light-filled gulf, he saw the hippogriffs at play."
+    },
+    {
+      "id": 27,
+      "text": "* * * * *\n\n\n\nThere were dozens of them, frisking and cavorting in the air."
+    },
+    {
+      "id": 28,
+      "text": "He gazed\n\nat them full of wonder."
+    },
+    {
+      "id": 29,
+      "text": "They pretended to fight, stooped at one another,\n\nsoared off in long spirals to stoop and soar and stoop again."
+    },
+    {
+      "id": 30,
+      "text": "One\n\nflashed by him, a golden palomino that shone like polished wood."
+    },
+    {
+      "id": 31,
+      "text": "The\n\nwind whistled in its wings."
+    },
+    {
+      "id": 32,
+      "text": "Away to the left, the cliff fell back in a wide crescent, and nearly\n\nopposite him a river tumbled over the edge."
+    },
+    {
+      "id": 33,
+      "text": "A pool on a ledge beneath\n\ncaught most of the water, and there were hippogriffs drinking."
+    },
+    {
+      "id": 34,
+      "text": "One side\n\nof the broad pool was notched."
+    },
+    {
+      "id": 35,
+      "text": "The overflow fell sheer in a white plume\n\nblown sideways by the wind."
+    },
+    {
+      "id": 36,
+      "text": "As the sun grew hotter, the hippogriffs began to settle and browse on\n\nthe islands that floated past."
+    },
+    {
+      "id": 37,
+      "text": "Not far below, he noticed, a dozen or so\n\nstood drowsily on an island that was floating through the cliff's shadow\n\ntoward his ledge."
+    },
+    {
+      "id": 38,
+      "text": "It would pass directly below him."
+    },
+    {
+      "id": 39,
+      "text": "With a sudden resolution, Johnny jerked his rope down from the tree\n\nabove and tied the end to a projecting knob on the cliff."
+    },
+    {
+      "id": 40,
+      "text": "Slinging on\n\nhis pack again, he slid over the edge and down the rope."
+    },
+    {
+      "id": 41,
+      "text": "The island was already passing."
+    },
+    {
+      "id": 42,
+      "text": "The end of the rope trailed through the\n\ngrass."
+    },
+    {
+      "id": 43,
+      "text": "He slithered down and cut a piece off his line."
+    },
+    {
+      "id": 44,
+      "text": "It was barely long enough after he had tied a noose in the end."
+    },
+    {
+      "id": 45,
+      "text": "He\n\nlooked around at the hippogriffs."
+    },
+    {
+      "id": 46,
+      "text": "They had shied away when he dropped\n\nonto the island, but now they stood still, watching him warily."
+    },
+    {
+      "id": 47,
+      "text": "Johnny started to take an apple out of his pack, then changed his mind\n\nand took a piece of honeycomb."
+    },
+    {
+      "id": 48,
+      "text": "He broke off one corner and tossed it\n\ntoward them."
+    },
+    {
+      "id": 49,
+      "text": "They fluttered their wings and backed off a few steps, then\n\nstood still again."
+    },
+    {
+      "id": 50,
+      "text": "Johnny sat down to wait."
+    },
+    {
+      "id": 51,
+      "text": "They were mostly chestnuts and blacks, and some\n\nhad white stockings."
+    },
+    {
+      "id": 52,
+      "text": "One was piebald."
+    },
+    {
+      "id": 53,
+      "text": "That was the one which, after a\n\nwhile, began edging closer to where the honeycomb had fallen."
+    },
+    {
+      "id": 54,
+      "text": "Johnny sat\n\nvery still."
+    },
+    {
+      "id": 55,
+      "text": "* * * * *\n\n\n\nThe piebald sniffed at the honeycomb, then jerked up its head to watch\n\nhim suspiciously."
+    },
+    {
+      "id": 56,
+      "text": "He didn't move."
+    },
+    {
+      "id": 57,
+      "text": "After a moment it took the honeycomb."
+    },
+    {
+      "id": 58,
+      "text": "When he threw another bit, the piebald hippogriff wheeled away, but\n\nreturned almost at once and ate it."
+    },
+    {
+      "id": 59,
+      "text": "Johnny tossed a third piece only a\n\nfew yards from where he was sitting."
+    },
+    {
+      "id": 60,
+      "text": "It was bigger than the others, and the hippogriff had to bite it in two."
+    },
+    {
+      "id": 61,
+      "text": "When the hippogriff bent its head to take the rest Johnny was on his\n\nfeet instantly, swinging his lariat."
+    },
+    {
+      "id": 62,
+      "text": "He dropped the noose over the\n\nhippogriff's head."
+    },
+    {
+      "id": 63,
+      "text": "For a moment the animal was too startled to do\n\nanything; then Johnny was on its back, clinging tight."
+    },
+    {
+      "id": 64,
+      "text": "The piebald hippogriff leaped into the air, and Johnny clamped his legs\n\nabout convulsed muscles."
+    },
+    {
+      "id": 65,
+      "text": "Pinions whipped against his knees and wind\n\nblasted his eyes."
+    },
+    {
+      "id": 66,
+      "text": "The world tilted; they were rushing downward."
+    },
+    {
+      "id": 67,
+      "text": "His\n\nknees pressed the sockets of the enormous wings."
+    },
+    {
+      "id": 68,
+      "text": "The distant ramparts of the world swung madly, and he seemed to fall\n\nupward, away from the sun that suddenly glared under the hippogriff's\n\ntalons."
+    },
+    {
+      "id": 69,
+      "text": "He forced his knees under the roots of the beating wings and dug\n\nheels into prickling hair."
+    },
+    {
+      "id": 70,
+      "text": "A sob caught his breath and he clenched his\n\nteeth."
+    },
+    {
+      "id": 71,
+      "text": "The universe righted itself about him for a moment and he pulled breath\n\ninto his lungs."
+    },
+    {
+      "id": 72,
+      "text": "Then they plunged again."
+    },
+    {
+      "id": 73,
+      "text": "Wind searched under his shirt."
+    },
+    {
+      "id": 74,
+      "text": "Once he looked down."
+    },
+    {
+      "id": 75,
+      "text": "After that he kept his eyes on the flutter of the\n\nfeather-mane."
+    },
+    {
+      "id": 76,
+      "text": "* * * * *\n\n\n\nA jolt sent him sliding backward."
+    },
+    {
+      "id": 77,
+      "text": "He clutched the rope with slippery\n\nfingers."
+    },
+    {
+      "id": 78,
+      "text": "The wings missed a beat and the hippogriff shook its head as\n\nthe rope momentarily checked its breath."
+    },
+    {
+      "id": 79,
+      "text": "It tried to fly straight up,\n\nlost way, and fell stiff-winged."
+    },
+    {
+      "id": 80,
+      "text": "The long muscles stretched under him as\n\nit arched its back, then bunched when it kicked straight out behind."
+    },
+    {
+      "id": 81,
+      "text": "The\n\nviolence loosened his knees and he trembled with fatigue, but he wound\n\nthe rope around his wrists and pressed his forehead against whitened\n\nknuckles."
+    },
+    {
+      "id": 82,
+      "text": "Another kick, and another."
+    },
+    {
+      "id": 83,
+      "text": "Johnny dragged at the rope."
+    },
+    {
+      "id": 84,
+      "text": "The tense wings flailed, caught air, and brought the hippogriff upright\n\nagain."
+    },
+    {
+      "id": 85,
+      "text": "The rope slackened and he heard huge gasps."
+    },
+    {
+      "id": 86,
+      "text": "Sunlight was hot on\n\nhim again and a drop of sweat crawled down his temple."
+    },
+    {
+      "id": 87,
+      "text": "It tickled."
+    },
+    {
+      "id": 88,
+      "text": "He\n\nloosened one hand to dab at the annoyance."
+    },
+    {
+      "id": 89,
+      "text": "A new twist sent him sliding\n\nand he grabbed the rope."
+    },
+    {
+      "id": 90,
+      "text": "The tickle continued until he nearly screamed."
+    },
+    {
+      "id": 91,
+      "text": "He no longer dared let go."
+    },
+    {
+      "id": 92,
+      "text": "Another tickle developed beside the first."
+    },
+    {
+      "id": 93,
+      "text": "He\n\nscrubbed his face against the coarse fibre of the rope; the relief was\n\nlike a world conquered."
+    },
+    {
+      "id": 94,
+      "text": "Then they glided in a steady spiral that carried them upward with\n\nscarcely a feather's motion."
+    },
+    {
+      "id": 95,
+      "text": "When the next plunge came Johnny was ready\n\nfor it and leaned back until the hippogriff arched its neck, trying to\n\nfree itself from the pressure on its windpipe."
+    },
+    {
+      "id": 96,
+      "text": "Half choked, it glided\n\nagain, and Johnny gave it breath."
+    },
+    {
+      "id": 97,
+      "text": "They landed on one of the little islands."
+    },
+    {
+      "id": 98,
+      "text": "The hippogriff drooped its\n\nhead and wings, trembling."
+    },
+    {
+      "id": 99,
+      "text": "He took another piece of honeycomb from his pack and tossed it to the\n\nground where the hippogriff could reach it easily."
+    },
+    {
+      "id": 100,
+      "text": "While it ate he\n\nstroked it and talked to it."
+    },
+    {
+      "id": 101,
+      "text": "When he dismounted the hippogriff took\n\nhoneycomb from his hand."
+    },
+    {
+      "id": 102,
+      "text": "He stroked its neck, breathing the sweet warm\n\nfeathery smell, and laughed aloud when it snuffled the back of his neck."
+    },
+    {
+      "id": 103,
+      "text": "Tying the rope into a sort of hackamore, he mounted again and rode the\n\nhippogriff to the pool below the thunder and cold spray of the\n\nwaterfall."
+    },
+    {
+      "id": 104,
+      "text": "He took care that it did not drink too much."
+    },
+    {
+      "id": 105,
+      "text": "When he ate some\n\napples for his lunch, the hippogriff ate the cores."
+    },
+    {
+      "id": 106,
+      "text": "Afterward he rode to one of the drifting islands and let his mount\n\ngraze."
+    },
+    {
+      "id": 107,
+      "text": "For a while he kept by its side, making much of it."
+    },
+    {
+      "id": 108,
+      "text": "With his\n\nfingers, he combed out the soft flowing plumes of its mane, and examined\n\nits hoofs and the sickle-like talons of the forelegs."
+    },
+    {
+      "id": 109,
+      "text": "He saw how the\n\nsmooth feathers on its forequarters became finer and finer until he\n\ncould scarcely see where the hair on the hindquarters began."
+    },
+    {
+      "id": 110,
+      "text": "Delicate\n\nfeathers covered its head."
+    },
+    {
+      "id": 111,
+      "text": "The island glided further and further away from the cliffs, and he\n\nwatched the waterfall dwindle away to a streak and disappear."
+    },
+    {
+      "id": 112,
+      "text": "After a\n\nwhile he fell asleep."
+    },
+    {
+      "id": 113,
+      "text": "* * * * *\n\n\n\nHe woke with a start, suddenly cold: the setting sun was below his\n\nisland."
+    },
+    {
+      "id": 114,
+      "text": "The feathery odor was still on his hands."
+    },
+    {
+      "id": 115,
+      "text": "He looked around for\n\nthe hippogriff and saw it sniffing at his pack."
+    },
+    {
+      "id": 116,
+      "text": "When it saw him move, it trotted up to him with an expectant air."
+    },
+    {
+      "id": 117,
+      "text": "He\n\nthrew his arms about the great flat-muscled neck and pressed his face\n\nagainst the warm feathers, with a faint sense of embarrassment at\n\nfeeling tears in his eyes."
+    },
+    {
+      "id": 118,
+      "text": "\"Good old Patch,\" he said, and got his pack."
+    },
+    {
+      "id": 119,
+      "text": "He shared the last piece of\n\nhoneycomb with his hippogriff and watched the sun sink still further."
+    },
+    {
+      "id": 120,
+      "text": "The clouds were turning red."
+    },
+    {
+      "id": 121,
+      "text": "\"Let's go see those clouds,\" Johnny said."
+    },
+    {
+      "id": 122,
+      "text": "He mounted the piebald\n\nhippogriff and they flew off, up through the golden air to the sunset\n\nclouds."
+    },
+    {
+      "id": 123,
+      "text": "There they stopped and Johnny dismounted on the highest cloud of\n\nall, stood there as it turned slowly gray, and looked into dimming\n\ndepths."
+    },
+    {
+      "id": 124,
+      "text": "When he turned to look at the world, he saw only a wide smudge\n\nof darkness spread in the distance."
+    },
+    {
+      "id": 125,
+      "text": "The cloud they were standing on turned silver."
+    },
+    {
+      "id": 126,
+      "text": "Johnny glanced up and saw\n\nthe moon, a crescent shore far above."
+    },
+    {
+      "id": 127,
+      "text": "He ate an apple and gave one to his hippogriff."
+    },
+    {
+      "id": 128,
+      "text": "While he chewed he gazed\n\nback at the world."
+    },
+    {
+      "id": 129,
+      "text": "When he finished his apple, he was about to toss the\n\ncore to the hippogriff, but stopped himself and carefully took out the\n\nseeds first."
+    },
+    {
+      "id": 130,
+      "text": "With the seeds in his pocket, he mounted again."
+    },
+    {
+      "id": 131,
+      "text": "He took a deep breath."
+    },
+    {
+      "id": 132,
+      "text": "\"Come on, Patch,\" he said."
+    },
+    {
+      "id": 133,
+      "text": "\"Let's homestead the\n\nmoon.\""
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Fence's limitation unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows Johnny will climb fence"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Climbing forbidden fence"
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowing — climbing hints at adventure"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Risk of being caught"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Barbed wire hints at danger"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Barbed wire suggests danger ahead"
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hidden honeycomb — bees may discover it"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Cloud of bees threatens discovery"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Standing at edge — unknown dangers ahead"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Danger below unknown"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Uncertainty of the unknown"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Standing at edge, uncertain danger"
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Unknown view below cliff"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Uncertainty of unknown view"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Looking over the edge"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertain danger on ledge"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows danger ahead"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Uncertain footing below"
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foot of cliff unseen"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foot of cliff unknown"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — missing foot suggests peril"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "No visible footpath ahead"
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Unclear depth below"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows danger below; cannot warn Johnny"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows the clouds' significance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertainty about what lies below"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Cloud movement hints at change"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — clouds' movement hints at change"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Slow passage of clouds builds atmosphere"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Hidden ledge presence"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing of safe landing spot"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — mysterious ledge below"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious glowing plants hint at danger"
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Uncertain climb outcome"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows journey is perilous"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Rope preparation before cliff descent"
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dangerous descent unknown result"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader anticipates danger below"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Descending dangerous cliff edge"
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Obstructed path increases risk"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Pathetic fallacy — ferns and darkness evoke unease"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Blind reach into unknown ferns"
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Uncertain consequences of exposure"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows journey is not yet over"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Waiting at the edge"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Falling objects into unknown depths"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader anticipates danger below but sees Johnny's calm"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Throwing cores into void"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Floating islands — mysterious, unexplained"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Atmosphere — islands suggest otherworldliness"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Floating islands appear"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown ledge environment"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows there are wonders ahead"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious stars and shadows"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader anticipates significance of stars"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Stars shine unexpectedly"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriffs appear unexpectedly"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — hippogriffs hint at Johnny's future companion"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriffs appear unexpectedly"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain creatures' behavior"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows hippogriffs are harmless from ending"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriffs cavorting in air"
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Boy's reaction unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows these are friendly creatures"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unpredictable aerial combat"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader anticipates later flight and playfulness"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriffs pretend to fight"
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown hippogriff behavior"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Golden hippogriff approaches"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows Johnny will interact with hippogriffs later"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriff flies close by"
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Wind hints at danger"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Atmospheric tension"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Whistling wings overhead"
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "River location uncertain"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "River hints at danger below"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — river over edge hints at danger, reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "River at cliff edge"
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "unknown hippogriff behavior"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dangerous waterfall foreshadowed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — water below hints at danger"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriffs drinking nearby"
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows the significance of ledges"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "uncertain danger below"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "White plume hints at peril"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy — wind and water foreshadow instability"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Water falls dangerously close"
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriffs settle — uncertainty about next action"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Island approaching danger unknowingly"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — impending event"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriffs settling near ledge"
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Drowsy group approaching — potential threat unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader foresees island's path"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "hippogriffs",
+          "element": "Dramatic irony — reader knows danger below"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Island approaching under him"
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Island path under protagonist — outcome unclear"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Island will pass under Johnny"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Proximity to danger"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Danger of being discovered"
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Sliding down rope toward unknown"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Island approaching danger zone"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows danger below"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Sliding down rope toward hippogriffs"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Approaching floating island uncertainly"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Descending toward hippogriffs"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Foreshadowing — descent toward danger"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Approaching unknown ledge below"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Island's motion raises uncertainty"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Island moving away from safety"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Island moving away from him"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows hippogriffs will gather below, Johnny does not"
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Rope end trails through grass — uncertainty of his plan's success"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Rope end exposed; danger imminent"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows danger below"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Rope end trailing dangerously"
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Cutting line — risk of insufficient length"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Cutting rope; limited options"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Preparation — reader anticipates risk"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Cutting rope close to edge"
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Line barely long enough — will it hold?"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Noose barely sufficient"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Limited resources — reader senses vulnerability"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Line barely long enough"
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "uncertain hippogriff reaction"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader anticipates danger from hippogriffs"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows Johnny will soon attempt to tame the hippogriffs but Johnny is merely cautious."
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs watching him"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "hostile or defensive stance"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "hippogriffs",
+          "element": "Reader expects aggression; animals wary"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader anticipates tension as the hippogriffs watch, while Johnny feels their scrutiny."
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Animals shied but now watch"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "will animals attack?"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader wonders if action will attract attention"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader senses Johnny's hesitation hints at future conflict with the hippogriffs."
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Uncertain about offering food"
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Uncertain hippogriff reaction"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Tossing honeycomb near wary hippogriffs"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows Johnny's actions may influence trust with hippogriffs"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Feeding hippogriffs uncertainly"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Animals' unpredictable behavior"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "hippogriffs",
+          "element": "Backing away from Johnny"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "hippogriffs",
+          "element": "Dramatic irony — reader anticipates tension from earlier foreshadowing"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs react unpredictably"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Waiting for unknown outcome"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Waiting for something"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "uncertain colors of hippogriffs"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — special horse hinted"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "unusual piebald among them"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows significance of piebald"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unusual coloring hinted"
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "piebald approaching honeycomb"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Hippogriff approaches danger"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — horse approaches honeycomb"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Piebald one approaches"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "waiting for reaction"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader knows danger imminent; cannot warn Johnny."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows hippogriffs will approach but Johnny waits tensely"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Waiting for the piebald's reaction"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "piebald's suspicion"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Piebald suspicious; reader anticipates attack."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader anticipates trust-building with piebald"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Piebald watching him suspiciously"
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "uncertain next move"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny unaware of piebald's suspicion."
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader senses tension as Johnny remains motionless"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Remaining motionless under scrutiny"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "piebald hippogriff",
+          "element": "uncertain acceptance of offering"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader knows danger if hippogriff attacks"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Piebald Hippogriff",
+          "element": "Foreshadowing — reader knows Johnny will ride it later"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Hippogriff accepts offering"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "piebald hippogriff",
+          "element": "will it approach again?"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "piebald hippogriff",
+          "element": "Hippogriff returns despite wariness"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Piebald Hippogriff",
+          "element": "Dramatic irony — reader anticipates future bond"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "piebald",
+          "element": "Piebald returns despite warning"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "anticipation of next move"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader anticipates escalation of situation"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Testing trust with hippogriff"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's size unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Hippogriff takes bait"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows this will lead to a bond"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff bites honeycomb"
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Attack imminent—uncertain outcome"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "About to be discovered"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader anticipates capture but Johnny acts quickly"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny swings lariat"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Noose placement—success uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Noose over head"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Pathetic fallacy — tension in the air as action unfolds"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Johnny",
+          "element": "Noose over hippogriff head"
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Uncertain outcome of ride"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "On animal's back, danger imminent"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows this is not the end but Johnny fears for his life"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Clings to hippogriff midair"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Loss of control mid-air"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Leaping into air, powerless to control fall"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Physical peril — reader anticipates outcome but Johnny feels danger"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Johnny",
+          "element": "Hanging on during wild flight"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Physical danger intensifies"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Wind blasts eyes, disoriented"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Sensory distress — reader shares Johnny's discomfort"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Wind blasts eyes painfully"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Uncontrolled descent — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Rushing toward danger"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows danger but Johnny feels disorientation"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Falling from great height"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Physical vulnerability — danger imminent"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Trapped on hippogriff"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Physical tension — mounting peril as they descend"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Unstable position"
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Disorientation — future uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "No control over fall"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader anticipates crash, Johnny feels vertigo"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Disorientation and danger below"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "falling with hippogriff"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny struggles to hold on"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows danger but Johnny feels loss of control"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Clinging to hippogriff mid-fall"
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "struggling to breathe"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Johnny",
+          "element": "Johnny panics, gasping"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Johnny",
+          "element": "Character anxiety — fear of falling"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Struggling to breathe"
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "uncertain orientation"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny regains breath briefly"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader anticipates outcome"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Universe rights briefly"
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Plunging into unknown depths"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Falling danger imminent"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows danger but Johnny feels it"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "free fall danger"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Wind threatens control"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Wind threatens control"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Pathetic fallacy — wind intensifies tension"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "wind exposure"
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Looking down increases fear"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Realizes exposure to peril"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Johnny",
+          "element": "Foreshadowing — looking down recalls earlier peril"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "looking down"
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertain descent outcome"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Knows danger but can't control flight"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows danger from earlier lines, Johnny feels loss of control"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertain fate below"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Unexpected jolt during fall"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Sliding backward on hippogriff"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader anticipates turbulence, Johnny experiences jolt"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Unexpected jolt"
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Slipping grip on rope"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Fingers slipping on rope"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Pathetic fallacy — reader senses danger in physical struggle, Johnny's grip falters"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Slipping grip on rope"
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertain control of hippogriff"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Rope endangers hippogriff flight"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows danger but Johnny fears losing control"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Hippogriff struggles with rope"
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Hippogriff's erratic flight"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Hippogriff losing control"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Foreshadowing — impending fall hints at peril"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Hippogriff falls stiff-winged"
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Animal's unpredictable movement"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Uncertain landing outcome"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Kinetic tension — struggle with hippogriff"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Muscles tense before kick"
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertain grip, fatigue"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's grip slipping; danger imminent"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Physical struggle — foreshadowing danger"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's grip weakening"
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Repetition of kicks"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff struggles; Johnny's hold weakening"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Repetition — impending peril"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Repeating kicks intensify danger"
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Struggling with rope"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny struggles to control hippogriff"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Tension — struggle with control"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Struggling to hold on"
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertain flight outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny at risk on hippogriff"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows danger but Johnny fears for his life"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Hanging on for dear life"
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's distress"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Animal's distress — will it recover?"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader anticipates struggle, Johnny feels breathless tension"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Uncertain grip on rope"
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Physical vulnerability"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Sweat hints exhaustion — danger near"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Pathetic fallacy — heat and sweat mirror Johnny's anxiety"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Feeling sweat under stress"
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Tickling sweat increases discomfort"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Physical discomfort"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Annoyance distracts from danger"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Minor distraction"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Sliding on hippogriff"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Sliding loses grip"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Loss of control"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Sliding on hippogriff's back"
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Unexpected sensation escalates"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Tickle on face; cannot stop or escape"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Physical discomfort — foreshadowing of danger"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Nerve tickling intensifies"
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Loss of control feared"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Cannot let go; danger persists"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows danger is imminent"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Fear grips Johnny"
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "New threat emerges"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "More tickling; discomfort grows"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Escalating discomfort — foreshadowing"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Second tickle heightens tension"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Uncertain relief after danger"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny cannot stop the tickling discomfort; wants to scratch but cannot safely."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Physical discomfort — reader knows the danger from earlier but Johnny feels the strain"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Uncertain grip on rope"
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Unpredictable flight pattern"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader anticipates turbulence but Johnny is momentarily safe"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Unpredictable flight pattern"
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Struggle for control mid-air"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny braces for another dangerous plunge; powerless to control hippogriff."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowed struggle — reader expects more difficulty ahead"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Struggling to control hippogriff"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Struggling to control hippogriff"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny controls hippogriff's airway"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows the hippogriff will recover but Johnny fears for it"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Struggling to control hippogriff"
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Uncertain landing consequences"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader anticipates the next move after landing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Landing on unstable island"
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's weakened state"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "hippogriff",
+          "element": "Hippogriff shows fear"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Pathetic fallacy — trembling animal reflects Johnny's anxiety"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff shows weakness"
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff's trust uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows the hippogriff will be tamed but Johnny is still cautious"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Feeding the wild hippogriff"
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Animal's reaction unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Pathetic fallacy — tension in atmosphere as Johnny bonds with the creature"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Approaching the hippogriff"
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Next action unpredictable"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foreshadowing — trust established early"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Hippogriff accepts food"
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Uncertain outcome of riding hippogriff"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows Johnny will tame the hippogriff but tension remains"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain trust with hippogriff"
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Danger near waterfall — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowing — approaching waterfall hints at future journey"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Riding into danger"
+        }
+      }
+    },
+    "105": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "106": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Uncertain danger on island"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "107": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Unpredictable animal behavior"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "108": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "109": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "110": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "111": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Island drifts away — uncertain return"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader fears danger for Johnny"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows the danger of being stranded but Johnny is calm"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Island drifting away"
+        }
+      }
+    },
+    "112": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "113": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Sunset — stranded uncertainty"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Cold, vulnerability, isolation"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowing — approaching darkness and isolation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Sunset and cold"
+        }
+      }
+    },
+    "114": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "115": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "pack inspection — unknown contents"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "hippogriff near pack"
+        }
+      }
+    },
+    "116": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "hippogriff's expectation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "hippogriff's expectant behavior"
+        }
+      }
+    },
+    "117": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "uncertain emotional reaction"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows journey is not yet over but Johnny is comforted"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "tears in his eyes"
+        }
+      }
+    },
+    "118": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Routine action — no clear suspense element"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "119": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "approaching darkness, unknown dangers"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader anticipates the significance of the moon and the hippogriff, Johnny is content"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "sun sinking further"
+        }
+      }
+    },
+    "120": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Clouds turning red—uncertain omen"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy foreshadows change"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Clouds turning red"
+        }
+      }
+    },
+    "121": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Invitation to unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — journey toward unknown"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "122": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Flight toward uncertain destination"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows this is not a threat"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Flying toward sunset clouds"
+        }
+      }
+    },
+    "123": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Unknown return to world"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows danger on moon; Johnny unaware"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows journey is ending"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Standing on highest cloud"
+        }
+      }
+    },
+    "124": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "World's darkness unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates Johnny's isolation"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Pathos — uncertainty about the world below"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "World turns to darkness"
+        }
+      }
+    },
+    "126": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "uncertain view of world below"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows world's fate"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "moon above"
+        }
+      }
+    },
+    "128": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "separation from familiar world"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — gaze back"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "gazing back"
+        }
+      }
+    },
+    "129": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Seeds kept secret — reason unclear"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Seeds may matter later"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — seeds kept for later"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Seeds in pocket—reason unclear"
+        }
+      }
+    },
+    "130": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Seeds in pocket — purpose unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Routine action"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "132": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Uncertain mission ahead"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Dramatic irony — reader knows the moon is uninhabited but Johnny is excited"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Calling to Patch"
+        }
+      }
+    },
+    "133": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Ambitious, risky goal"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader anticipates the challenge of moon homesteading"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Ambitious moon plan"
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Careful action — reader anticipates potential danger at the pool"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "125": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Cloud color change hints at coming darkness"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Cloud turning silver—uncertain change"
+        }
+      }
+    },
+    "127": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "131": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Anticipation of departure"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Deep breath before action"
+        },
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "uncertain action ahead"
+        }
+      }
+    }
+  }
+}

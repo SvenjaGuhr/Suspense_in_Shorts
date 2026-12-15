@@ -1,0 +1,901 @@
+model,params_b,family,run,story,theory,usable,score
+Gemma 4 31B,31,Gemma,r1,Anderson_Hippogriff,T1,True,0.6458736900688296
+Gemma 4 31B,31,Gemma,r2,Anderson_Hippogriff,T1,True,0.6491338124615057
+Gemma 4 31B,31,Gemma,r3,Anderson_Hippogriff,T1,True,0.6415115740502213
+Mistral Small 3.2 24B,24,Mistral,r1,Anderson_Hippogriff,T1,True,0.5222266751171285
+Mistral Small 3.2 24B,24,Mistral,r2,Anderson_Hippogriff,T1,True,0.530796033224062
+Mistral Small 3.2 24B,24,Mistral,r3,Anderson_Hippogriff,T1,True,0.5038095980387222
+OLMo 3.1 32B,32,OLMo,r1,Anderson_Hippogriff,T1,True,0.4338930946987823
+OLMo 3.1 32B,32,OLMo,r2,Anderson_Hippogriff,T1,True,0.4314626204172482
+OLMo 3.1 32B,32,OLMo,r3,Anderson_Hippogriff,T1,True,0.43263967170310463
+Qwen3.8 27B,27,Qwen,r1,Anderson_Hippogriff,T1,True,0.6196375851531635
+Qwen3.8 27B,27,Qwen,r2,Anderson_Hippogriff,T1,True,0.6156683706005781
+Qwen3.8 27B,27,Qwen,r3,Anderson_Hippogriff,T1,True,0.593857767592292
+Qwen3 4B,4,Qwen,r1,Anderson_Hippogriff,T1,True,0.32200415097004287
+Qwen3 4B,4,Qwen,r2,Anderson_Hippogriff,T1,True,0.32200415097004287
+Qwen3 4B,4,Qwen,r3,Anderson_Hippogriff,T1,True,0.32150111248681656
+Gemma 4 31B,31,Gemma,r1,Anderson_Hippogriff,T2,False,
+Gemma 4 31B,31,Gemma,r2,Anderson_Hippogriff,T2,False,
+Gemma 4 31B,31,Gemma,r3,Anderson_Hippogriff,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Anderson_Hippogriff,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Anderson_Hippogriff,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Anderson_Hippogriff,T2,False,
+OLMo 3.1 32B,32,OLMo,r1,Anderson_Hippogriff,T2,False,
+OLMo 3.1 32B,32,OLMo,r2,Anderson_Hippogriff,T2,False,
+OLMo 3.1 32B,32,OLMo,r3,Anderson_Hippogriff,T2,False,
+Qwen3.8 27B,27,Qwen,r1,Anderson_Hippogriff,T2,False,
+Qwen3.8 27B,27,Qwen,r2,Anderson_Hippogriff,T2,False,
+Qwen3.8 27B,27,Qwen,r3,Anderson_Hippogriff,T2,False,
+Qwen3 4B,4,Qwen,r1,Anderson_Hippogriff,T2,False,
+Qwen3 4B,4,Qwen,r2,Anderson_Hippogriff,T2,False,
+Qwen3 4B,4,Qwen,r3,Anderson_Hippogriff,T2,False,
+Gemma 4 31B,31,Gemma,r1,Anderson_Hippogriff,T3,False,
+Gemma 4 31B,31,Gemma,r2,Anderson_Hippogriff,T3,False,
+Gemma 4 31B,31,Gemma,r3,Anderson_Hippogriff,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Anderson_Hippogriff,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Anderson_Hippogriff,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Anderson_Hippogriff,T3,False,
+OLMo 3.1 32B,32,OLMo,r1,Anderson_Hippogriff,T3,False,
+OLMo 3.1 32B,32,OLMo,r2,Anderson_Hippogriff,T3,False,
+OLMo 3.1 32B,32,OLMo,r3,Anderson_Hippogriff,T3,False,
+Qwen3.8 27B,27,Qwen,r1,Anderson_Hippogriff,T3,False,
+Qwen3.8 27B,27,Qwen,r2,Anderson_Hippogriff,T3,False,
+Qwen3.8 27B,27,Qwen,r3,Anderson_Hippogriff,T3,False,
+Qwen3 4B,4,Qwen,r1,Anderson_Hippogriff,T3,False,
+Qwen3 4B,4,Qwen,r2,Anderson_Hippogriff,T3,False,
+Qwen3 4B,4,Qwen,r3,Anderson_Hippogriff,T3,False,
+Gemma 4 31B,31,Gemma,r1,Anderson_Hippogriff,T4,True,0.7395495834712538
+Gemma 4 31B,31,Gemma,r2,Anderson_Hippogriff,T4,True,0.7303982105299909
+Gemma 4 31B,31,Gemma,r3,Anderson_Hippogriff,T4,True,0.7226332554515709
+Mistral Small 3.2 24B,24,Mistral,r1,Anderson_Hippogriff,T4,True,0.6231950140229103
+Mistral Small 3.2 24B,24,Mistral,r2,Anderson_Hippogriff,T4,True,0.5938051254901031
+Mistral Small 3.2 24B,24,Mistral,r3,Anderson_Hippogriff,T4,True,0.643299173007016
+OLMo 3.1 32B,32,OLMo,r1,Anderson_Hippogriff,T4,True,0.5476649020976051
+OLMo 3.1 32B,32,OLMo,r2,Anderson_Hippogriff,T4,True,0.5697934844906953
+OLMo 3.1 32B,32,OLMo,r3,Anderson_Hippogriff,T4,True,0.5586183532936101
+Qwen3.8 27B,27,Qwen,r1,Anderson_Hippogriff,T4,True,0.7350969312319964
+Qwen3.8 27B,27,Qwen,r2,Anderson_Hippogriff,T4,True,0.7812128798424164
+Qwen3.8 27B,27,Qwen,r3,Anderson_Hippogriff,T4,True,0.7256070419370397
+Qwen3 4B,4,Qwen,r1,Anderson_Hippogriff,T4,True,0.5053764786216841
+Qwen3 4B,4,Qwen,r2,Anderson_Hippogriff,T4,True,0.4834324136008027
+Qwen3 4B,4,Qwen,r3,Anderson_Hippogriff,T4,True,0.5072766021145967
+Gemma 4 31B,31,Gemma,r1,Boogher_Unknown_Warrior,T1,False,
+Gemma 4 31B,31,Gemma,r2,Boogher_Unknown_Warrior,T1,False,
+Gemma 4 31B,31,Gemma,r3,Boogher_Unknown_Warrior,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Boogher_Unknown_Warrior,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Boogher_Unknown_Warrior,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Boogher_Unknown_Warrior,T1,False,
+OLMo 3.1 32B,32,OLMo,r1,Boogher_Unknown_Warrior,T1,False,
+OLMo 3.1 32B,32,OLMo,r2,Boogher_Unknown_Warrior,T1,False,
+OLMo 3.1 32B,32,OLMo,r3,Boogher_Unknown_Warrior,T1,False,
+Qwen3.8 27B,27,Qwen,r1,Boogher_Unknown_Warrior,T1,False,
+Qwen3.8 27B,27,Qwen,r2,Boogher_Unknown_Warrior,T1,False,
+Qwen3.8 27B,27,Qwen,r3,Boogher_Unknown_Warrior,T1,False,
+Qwen3 4B,4,Qwen,r1,Boogher_Unknown_Warrior,T1,False,
+Qwen3 4B,4,Qwen,r2,Boogher_Unknown_Warrior,T1,False,
+Qwen3 4B,4,Qwen,r3,Boogher_Unknown_Warrior,T1,False,
+Gemma 4 31B,31,Gemma,r1,Boogher_Unknown_Warrior,T2,False,
+Gemma 4 31B,31,Gemma,r2,Boogher_Unknown_Warrior,T2,False,
+Gemma 4 31B,31,Gemma,r3,Boogher_Unknown_Warrior,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Boogher_Unknown_Warrior,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Boogher_Unknown_Warrior,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Boogher_Unknown_Warrior,T2,False,
+OLMo 3.1 32B,32,OLMo,r1,Boogher_Unknown_Warrior,T2,False,
+OLMo 3.1 32B,32,OLMo,r2,Boogher_Unknown_Warrior,T2,False,
+OLMo 3.1 32B,32,OLMo,r3,Boogher_Unknown_Warrior,T2,False,
+Qwen3.8 27B,27,Qwen,r1,Boogher_Unknown_Warrior,T2,False,
+Qwen3.8 27B,27,Qwen,r2,Boogher_Unknown_Warrior,T2,False,
+Qwen3.8 27B,27,Qwen,r3,Boogher_Unknown_Warrior,T2,False,
+Qwen3 4B,4,Qwen,r1,Boogher_Unknown_Warrior,T2,False,
+Qwen3 4B,4,Qwen,r2,Boogher_Unknown_Warrior,T2,False,
+Qwen3 4B,4,Qwen,r3,Boogher_Unknown_Warrior,T2,False,
+Gemma 4 31B,31,Gemma,r1,Boogher_Unknown_Warrior,T3,True,0.027041693371149436
+Gemma 4 31B,31,Gemma,r2,Boogher_Unknown_Warrior,T3,True,0.027041693371149436
+Gemma 4 31B,31,Gemma,r3,Boogher_Unknown_Warrior,T3,True,0.02507380315453493
+Mistral Small 3.2 24B,24,Mistral,r1,Boogher_Unknown_Warrior,T3,True,-0.08231480628310985
+Mistral Small 3.2 24B,24,Mistral,r2,Boogher_Unknown_Warrior,T3,True,0.05632079612590886
+Mistral Small 3.2 24B,24,Mistral,r3,Boogher_Unknown_Warrior,T3,True,-0.07150123368372471
+OLMo 3.1 32B,32,OLMo,r1,Boogher_Unknown_Warrior,T3,True,-0.01643559315687595
+OLMo 3.1 32B,32,OLMo,r2,Boogher_Unknown_Warrior,T3,True,0.00705170132715117
+OLMo 3.1 32B,32,OLMo,r3,Boogher_Unknown_Warrior,T3,True,0.055786278652065285
+Qwen3.8 27B,27,Qwen,r1,Boogher_Unknown_Warrior,T3,True,-0.10749428478373305
+Qwen3.8 27B,27,Qwen,r2,Boogher_Unknown_Warrior,T3,True,0.040561739793494436
+Qwen3.8 27B,27,Qwen,r3,Boogher_Unknown_Warrior,T3,True,0.010816947138602697
+Qwen3 4B,4,Qwen,r1,Boogher_Unknown_Warrior,T3,True,0.016048892521578567
+Qwen3 4B,4,Qwen,r2,Boogher_Unknown_Warrior,T3,True,0.0160733570619121
+Qwen3 4B,4,Qwen,r3,Boogher_Unknown_Warrior,T3,True,0.013309391909298899
+Gemma 4 31B,31,Gemma,r1,Boogher_Unknown_Warrior,T4,True,0.2537093988867195
+Gemma 4 31B,31,Gemma,r2,Boogher_Unknown_Warrior,T4,True,0.2537093988867195
+Gemma 4 31B,31,Gemma,r3,Boogher_Unknown_Warrior,T4,True,0.2537093988867195
+Mistral Small 3.2 24B,24,Mistral,r1,Boogher_Unknown_Warrior,T4,True,0.3152161015064501
+Mistral Small 3.2 24B,24,Mistral,r2,Boogher_Unknown_Warrior,T4,True,0.37695631652924216
+Mistral Small 3.2 24B,24,Mistral,r3,Boogher_Unknown_Warrior,T4,True,0.42608490770499363
+OLMo 3.1 32B,32,OLMo,r1,Boogher_Unknown_Warrior,T4,True,0.25985305009045906
+OLMo 3.1 32B,32,OLMo,r2,Boogher_Unknown_Warrior,T4,True,0.24759643992694336
+OLMo 3.1 32B,32,OLMo,r3,Boogher_Unknown_Warrior,T4,True,0.23550284549085707
+Qwen3.8 27B,27,Qwen,r1,Boogher_Unknown_Warrior,T4,True,0.2104756748425595
+Qwen3.8 27B,27,Qwen,r2,Boogher_Unknown_Warrior,T4,True,0.2104756748425595
+Qwen3.8 27B,27,Qwen,r3,Boogher_Unknown_Warrior,T4,True,0.2749243450530475
+Qwen3 4B,4,Qwen,r1,Boogher_Unknown_Warrior,T4,True,0.11626622532636025
+Qwen3 4B,4,Qwen,r2,Boogher_Unknown_Warrior,T4,True,0.12428732284373802
+Qwen3 4B,4,Qwen,r3,Boogher_Unknown_Warrior,T4,True,0.12200072793068222
+Gemma 4 31B,31,Gemma,r1,Chesterton_The_Salad,T1,True,0.33234955555323653
+Gemma 4 31B,31,Gemma,r2,Chesterton_The_Salad,T1,True,0.3077608680570278
+Gemma 4 31B,31,Gemma,r3,Chesterton_The_Salad,T1,True,0.30852119367848413
+Mistral Small 3.2 24B,24,Mistral,r1,Chesterton_The_Salad,T1,True,0.3189039913439891
+Mistral Small 3.2 24B,24,Mistral,r2,Chesterton_The_Salad,T1,True,0.38259471847061455
+Mistral Small 3.2 24B,24,Mistral,r3,Chesterton_The_Salad,T1,True,0.3221332879689837
+OLMo 3.1 32B,32,OLMo,r1,Chesterton_The_Salad,T1,True,0.2791236211456328
+OLMo 3.1 32B,32,OLMo,r2,Chesterton_The_Salad,T1,True,0.2252983717653982
+OLMo 3.1 32B,32,OLMo,r3,Chesterton_The_Salad,T1,True,0.2731994766327857
+Qwen3.8 27B,27,Qwen,r1,Chesterton_The_Salad,T1,True,0.35940299951834
+Qwen3.8 27B,27,Qwen,r2,Chesterton_The_Salad,T1,True,0.35190051298690594
+Qwen3.8 27B,27,Qwen,r3,Chesterton_The_Salad,T1,True,0.3592344283060788
+Qwen3 4B,4,Qwen,r1,Chesterton_The_Salad,T1,True,0.28869035170437807
+Qwen3 4B,4,Qwen,r2,Chesterton_The_Salad,T1,True,0.2798783183985544
+Qwen3 4B,4,Qwen,r3,Chesterton_The_Salad,T1,True,0.2564238731822293
+Gemma 4 31B,31,Gemma,r1,Chesterton_The_Salad,T2,False,
+Gemma 4 31B,31,Gemma,r2,Chesterton_The_Salad,T2,False,
+Gemma 4 31B,31,Gemma,r3,Chesterton_The_Salad,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Chesterton_The_Salad,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Chesterton_The_Salad,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Chesterton_The_Salad,T2,False,
+OLMo 3.1 32B,32,OLMo,r1,Chesterton_The_Salad,T2,False,
+OLMo 3.1 32B,32,OLMo,r2,Chesterton_The_Salad,T2,False,
+OLMo 3.1 32B,32,OLMo,r3,Chesterton_The_Salad,T2,False,
+Qwen3.8 27B,27,Qwen,r1,Chesterton_The_Salad,T2,False,
+Qwen3.8 27B,27,Qwen,r2,Chesterton_The_Salad,T2,False,
+Qwen3.8 27B,27,Qwen,r3,Chesterton_The_Salad,T2,False,
+Qwen3 4B,4,Qwen,r1,Chesterton_The_Salad,T2,False,
+Qwen3 4B,4,Qwen,r2,Chesterton_The_Salad,T2,False,
+Qwen3 4B,4,Qwen,r3,Chesterton_The_Salad,T2,False,
+Gemma 4 31B,31,Gemma,r1,Chesterton_The_Salad,T3,True,0.13585950357994805
+Gemma 4 31B,31,Gemma,r2,Chesterton_The_Salad,T3,True,0.13253166521852486
+Gemma 4 31B,31,Gemma,r3,Chesterton_The_Salad,T3,True,0.17276421386139976
+Mistral Small 3.2 24B,24,Mistral,r1,Chesterton_The_Salad,T3,True,0.333921799464113
+Mistral Small 3.2 24B,24,Mistral,r2,Chesterton_The_Salad,T3,True,0.36448686872926334
+Mistral Small 3.2 24B,24,Mistral,r3,Chesterton_The_Salad,T3,True,0.3489068907430055
+OLMo 3.1 32B,32,OLMo,r1,Chesterton_The_Salad,T3,True,0.3501806410242514
+OLMo 3.1 32B,32,OLMo,r2,Chesterton_The_Salad,T3,True,0.32307621688277266
+OLMo 3.1 32B,32,OLMo,r3,Chesterton_The_Salad,T3,True,0.3444116551204106
+Qwen3.8 27B,27,Qwen,r1,Chesterton_The_Salad,T3,True,0.2235195990487437
+Qwen3.8 27B,27,Qwen,r2,Chesterton_The_Salad,T3,True,0.18417545227627716
+Qwen3.8 27B,27,Qwen,r3,Chesterton_The_Salad,T3,True,0.2206348998557756
+Qwen3 4B,4,Qwen,r1,Chesterton_The_Salad,T3,True,0.15270798219385048
+Qwen3 4B,4,Qwen,r2,Chesterton_The_Salad,T3,True,0.1562581479362895
+Qwen3 4B,4,Qwen,r3,Chesterton_The_Salad,T3,True,0.15083045046920918
+Gemma 4 31B,31,Gemma,r1,Chesterton_The_Salad,T4,True,0.5678882085352218
+Gemma 4 31B,31,Gemma,r2,Chesterton_The_Salad,T4,True,0.5552166431857766
+Gemma 4 31B,31,Gemma,r3,Chesterton_The_Salad,T4,True,0.5635566258393663
+Mistral Small 3.2 24B,24,Mistral,r1,Chesterton_The_Salad,T4,True,0.49872953772524703
+Mistral Small 3.2 24B,24,Mistral,r2,Chesterton_The_Salad,T4,True,0.4926990863146045
+Mistral Small 3.2 24B,24,Mistral,r3,Chesterton_The_Salad,T4,True,0.5069823790661001
+OLMo 3.1 32B,32,OLMo,r1,Chesterton_The_Salad,T4,True,0.5896654538006103
+OLMo 3.1 32B,32,OLMo,r2,Chesterton_The_Salad,T4,True,0.570074164021203
+OLMo 3.1 32B,32,OLMo,r3,Chesterton_The_Salad,T4,True,0.5710961385618393
+Qwen3.8 27B,27,Qwen,r1,Chesterton_The_Salad,T4,True,0.5884598637129155
+Qwen3.8 27B,27,Qwen,r2,Chesterton_The_Salad,T4,True,0.6067150216109306
+Qwen3.8 27B,27,Qwen,r3,Chesterton_The_Salad,T4,True,0.5836471446035343
+Qwen3 4B,4,Qwen,r1,Chesterton_The_Salad,T4,True,0.5127066666976975
+Qwen3 4B,4,Qwen,r2,Chesterton_The_Salad,T4,True,0.5027892637981557
+Qwen3 4B,4,Qwen,r3,Chesterton_The_Salad,T4,True,0.5056371093226358
+Gemma 4 31B,31,Gemma,r1,Christie_Missing_Will,T1,True,0.49249967242491327
+Gemma 4 31B,31,Gemma,r2,Christie_Missing_Will,T1,True,0.48624288193179255
+Gemma 4 31B,31,Gemma,r3,Christie_Missing_Will,T1,True,0.48463544965876915
+Mistral Small 3.2 24B,24,Mistral,r1,Christie_Missing_Will,T1,True,0.3965653481510789
+Mistral Small 3.2 24B,24,Mistral,r2,Christie_Missing_Will,T1,True,0.3530361150071472
+Mistral Small 3.2 24B,24,Mistral,r3,Christie_Missing_Will,T1,True,0.4189060882380696
+OLMo 3.1 32B,32,OLMo,r1,Christie_Missing_Will,T1,True,0.39136148526181475
+OLMo 3.1 32B,32,OLMo,r2,Christie_Missing_Will,T1,True,0.3975601920983315
+OLMo 3.1 32B,32,OLMo,r3,Christie_Missing_Will,T1,True,0.38298883597246475
+Qwen3.8 27B,27,Qwen,r1,Christie_Missing_Will,T1,True,0.5122011873884551
+Qwen3.8 27B,27,Qwen,r2,Christie_Missing_Will,T1,True,0.5177259121685434
+Qwen3.8 27B,27,Qwen,r3,Christie_Missing_Will,T1,True,0.5339843248788848
+Qwen3 4B,4,Qwen,r1,Christie_Missing_Will,T1,True,0.22690215058195243
+Qwen3 4B,4,Qwen,r2,Christie_Missing_Will,T1,True,0.2385976964939279
+Qwen3 4B,4,Qwen,r3,Christie_Missing_Will,T1,True,0.22264174799459102
+Gemma 4 31B,31,Gemma,r1,Christie_Missing_Will,T2,True,0.36168950265293404
+Gemma 4 31B,31,Gemma,r2,Christie_Missing_Will,T2,True,0.35653623151551644
+Gemma 4 31B,31,Gemma,r3,Christie_Missing_Will,T2,True,0.3655070843524872
+Mistral Small 3.2 24B,24,Mistral,r1,Christie_Missing_Will,T2,True,0.08989527081832623
+Mistral Small 3.2 24B,24,Mistral,r2,Christie_Missing_Will,T2,True,0.07162114210056723
+Mistral Small 3.2 24B,24,Mistral,r3,Christie_Missing_Will,T2,True,0.11512266196317987
+OLMo 3.1 32B,32,OLMo,r1,Christie_Missing_Will,T2,True,0.08070635725803417
+OLMo 3.1 32B,32,OLMo,r2,Christie_Missing_Will,T2,True,0.0540880112022429
+OLMo 3.1 32B,32,OLMo,r3,Christie_Missing_Will,T2,True,0.12972249830810217
+Qwen3.8 27B,27,Qwen,r1,Christie_Missing_Will,T2,True,-0.0430176809237546
+Qwen3.8 27B,27,Qwen,r2,Christie_Missing_Will,T2,True,-0.04110298486810863
+Qwen3.8 27B,27,Qwen,r3,Christie_Missing_Will,T2,True,0.23813793261316152
+Qwen3 4B,4,Qwen,r1,Christie_Missing_Will,T2,True,0.08563903899528966
+Qwen3 4B,4,Qwen,r2,Christie_Missing_Will,T2,True,0.09091027896919832
+Qwen3 4B,4,Qwen,r3,Christie_Missing_Will,T2,True,0.0892030017393439
+Gemma 4 31B,31,Gemma,r1,Christie_Missing_Will,T3,False,
+Gemma 4 31B,31,Gemma,r2,Christie_Missing_Will,T3,False,
+Gemma 4 31B,31,Gemma,r3,Christie_Missing_Will,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Christie_Missing_Will,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Christie_Missing_Will,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Christie_Missing_Will,T3,False,
+OLMo 3.1 32B,32,OLMo,r1,Christie_Missing_Will,T3,False,
+OLMo 3.1 32B,32,OLMo,r2,Christie_Missing_Will,T3,False,
+OLMo 3.1 32B,32,OLMo,r3,Christie_Missing_Will,T3,False,
+Qwen3.8 27B,27,Qwen,r1,Christie_Missing_Will,T3,False,
+Qwen3.8 27B,27,Qwen,r2,Christie_Missing_Will,T3,False,
+Qwen3.8 27B,27,Qwen,r3,Christie_Missing_Will,T3,False,
+Qwen3 4B,4,Qwen,r1,Christie_Missing_Will,T3,False,
+Qwen3 4B,4,Qwen,r2,Christie_Missing_Will,T3,False,
+Qwen3 4B,4,Qwen,r3,Christie_Missing_Will,T3,False,
+Gemma 4 31B,31,Gemma,r1,Christie_Missing_Will,T4,True,0.5334043382883678
+Gemma 4 31B,31,Gemma,r2,Christie_Missing_Will,T4,True,0.5435796487169587
+Gemma 4 31B,31,Gemma,r3,Christie_Missing_Will,T4,True,0.5413335070494356
+Mistral Small 3.2 24B,24,Mistral,r1,Christie_Missing_Will,T4,True,0.4409072467354515
+Mistral Small 3.2 24B,24,Mistral,r2,Christie_Missing_Will,T4,True,0.43120622242835466
+Mistral Small 3.2 24B,24,Mistral,r3,Christie_Missing_Will,T4,True,0.42676787103809954
+OLMo 3.1 32B,32,OLMo,r1,Christie_Missing_Will,T4,True,0.357210762882658
+OLMo 3.1 32B,32,OLMo,r2,Christie_Missing_Will,T4,True,0.3917841068966835
+OLMo 3.1 32B,32,OLMo,r3,Christie_Missing_Will,T4,True,0.3787084193649416
+Qwen3.8 27B,27,Qwen,r1,Christie_Missing_Will,T4,True,0.5525897190174844
+Qwen3.8 27B,27,Qwen,r2,Christie_Missing_Will,T4,True,0.5747220445170538
+Qwen3.8 27B,27,Qwen,r3,Christie_Missing_Will,T4,True,0.5732804077889612
+Qwen3 4B,4,Qwen,r1,Christie_Missing_Will,T4,True,0.2981591849392581
+Qwen3 4B,4,Qwen,r2,Christie_Missing_Will,T4,True,0.2998610354768635
+Qwen3 4B,4,Qwen,r3,Christie_Missing_Will,T4,True,0.31174893087314065
+Gemma 4 31B,31,Gemma,r1,De_Ford_Oh_Rats,T1,True,0.3003082949047221
+Gemma 4 31B,31,Gemma,r2,De_Ford_Oh_Rats,T1,True,0.29991148582909244
+Gemma 4 31B,31,Gemma,r3,De_Ford_Oh_Rats,T1,True,0.29438106406808207
+Mistral Small 3.2 24B,24,Mistral,r1,De_Ford_Oh_Rats,T1,True,0.33435615154019505
+Mistral Small 3.2 24B,24,Mistral,r2,De_Ford_Oh_Rats,T1,True,0.32879581887294984
+Mistral Small 3.2 24B,24,Mistral,r3,De_Ford_Oh_Rats,T1,True,0.28551727062353605
+OLMo 3.1 32B,32,OLMo,r1,De_Ford_Oh_Rats,T1,True,0.2660686109500527
+OLMo 3.1 32B,32,OLMo,r2,De_Ford_Oh_Rats,T1,True,0.2962267486109083
+OLMo 3.1 32B,32,OLMo,r3,De_Ford_Oh_Rats,T1,True,0.2846105831695402
+Qwen3.8 27B,27,Qwen,r1,De_Ford_Oh_Rats,T1,True,0.29502284037073145
+Qwen3.8 27B,27,Qwen,r2,De_Ford_Oh_Rats,T1,True,0.30232904516026243
+Qwen3.8 27B,27,Qwen,r3,De_Ford_Oh_Rats,T1,True,0.3155479994080827
+Qwen3 4B,4,Qwen,r1,De_Ford_Oh_Rats,T1,True,0.2347258573153628
+Qwen3 4B,4,Qwen,r2,De_Ford_Oh_Rats,T1,True,0.22613847421625619
+Qwen3 4B,4,Qwen,r3,De_Ford_Oh_Rats,T1,True,0.21828425990565437
+Gemma 4 31B,31,Gemma,r1,De_Ford_Oh_Rats,T2,True,0.07468972263867754
+Gemma 4 31B,31,Gemma,r2,De_Ford_Oh_Rats,T2,True,0.11158024802356331
+Gemma 4 31B,31,Gemma,r3,De_Ford_Oh_Rats,T2,True,0.11420559566689055
+Mistral Small 3.2 24B,24,Mistral,r1,De_Ford_Oh_Rats,T2,True,0.011822147959123203
+Mistral Small 3.2 24B,24,Mistral,r2,De_Ford_Oh_Rats,T2,True,0.06115478206314163
+Mistral Small 3.2 24B,24,Mistral,r3,De_Ford_Oh_Rats,T2,True,0.05179002722844918
+OLMo 3.1 32B,32,OLMo,r1,De_Ford_Oh_Rats,T2,True,-0.011734546677860185
+OLMo 3.1 32B,32,OLMo,r2,De_Ford_Oh_Rats,T2,True,0.008997544125397383
+OLMo 3.1 32B,32,OLMo,r3,De_Ford_Oh_Rats,T2,True,-0.005595775188190516
+Qwen3.8 27B,27,Qwen,r1,De_Ford_Oh_Rats,T2,True,-0.0018470155954095767
+Qwen3.8 27B,27,Qwen,r2,De_Ford_Oh_Rats,T2,True,0.07140924054482196
+Qwen3.8 27B,27,Qwen,r3,De_Ford_Oh_Rats,T2,True,0.016426037560109175
+Qwen3 4B,4,Qwen,r1,De_Ford_Oh_Rats,T2,True,-0.03571540968075399
+Qwen3 4B,4,Qwen,r2,De_Ford_Oh_Rats,T2,True,-0.041833210804397995
+Qwen3 4B,4,Qwen,r3,De_Ford_Oh_Rats,T2,True,-0.03008213016438489
+Gemma 4 31B,31,Gemma,r1,De_Ford_Oh_Rats,T3,True,0.1370666970877831
+Gemma 4 31B,31,Gemma,r2,De_Ford_Oh_Rats,T3,True,0.13767018006924145
+Gemma 4 31B,31,Gemma,r3,De_Ford_Oh_Rats,T3,True,0.1341090246330655
+Mistral Small 3.2 24B,24,Mistral,r1,De_Ford_Oh_Rats,T3,True,-0.006510655708298265
+Mistral Small 3.2 24B,24,Mistral,r2,De_Ford_Oh_Rats,T3,True,0.012050956620601539
+Mistral Small 3.2 24B,24,Mistral,r3,De_Ford_Oh_Rats,T3,True,0.04507904434460482
+OLMo 3.1 32B,32,OLMo,r1,De_Ford_Oh_Rats,T3,True,0.05857617962033307
+OLMo 3.1 32B,32,OLMo,r2,De_Ford_Oh_Rats,T3,True,0.05471545738306614
+OLMo 3.1 32B,32,OLMo,r3,De_Ford_Oh_Rats,T3,True,0.06014104460592704
+Qwen3.8 27B,27,Qwen,r1,De_Ford_Oh_Rats,T3,True,0.046164367089020865
+Qwen3.8 27B,27,Qwen,r2,De_Ford_Oh_Rats,T3,True,0.03655850348122084
+Qwen3.8 27B,27,Qwen,r3,De_Ford_Oh_Rats,T3,True,0.06947724836547277
+Qwen3 4B,4,Qwen,r1,De_Ford_Oh_Rats,T3,True,0.040041504600082094
+Qwen3 4B,4,Qwen,r2,De_Ford_Oh_Rats,T3,True,0.03939851967295451
+Qwen3 4B,4,Qwen,r3,De_Ford_Oh_Rats,T3,True,0.043391203990199016
+Gemma 4 31B,31,Gemma,r1,De_Ford_Oh_Rats,T4,True,0.29969338215650454
+Gemma 4 31B,31,Gemma,r2,De_Ford_Oh_Rats,T4,True,0.30005554533558204
+Gemma 4 31B,31,Gemma,r3,De_Ford_Oh_Rats,T4,True,0.30110891237598625
+Mistral Small 3.2 24B,24,Mistral,r1,De_Ford_Oh_Rats,T4,True,0.27939201065159236
+Mistral Small 3.2 24B,24,Mistral,r2,De_Ford_Oh_Rats,T4,True,0.24196554872847797
+Mistral Small 3.2 24B,24,Mistral,r3,De_Ford_Oh_Rats,T4,True,0.28090125905098434
+OLMo 3.1 32B,32,OLMo,r1,De_Ford_Oh_Rats,T4,True,0.3095669184985827
+OLMo 3.1 32B,32,OLMo,r2,De_Ford_Oh_Rats,T4,True,0.3071209031508622
+OLMo 3.1 32B,32,OLMo,r3,De_Ford_Oh_Rats,T4,True,0.32549255937516375
+Qwen3.8 27B,27,Qwen,r1,De_Ford_Oh_Rats,T4,True,0.28775605735151
+Qwen3.8 27B,27,Qwen,r2,De_Ford_Oh_Rats,T4,True,0.25298172317045164
+Qwen3.8 27B,27,Qwen,r3,De_Ford_Oh_Rats,T4,True,0.2714661457793459
+Qwen3 4B,4,Qwen,r1,De_Ford_Oh_Rats,T4,True,0.2191859312534174
+Qwen3 4B,4,Qwen,r2,De_Ford_Oh_Rats,T4,True,0.23960373137140542
+Qwen3 4B,4,Qwen,r3,De_Ford_Oh_Rats,T4,True,0.21756166646352346
+Gemma 4 31B,31,Gemma,r1,Doyle_The_Contest,T1,True,0.442299198157999
+Gemma 4 31B,31,Gemma,r2,Doyle_The_Contest,T1,True,0.4141826856481343
+Gemma 4 31B,31,Gemma,r3,Doyle_The_Contest,T1,True,0.442299198157999
+Mistral Small 3.2 24B,24,Mistral,r1,Doyle_The_Contest,T1,True,0.29801294836737696
+Mistral Small 3.2 24B,24,Mistral,r2,Doyle_The_Contest,T1,True,0.38331704106383685
+Mistral Small 3.2 24B,24,Mistral,r3,Doyle_The_Contest,T1,True,0.2933144398404912
+OLMo 3.1 32B,32,OLMo,r1,Doyle_The_Contest,T1,True,0.14882822247261127
+OLMo 3.1 32B,32,OLMo,r2,Doyle_The_Contest,T1,True,0.15052844301907892
+OLMo 3.1 32B,32,OLMo,r3,Doyle_The_Contest,T1,True,0.20163622012219135
+Qwen3.8 27B,27,Qwen,r1,Doyle_The_Contest,T1,True,0.47566986171961656
+Qwen3.8 27B,27,Qwen,r2,Doyle_The_Contest,T1,True,0.5027482183609558
+Qwen3.8 27B,27,Qwen,r3,Doyle_The_Contest,T1,True,0.4951778768178704
+Qwen3 4B,4,Qwen,r1,Doyle_The_Contest,T1,True,0.19197715082262784
+Qwen3 4B,4,Qwen,r2,Doyle_The_Contest,T1,True,0.17549825445505834
+Qwen3 4B,4,Qwen,r3,Doyle_The_Contest,T1,True,0.18929218154586175
+Gemma 4 31B,31,Gemma,r1,Doyle_The_Contest,T2,True,0.31387789059632304
+Gemma 4 31B,31,Gemma,r2,Doyle_The_Contest,T2,True,0.3251037523515786
+Gemma 4 31B,31,Gemma,r3,Doyle_The_Contest,T2,True,0.31974816750164187
+Mistral Small 3.2 24B,24,Mistral,r1,Doyle_The_Contest,T2,True,0.06639374105359766
+Mistral Small 3.2 24B,24,Mistral,r2,Doyle_The_Contest,T2,True,0.07352563480040952
+Mistral Small 3.2 24B,24,Mistral,r3,Doyle_The_Contest,T2,True,0.07891165209379722
+OLMo 3.1 32B,32,OLMo,r1,Doyle_The_Contest,T2,True,0.3157056256492315
+OLMo 3.1 32B,32,OLMo,r2,Doyle_The_Contest,T2,True,0.23781352967526231
+OLMo 3.1 32B,32,OLMo,r3,Doyle_The_Contest,T2,True,0.32005596823892946
+Qwen3.8 27B,27,Qwen,r1,Doyle_The_Contest,T2,True,0.2137334003144585
+Qwen3.8 27B,27,Qwen,r2,Doyle_The_Contest,T2,True,0.200516088586128
+Qwen3.8 27B,27,Qwen,r3,Doyle_The_Contest,T2,True,0.14650800080186271
+Qwen3 4B,4,Qwen,r1,Doyle_The_Contest,T2,True,0.1303555365657498
+Qwen3 4B,4,Qwen,r2,Doyle_The_Contest,T2,True,0.13983464188146544
+Qwen3 4B,4,Qwen,r3,Doyle_The_Contest,T2,True,0.13584172442714826
+Gemma 4 31B,31,Gemma,r1,Doyle_The_Contest,T3,True,0.17258140969509964
+Gemma 4 31B,31,Gemma,r2,Doyle_The_Contest,T3,True,0.24046533348631835
+Gemma 4 31B,31,Gemma,r3,Doyle_The_Contest,T3,True,0.17408521614707034
+Mistral Small 3.2 24B,24,Mistral,r1,Doyle_The_Contest,T3,True,0.3961380368080544
+Mistral Small 3.2 24B,24,Mistral,r2,Doyle_The_Contest,T3,True,0.35898046366690517
+Mistral Small 3.2 24B,24,Mistral,r3,Doyle_The_Contest,T3,True,0.37448091567558833
+OLMo 3.1 32B,32,OLMo,r1,Doyle_The_Contest,T3,True,0.26072377091293203
+OLMo 3.1 32B,32,OLMo,r2,Doyle_The_Contest,T3,True,0.24188981092608783
+OLMo 3.1 32B,32,OLMo,r3,Doyle_The_Contest,T3,True,0.25755429332147894
+Qwen3.8 27B,27,Qwen,r1,Doyle_The_Contest,T3,True,0.15760487822413352
+Qwen3.8 27B,27,Qwen,r2,Doyle_The_Contest,T3,True,0.28401790715302705
+Qwen3.8 27B,27,Qwen,r3,Doyle_The_Contest,T3,True,0.09894180017059383
+Qwen3 4B,4,Qwen,r1,Doyle_The_Contest,T3,True,0.20922589927742913
+Qwen3 4B,4,Qwen,r2,Doyle_The_Contest,T3,True,0.27096206162505493
+Qwen3 4B,4,Qwen,r3,Doyle_The_Contest,T3,True,0.2534769511628152
+Gemma 4 31B,31,Gemma,r1,Doyle_The_Contest,T4,True,0.5663689882216822
+Gemma 4 31B,31,Gemma,r2,Doyle_The_Contest,T4,True,0.5292280871580427
+Gemma 4 31B,31,Gemma,r3,Doyle_The_Contest,T4,True,0.5490394921642453
+Mistral Small 3.2 24B,24,Mistral,r1,Doyle_The_Contest,T4,True,0.4537094253283403
+Mistral Small 3.2 24B,24,Mistral,r2,Doyle_The_Contest,T4,True,0.40588500506624425
+Mistral Small 3.2 24B,24,Mistral,r3,Doyle_The_Contest,T4,True,0.3969959998416665
+OLMo 3.1 32B,32,OLMo,r1,Doyle_The_Contest,T4,True,0.22105621415343094
+OLMo 3.1 32B,32,OLMo,r2,Doyle_The_Contest,T4,True,0.2535637609655196
+OLMo 3.1 32B,32,OLMo,r3,Doyle_The_Contest,T4,True,0.1941926794795728
+Qwen3.8 27B,27,Qwen,r1,Doyle_The_Contest,T4,True,0.6182138328270803
+Qwen3.8 27B,27,Qwen,r2,Doyle_The_Contest,T4,True,0.5665750563618962
+Qwen3.8 27B,27,Qwen,r3,Doyle_The_Contest,T4,True,0.6453175364361027
+Qwen3 4B,4,Qwen,r1,Doyle_The_Contest,T4,True,0.23599317128872718
+Qwen3 4B,4,Qwen,r2,Doyle_The_Contest,T4,True,0.23208295756340314
+Qwen3 4B,4,Qwen,r3,Doyle_The_Contest,T4,True,0.24555727096379115
+Gemma 4 31B,31,Gemma,r1,Gaskell_The_old_nurses,T1,True,0.7483492586550333
+Gemma 4 31B,31,Gemma,r2,Gaskell_The_old_nurses,T1,True,0.7546258476479706
+Gemma 4 31B,31,Gemma,r3,Gaskell_The_old_nurses,T1,True,0.7541810290320717
+Mistral Small 3.2 24B,24,Mistral,r1,Gaskell_The_old_nurses,T1,True,0.6136925650437893
+Mistral Small 3.2 24B,24,Mistral,r2,Gaskell_The_old_nurses,T1,True,0.5960749271972898
+Mistral Small 3.2 24B,24,Mistral,r3,Gaskell_The_old_nurses,T1,True,0.6208193683200343
+OLMo 3.1 32B,32,OLMo,r1,Gaskell_The_old_nurses,T1,True,0.6746123007213165
+OLMo 3.1 32B,32,OLMo,r2,Gaskell_The_old_nurses,T1,True,0.6722296759581967
+OLMo 3.1 32B,32,OLMo,r3,Gaskell_The_old_nurses,T1,True,0.6762566916472156
+Qwen3.8 27B,27,Qwen,r1,Gaskell_The_old_nurses,T1,True,0.7815263213461093
+Qwen3.8 27B,27,Qwen,r2,Gaskell_The_old_nurses,T1,True,0.7555006509421007
+Qwen3.8 27B,27,Qwen,r3,Gaskell_The_old_nurses,T1,True,0.7796835561076958
+Qwen3 4B,4,Qwen,r1,Gaskell_The_old_nurses,T1,True,0.6211790536901101
+Qwen3 4B,4,Qwen,r2,Gaskell_The_old_nurses,T1,True,0.6122048538995815
+Qwen3 4B,4,Qwen,r3,Gaskell_The_old_nurses,T1,True,0.6291064060957356
+Gemma 4 31B,31,Gemma,r1,Gaskell_The_old_nurses,T2,True,0.02732288679073692
+Gemma 4 31B,31,Gemma,r2,Gaskell_The_old_nurses,T2,True,0.022511752816194035
+Gemma 4 31B,31,Gemma,r3,Gaskell_The_old_nurses,T2,True,0.022511752816194035
+Mistral Small 3.2 24B,24,Mistral,r1,Gaskell_The_old_nurses,T2,True,0.16697515240805103
+Mistral Small 3.2 24B,24,Mistral,r2,Gaskell_The_old_nurses,T2,True,0.18329665022663047
+Mistral Small 3.2 24B,24,Mistral,r3,Gaskell_The_old_nurses,T2,True,0.11127742758864496
+OLMo 3.1 32B,32,OLMo,r1,Gaskell_The_old_nurses,T2,True,0.19387104205452474
+OLMo 3.1 32B,32,OLMo,r2,Gaskell_The_old_nurses,T2,True,0.1938490887353094
+OLMo 3.1 32B,32,OLMo,r3,Gaskell_The_old_nurses,T2,True,0.19684217531336556
+Qwen3.8 27B,27,Qwen,r1,Gaskell_The_old_nurses,T2,True,0.1195246342699975
+Qwen3.8 27B,27,Qwen,r2,Gaskell_The_old_nurses,T2,True,0.10149484576223151
+Qwen3.8 27B,27,Qwen,r3,Gaskell_The_old_nurses,T2,True,0.08530895849835662
+Qwen3 4B,4,Qwen,r1,Gaskell_The_old_nurses,T2,True,0.14008492918295665
+Qwen3 4B,4,Qwen,r2,Gaskell_The_old_nurses,T2,True,0.15576445511154724
+Qwen3 4B,4,Qwen,r3,Gaskell_The_old_nurses,T2,True,0.1466603518367262
+Gemma 4 31B,31,Gemma,r1,Gaskell_The_old_nurses,T3,True,0.5037489050125464
+Gemma 4 31B,31,Gemma,r2,Gaskell_The_old_nurses,T3,True,0.5049955664850798
+Gemma 4 31B,31,Gemma,r3,Gaskell_The_old_nurses,T3,True,0.511979056107849
+Mistral Small 3.2 24B,24,Mistral,r1,Gaskell_The_old_nurses,T3,True,0.6604342844475575
+Mistral Small 3.2 24B,24,Mistral,r2,Gaskell_The_old_nurses,T3,True,0.6303071936152157
+Mistral Small 3.2 24B,24,Mistral,r3,Gaskell_The_old_nurses,T3,True,0.6764699290164197
+OLMo 3.1 32B,32,OLMo,r1,Gaskell_The_old_nurses,T3,True,0.5092643001731286
+OLMo 3.1 32B,32,OLMo,r2,Gaskell_The_old_nurses,T3,True,0.5399282451107817
+OLMo 3.1 32B,32,OLMo,r3,Gaskell_The_old_nurses,T3,True,0.5133836790492755
+Qwen3.8 27B,27,Qwen,r1,Gaskell_The_old_nurses,T3,True,0.605548343397011
+Qwen3.8 27B,27,Qwen,r2,Gaskell_The_old_nurses,T3,True,0.6145431860463568
+Qwen3.8 27B,27,Qwen,r3,Gaskell_The_old_nurses,T3,True,0.6082479033534233
+Qwen3 4B,4,Qwen,r1,Gaskell_The_old_nurses,T3,True,0.5535737814208312
+Qwen3 4B,4,Qwen,r2,Gaskell_The_old_nurses,T3,True,0.5799378966044009
+Qwen3 4B,4,Qwen,r3,Gaskell_The_old_nurses,T3,True,0.5689977777690943
+Gemma 4 31B,31,Gemma,r1,Gaskell_The_old_nurses,T4,True,0.7737011459372188
+Gemma 4 31B,31,Gemma,r2,Gaskell_The_old_nurses,T4,True,0.7767669728187814
+Gemma 4 31B,31,Gemma,r3,Gaskell_The_old_nurses,T4,True,0.7737642916083546
+Mistral Small 3.2 24B,24,Mistral,r1,Gaskell_The_old_nurses,T4,True,0.7156831927909962
+Mistral Small 3.2 24B,24,Mistral,r2,Gaskell_The_old_nurses,T4,True,0.7220769480018238
+Mistral Small 3.2 24B,24,Mistral,r3,Gaskell_The_old_nurses,T4,True,0.6938844331802289
+OLMo 3.1 32B,32,OLMo,r1,Gaskell_The_old_nurses,T4,True,0.6515606341469832
+OLMo 3.1 32B,32,OLMo,r2,Gaskell_The_old_nurses,T4,True,0.669555296852451
+OLMo 3.1 32B,32,OLMo,r3,Gaskell_The_old_nurses,T4,True,0.6788253739981552
+Qwen3.8 27B,27,Qwen,r1,Gaskell_The_old_nurses,T4,True,0.8071413299029518
+Qwen3.8 27B,27,Qwen,r2,Gaskell_The_old_nurses,T4,True,0.7969362439714816
+Qwen3.8 27B,27,Qwen,r3,Gaskell_The_old_nurses,T4,True,0.8130701784619757
+Qwen3 4B,4,Qwen,r1,Gaskell_The_old_nurses,T4,True,0.623395354589669
+Qwen3 4B,4,Qwen,r2,Gaskell_The_old_nurses,T4,True,0.6186937776725021
+Qwen3 4B,4,Qwen,r3,Gaskell_The_old_nurses,T4,True,0.6181993395920862
+Gemma 4 31B,31,Gemma,r1,Hemingway_The_killers,T1,True,0.5429597611974336
+Gemma 4 31B,31,Gemma,r2,Hemingway_The_killers,T1,True,0.534204917956534
+Gemma 4 31B,31,Gemma,r3,Hemingway_The_killers,T1,True,0.5362458349240061
+Mistral Small 3.2 24B,24,Mistral,r1,Hemingway_The_killers,T1,True,0.35106944036311616
+Mistral Small 3.2 24B,24,Mistral,r2,Hemingway_The_killers,T1,True,0.4068640666061415
+Mistral Small 3.2 24B,24,Mistral,r3,Hemingway_The_killers,T1,True,0.38973629962856376
+OLMo 3.1 32B,32,OLMo,r1,Hemingway_The_killers,T1,True,0.2686796176752809
+OLMo 3.1 32B,32,OLMo,r2,Hemingway_The_killers,T1,True,0.25770514881095247
+OLMo 3.1 32B,32,OLMo,r3,Hemingway_The_killers,T1,True,0.2739723982390868
+Qwen3.8 27B,27,Qwen,r1,Hemingway_The_killers,T1,True,0.4480471160598163
+Qwen3.8 27B,27,Qwen,r2,Hemingway_The_killers,T1,True,0.4246801248060119
+Qwen3.8 27B,27,Qwen,r3,Hemingway_The_killers,T1,True,0.43737323476842116
+Qwen3 4B,4,Qwen,r1,Hemingway_The_killers,T1,True,0.26349492358083376
+Qwen3 4B,4,Qwen,r2,Hemingway_The_killers,T1,True,0.27879999412549206
+Qwen3 4B,4,Qwen,r3,Hemingway_The_killers,T1,True,0.26593630898053866
+Gemma 4 31B,31,Gemma,r1,Hemingway_The_killers,T2,True,0.11585139445271408
+Gemma 4 31B,31,Gemma,r2,Hemingway_The_killers,T2,True,0.115169970886558
+Gemma 4 31B,31,Gemma,r3,Hemingway_The_killers,T2,True,0.11341756559845963
+Mistral Small 3.2 24B,24,Mistral,r1,Hemingway_The_killers,T2,True,0.12667384130486278
+Mistral Small 3.2 24B,24,Mistral,r2,Hemingway_The_killers,T2,True,0.12838706305198835
+Mistral Small 3.2 24B,24,Mistral,r3,Hemingway_The_killers,T2,True,0.16330855478384607
+OLMo 3.1 32B,32,OLMo,r1,Hemingway_The_killers,T2,True,0.028459569798961998
+OLMo 3.1 32B,32,OLMo,r2,Hemingway_The_killers,T2,True,0.009431268155757669
+OLMo 3.1 32B,32,OLMo,r3,Hemingway_The_killers,T2,True,0.023777024038268146
+Qwen3.8 27B,27,Qwen,r1,Hemingway_The_killers,T2,True,0.07471556307395805
+Qwen3.8 27B,27,Qwen,r2,Hemingway_The_killers,T2,True,0.0666921410025176
+Qwen3.8 27B,27,Qwen,r3,Hemingway_The_killers,T2,True,0.06491257179067053
+Qwen3 4B,4,Qwen,r1,Hemingway_The_killers,T2,True,-0.058179272834187876
+Qwen3 4B,4,Qwen,r2,Hemingway_The_killers,T2,True,-0.049846225788335835
+Qwen3 4B,4,Qwen,r3,Hemingway_The_killers,T2,True,-0.05477923568476914
+Gemma 4 31B,31,Gemma,r1,Hemingway_The_killers,T3,True,0.17672236945916717
+Gemma 4 31B,31,Gemma,r2,Hemingway_The_killers,T3,True,0.1643114483466573
+Gemma 4 31B,31,Gemma,r3,Hemingway_The_killers,T3,True,0.15764489970462678
+Mistral Small 3.2 24B,24,Mistral,r1,Hemingway_The_killers,T3,True,0.29301125491826263
+Mistral Small 3.2 24B,24,Mistral,r2,Hemingway_The_killers,T3,True,0.28847182508449104
+Mistral Small 3.2 24B,24,Mistral,r3,Hemingway_The_killers,T3,True,0.2542690728144656
+OLMo 3.1 32B,32,OLMo,r1,Hemingway_The_killers,T3,True,0.19497065891399779
+OLMo 3.1 32B,32,OLMo,r2,Hemingway_The_killers,T3,True,0.2102353023456871
+OLMo 3.1 32B,32,OLMo,r3,Hemingway_The_killers,T3,True,0.1998135961370985
+Qwen3.8 27B,27,Qwen,r1,Hemingway_The_killers,T3,True,0.2226059288782648
+Qwen3.8 27B,27,Qwen,r2,Hemingway_The_killers,T3,True,0.19860839088450205
+Qwen3.8 27B,27,Qwen,r3,Hemingway_The_killers,T3,True,0.1815362231668172
+Qwen3 4B,4,Qwen,r1,Hemingway_The_killers,T3,True,0.15061669285062457
+Qwen3 4B,4,Qwen,r2,Hemingway_The_killers,T3,True,0.1550109036952308
+Qwen3 4B,4,Qwen,r3,Hemingway_The_killers,T3,True,0.15531537175160687
+Gemma 4 31B,31,Gemma,r1,Hemingway_The_killers,T4,True,0.25493321052611806
+Gemma 4 31B,31,Gemma,r2,Hemingway_The_killers,T4,True,0.24300176617305994
+Gemma 4 31B,31,Gemma,r3,Hemingway_The_killers,T4,True,0.24291695927032558
+Mistral Small 3.2 24B,24,Mistral,r1,Hemingway_The_killers,T4,True,0.24500318647979788
+Mistral Small 3.2 24B,24,Mistral,r2,Hemingway_The_killers,T4,True,0.20634957235945986
+Mistral Small 3.2 24B,24,Mistral,r3,Hemingway_The_killers,T4,True,0.24485213069115738
+OLMo 3.1 32B,32,OLMo,r1,Hemingway_The_killers,T4,True,0.18166927053104295
+OLMo 3.1 32B,32,OLMo,r2,Hemingway_The_killers,T4,True,0.195647449441294
+OLMo 3.1 32B,32,OLMo,r3,Hemingway_The_killers,T4,True,0.18472197132651075
+Qwen3.8 27B,27,Qwen,r1,Hemingway_The_killers,T4,True,0.2706320413160391
+Qwen3.8 27B,27,Qwen,r2,Hemingway_The_killers,T4,True,0.2839936104190858
+Qwen3.8 27B,27,Qwen,r3,Hemingway_The_killers,T4,True,0.27158456704760553
+Qwen3 4B,4,Qwen,r1,Hemingway_The_killers,T4,True,0.18870033958098606
+Qwen3 4B,4,Qwen,r2,Hemingway_The_killers,T4,True,0.1878057290224644
+Qwen3 4B,4,Qwen,r3,Hemingway_The_killers,T4,True,0.18710424494675043
+Gemma 4 31B,31,Gemma,r1,Marks_Wedding_Day,T1,True,0.12485231806124003
+Gemma 4 31B,31,Gemma,r2,Marks_Wedding_Day,T1,True,0.12485231806124003
+Gemma 4 31B,31,Gemma,r3,Marks_Wedding_Day,T1,True,0.10773168274798305
+Mistral Small 3.2 24B,24,Mistral,r1,Marks_Wedding_Day,T1,True,0.25735529542612146
+Mistral Small 3.2 24B,24,Mistral,r2,Marks_Wedding_Day,T1,True,0.1075742396181815
+Mistral Small 3.2 24B,24,Mistral,r3,Marks_Wedding_Day,T1,True,0.1762312995826376
+OLMo 3.1 32B,32,OLMo,r1,Marks_Wedding_Day,T1,True,0.30132884222685863
+OLMo 3.1 32B,32,OLMo,r2,Marks_Wedding_Day,T1,True,0.28536583020816253
+OLMo 3.1 32B,32,OLMo,r3,Marks_Wedding_Day,T1,True,0.28965843574208877
+Qwen3.8 27B,27,Qwen,r1,Marks_Wedding_Day,T1,True,0.15080086092239176
+Qwen3.8 27B,27,Qwen,r2,Marks_Wedding_Day,T1,True,0.19497886453633356
+Qwen3.8 27B,27,Qwen,r3,Marks_Wedding_Day,T1,True,0.20891585105376678
+Qwen3 4B,4,Qwen,r1,Marks_Wedding_Day,T1,True,0.2192821933132989
+Qwen3 4B,4,Qwen,r2,Marks_Wedding_Day,T1,True,0.21067836916826926
+Qwen3 4B,4,Qwen,r3,Marks_Wedding_Day,T1,True,0.2084076859150042
+Gemma 4 31B,31,Gemma,r1,Marks_Wedding_Day,T2,False,
+Gemma 4 31B,31,Gemma,r2,Marks_Wedding_Day,T2,False,
+Gemma 4 31B,31,Gemma,r3,Marks_Wedding_Day,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Marks_Wedding_Day,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Marks_Wedding_Day,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Marks_Wedding_Day,T2,False,
+OLMo 3.1 32B,32,OLMo,r1,Marks_Wedding_Day,T2,False,
+OLMo 3.1 32B,32,OLMo,r2,Marks_Wedding_Day,T2,False,
+OLMo 3.1 32B,32,OLMo,r3,Marks_Wedding_Day,T2,False,
+Qwen3.8 27B,27,Qwen,r1,Marks_Wedding_Day,T2,False,
+Qwen3.8 27B,27,Qwen,r2,Marks_Wedding_Day,T2,False,
+Qwen3.8 27B,27,Qwen,r3,Marks_Wedding_Day,T2,False,
+Qwen3 4B,4,Qwen,r1,Marks_Wedding_Day,T2,False,
+Qwen3 4B,4,Qwen,r2,Marks_Wedding_Day,T2,False,
+Qwen3 4B,4,Qwen,r3,Marks_Wedding_Day,T2,False,
+Gemma 4 31B,31,Gemma,r1,Marks_Wedding_Day,T3,True,0.19564393961049487
+Gemma 4 31B,31,Gemma,r2,Marks_Wedding_Day,T3,True,0.18867098632906262
+Gemma 4 31B,31,Gemma,r3,Marks_Wedding_Day,T3,True,0.19564393961049487
+Mistral Small 3.2 24B,24,Mistral,r1,Marks_Wedding_Day,T3,True,0.06544066416851882
+Mistral Small 3.2 24B,24,Mistral,r2,Marks_Wedding_Day,T3,True,0.20657854451116145
+Mistral Small 3.2 24B,24,Mistral,r3,Marks_Wedding_Day,T3,True,0.13859030710034484
+OLMo 3.1 32B,32,OLMo,r1,Marks_Wedding_Day,T3,True,0.2471206148941079
+OLMo 3.1 32B,32,OLMo,r2,Marks_Wedding_Day,T3,True,0.2587959917258151
+OLMo 3.1 32B,32,OLMo,r3,Marks_Wedding_Day,T3,True,0.29540728491651713
+Qwen3.8 27B,27,Qwen,r1,Marks_Wedding_Day,T3,True,0.3107342384097444
+Qwen3.8 27B,27,Qwen,r2,Marks_Wedding_Day,T3,True,0.27688264597239576
+Qwen3.8 27B,27,Qwen,r3,Marks_Wedding_Day,T3,True,0.20735494275066055
+Qwen3 4B,4,Qwen,r1,Marks_Wedding_Day,T3,True,0.051754346159906824
+Qwen3 4B,4,Qwen,r2,Marks_Wedding_Day,T3,True,0.07036022087819983
+Qwen3 4B,4,Qwen,r3,Marks_Wedding_Day,T3,True,0.07919591356177391
+Gemma 4 31B,31,Gemma,r1,Marks_Wedding_Day,T4,False,
+Gemma 4 31B,31,Gemma,r2,Marks_Wedding_Day,T4,False,
+Gemma 4 31B,31,Gemma,r3,Marks_Wedding_Day,T4,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Marks_Wedding_Day,T4,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Marks_Wedding_Day,T4,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Marks_Wedding_Day,T4,False,
+OLMo 3.1 32B,32,OLMo,r1,Marks_Wedding_Day,T4,False,
+OLMo 3.1 32B,32,OLMo,r2,Marks_Wedding_Day,T4,False,
+OLMo 3.1 32B,32,OLMo,r3,Marks_Wedding_Day,T4,False,
+Qwen3.8 27B,27,Qwen,r1,Marks_Wedding_Day,T4,False,
+Qwen3.8 27B,27,Qwen,r2,Marks_Wedding_Day,T4,False,
+Qwen3.8 27B,27,Qwen,r3,Marks_Wedding_Day,T4,False,
+Qwen3 4B,4,Qwen,r1,Marks_Wedding_Day,T4,False,
+Qwen3 4B,4,Qwen,r2,Marks_Wedding_Day,T4,False,
+Qwen3 4B,4,Qwen,r3,Marks_Wedding_Day,T4,False,
+Gemma 4 31B,31,Gemma,r1,Munro_Defensive_Diamond,T1,False,
+Gemma 4 31B,31,Gemma,r2,Munro_Defensive_Diamond,T1,False,
+Gemma 4 31B,31,Gemma,r3,Munro_Defensive_Diamond,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Munro_Defensive_Diamond,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Munro_Defensive_Diamond,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Munro_Defensive_Diamond,T1,False,
+OLMo 3.1 32B,32,OLMo,r1,Munro_Defensive_Diamond,T1,False,
+OLMo 3.1 32B,32,OLMo,r2,Munro_Defensive_Diamond,T1,False,
+OLMo 3.1 32B,32,OLMo,r3,Munro_Defensive_Diamond,T1,False,
+Qwen3.8 27B,27,Qwen,r1,Munro_Defensive_Diamond,T1,False,
+Qwen3.8 27B,27,Qwen,r2,Munro_Defensive_Diamond,T1,False,
+Qwen3.8 27B,27,Qwen,r3,Munro_Defensive_Diamond,T1,False,
+Qwen3 4B,4,Qwen,r1,Munro_Defensive_Diamond,T1,False,
+Qwen3 4B,4,Qwen,r2,Munro_Defensive_Diamond,T1,False,
+Qwen3 4B,4,Qwen,r3,Munro_Defensive_Diamond,T1,False,
+Gemma 4 31B,31,Gemma,r1,Munro_Defensive_Diamond,T2,False,
+Gemma 4 31B,31,Gemma,r2,Munro_Defensive_Diamond,T2,False,
+Gemma 4 31B,31,Gemma,r3,Munro_Defensive_Diamond,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Munro_Defensive_Diamond,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Munro_Defensive_Diamond,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Munro_Defensive_Diamond,T2,False,
+OLMo 3.1 32B,32,OLMo,r1,Munro_Defensive_Diamond,T2,False,
+OLMo 3.1 32B,32,OLMo,r2,Munro_Defensive_Diamond,T2,False,
+OLMo 3.1 32B,32,OLMo,r3,Munro_Defensive_Diamond,T2,False,
+Qwen3.8 27B,27,Qwen,r1,Munro_Defensive_Diamond,T2,False,
+Qwen3.8 27B,27,Qwen,r2,Munro_Defensive_Diamond,T2,False,
+Qwen3.8 27B,27,Qwen,r3,Munro_Defensive_Diamond,T2,False,
+Qwen3 4B,4,Qwen,r1,Munro_Defensive_Diamond,T2,False,
+Qwen3 4B,4,Qwen,r2,Munro_Defensive_Diamond,T2,False,
+Qwen3 4B,4,Qwen,r3,Munro_Defensive_Diamond,T2,False,
+Gemma 4 31B,31,Gemma,r1,Munro_Defensive_Diamond,T3,True,0.18241808369773815
+Gemma 4 31B,31,Gemma,r2,Munro_Defensive_Diamond,T3,True,0.17476775443221215
+Gemma 4 31B,31,Gemma,r3,Munro_Defensive_Diamond,T3,True,0.11370755216435709
+Mistral Small 3.2 24B,24,Mistral,r1,Munro_Defensive_Diamond,T3,True,0.01533295577614958
+Mistral Small 3.2 24B,24,Mistral,r2,Munro_Defensive_Diamond,T3,True,0.12907523108552665
+Mistral Small 3.2 24B,24,Mistral,r3,Munro_Defensive_Diamond,T3,True,0.10461615356316757
+OLMo 3.1 32B,32,OLMo,r1,Munro_Defensive_Diamond,T3,True,0.25228916534882206
+OLMo 3.1 32B,32,OLMo,r2,Munro_Defensive_Diamond,T3,True,0.3010751635416598
+OLMo 3.1 32B,32,OLMo,r3,Munro_Defensive_Diamond,T3,True,0.3542263299798596
+Qwen3.8 27B,27,Qwen,r1,Munro_Defensive_Diamond,T3,True,-0.11857451761690292
+Qwen3.8 27B,27,Qwen,r2,Munro_Defensive_Diamond,T3,True,-0.13202181890116854
+Qwen3.8 27B,27,Qwen,r3,Munro_Defensive_Diamond,T3,True,-0.13857228691120277
+Qwen3 4B,4,Qwen,r1,Munro_Defensive_Diamond,T3,True,-0.004538513339722951
+Qwen3 4B,4,Qwen,r2,Munro_Defensive_Diamond,T3,True,-0.006057897910550469
+Qwen3 4B,4,Qwen,r3,Munro_Defensive_Diamond,T3,True,0.0030300102717748445
+Gemma 4 31B,31,Gemma,r1,Munro_Defensive_Diamond,T4,True,0.4618875427994163
+Gemma 4 31B,31,Gemma,r2,Munro_Defensive_Diamond,T4,True,0.4618875427994163
+Gemma 4 31B,31,Gemma,r3,Munro_Defensive_Diamond,T4,True,0.47532679666148975
+Mistral Small 3.2 24B,24,Mistral,r1,Munro_Defensive_Diamond,T4,True,0.434481051685112
+Mistral Small 3.2 24B,24,Mistral,r2,Munro_Defensive_Diamond,T4,True,0.27368300395928236
+Mistral Small 3.2 24B,24,Mistral,r3,Munro_Defensive_Diamond,T4,True,0.5042981144998432
+OLMo 3.1 32B,32,OLMo,r1,Munro_Defensive_Diamond,T4,True,0.34499016345133376
+OLMo 3.1 32B,32,OLMo,r2,Munro_Defensive_Diamond,T4,True,0.3990507368857177
+OLMo 3.1 32B,32,OLMo,r3,Munro_Defensive_Diamond,T4,True,0.3540247326696817
+Qwen3.8 27B,27,Qwen,r1,Munro_Defensive_Diamond,T4,True,0.42924489590841286
+Qwen3.8 27B,27,Qwen,r2,Munro_Defensive_Diamond,T4,True,0.3606920826302001
+Qwen3.8 27B,27,Qwen,r3,Munro_Defensive_Diamond,T4,True,0.4351198229534795
+Qwen3 4B,4,Qwen,r1,Munro_Defensive_Diamond,T4,True,0.24264031593439914
+Qwen3 4B,4,Qwen,r2,Munro_Defensive_Diamond,T4,True,0.24264031593439914
+Qwen3 4B,4,Qwen,r3,Munro_Defensive_Diamond,T4,True,0.25004820102204056
+Gemma 4 31B,31,Gemma,r1,Nesbit_The_Semi-detached,T1,True,0.3557505950671983
+Gemma 4 31B,31,Gemma,r2,Nesbit_The_Semi-detached,T1,True,0.38589489545933514
+Gemma 4 31B,31,Gemma,r3,Nesbit_The_Semi-detached,T1,True,0.3557505950671983
+Mistral Small 3.2 24B,24,Mistral,r1,Nesbit_The_Semi-detached,T1,True,0.30955323512463284
+Mistral Small 3.2 24B,24,Mistral,r2,Nesbit_The_Semi-detached,T1,True,0.3223073786666029
+Mistral Small 3.2 24B,24,Mistral,r3,Nesbit_The_Semi-detached,T1,True,0.3300614558463121
+OLMo 3.1 32B,32,OLMo,r1,Nesbit_The_Semi-detached,T1,True,0.2632147425547219
+OLMo 3.1 32B,32,OLMo,r2,Nesbit_The_Semi-detached,T1,True,0.28135166807196477
+OLMo 3.1 32B,32,OLMo,r3,Nesbit_The_Semi-detached,T1,True,0.29949769889770445
+Qwen3.8 27B,27,Qwen,r1,Nesbit_The_Semi-detached,T1,True,0.4145938402917161
+Qwen3.8 27B,27,Qwen,r2,Nesbit_The_Semi-detached,T1,True,0.3796515764581241
+Qwen3.8 27B,27,Qwen,r3,Nesbit_The_Semi-detached,T1,True,0.3843118720575122
+Qwen3 4B,4,Qwen,r1,Nesbit_The_Semi-detached,T1,True,0.4738247236746556
+Qwen3 4B,4,Qwen,r2,Nesbit_The_Semi-detached,T1,True,0.46348266702912894
+Qwen3 4B,4,Qwen,r3,Nesbit_The_Semi-detached,T1,True,0.45327338989101845
+Gemma 4 31B,31,Gemma,r1,Nesbit_The_Semi-detached,T2,False,
+Gemma 4 31B,31,Gemma,r2,Nesbit_The_Semi-detached,T2,False,
+Gemma 4 31B,31,Gemma,r3,Nesbit_The_Semi-detached,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Nesbit_The_Semi-detached,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Nesbit_The_Semi-detached,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Nesbit_The_Semi-detached,T2,False,
+OLMo 3.1 32B,32,OLMo,r1,Nesbit_The_Semi-detached,T2,False,
+OLMo 3.1 32B,32,OLMo,r2,Nesbit_The_Semi-detached,T2,False,
+OLMo 3.1 32B,32,OLMo,r3,Nesbit_The_Semi-detached,T2,False,
+Qwen3.8 27B,27,Qwen,r1,Nesbit_The_Semi-detached,T2,False,
+Qwen3.8 27B,27,Qwen,r2,Nesbit_The_Semi-detached,T2,False,
+Qwen3.8 27B,27,Qwen,r3,Nesbit_The_Semi-detached,T2,False,
+Qwen3 4B,4,Qwen,r1,Nesbit_The_Semi-detached,T2,False,
+Qwen3 4B,4,Qwen,r2,Nesbit_The_Semi-detached,T2,False,
+Qwen3 4B,4,Qwen,r3,Nesbit_The_Semi-detached,T2,False,
+Gemma 4 31B,31,Gemma,r1,Nesbit_The_Semi-detached,T3,True,0.07514167497185816
+Gemma 4 31B,31,Gemma,r2,Nesbit_The_Semi-detached,T3,True,0.1271955983356119
+Gemma 4 31B,31,Gemma,r3,Nesbit_The_Semi-detached,T3,True,0.0822593553958414
+Mistral Small 3.2 24B,24,Mistral,r1,Nesbit_The_Semi-detached,T3,True,0.32389147754067793
+Mistral Small 3.2 24B,24,Mistral,r2,Nesbit_The_Semi-detached,T3,True,0.25639000098004655
+Mistral Small 3.2 24B,24,Mistral,r3,Nesbit_The_Semi-detached,T3,True,0.2751327057429488
+OLMo 3.1 32B,32,OLMo,r1,Nesbit_The_Semi-detached,T3,True,0.1566176963602466
+OLMo 3.1 32B,32,OLMo,r2,Nesbit_The_Semi-detached,T3,True,0.2114446289164555
+OLMo 3.1 32B,32,OLMo,r3,Nesbit_The_Semi-detached,T3,True,0.1933118768572625
+Qwen3.8 27B,27,Qwen,r1,Nesbit_The_Semi-detached,T3,True,0.034737604819584884
+Qwen3.8 27B,27,Qwen,r2,Nesbit_The_Semi-detached,T3,True,0.09044874016681408
+Qwen3.8 27B,27,Qwen,r3,Nesbit_The_Semi-detached,T3,True,0.09109650560224361
+Qwen3 4B,4,Qwen,r1,Nesbit_The_Semi-detached,T3,True,0.04872861875753893
+Qwen3 4B,4,Qwen,r2,Nesbit_The_Semi-detached,T3,True,0.06859195097882761
+Qwen3 4B,4,Qwen,r3,Nesbit_The_Semi-detached,T3,True,0.06787779039114733
+Gemma 4 31B,31,Gemma,r1,Nesbit_The_Semi-detached,T4,True,0.4611217267479228
+Gemma 4 31B,31,Gemma,r2,Nesbit_The_Semi-detached,T4,True,0.45367844363485244
+Gemma 4 31B,31,Gemma,r3,Nesbit_The_Semi-detached,T4,True,0.469781894536057
+Mistral Small 3.2 24B,24,Mistral,r1,Nesbit_The_Semi-detached,T4,True,0.48820211659995366
+Mistral Small 3.2 24B,24,Mistral,r2,Nesbit_The_Semi-detached,T4,True,0.55274463551122
+Mistral Small 3.2 24B,24,Mistral,r3,Nesbit_The_Semi-detached,T4,True,0.5234071089260808
+OLMo 3.1 32B,32,OLMo,r1,Nesbit_The_Semi-detached,T4,True,0.551575017985541
+OLMo 3.1 32B,32,OLMo,r2,Nesbit_The_Semi-detached,T4,True,0.5376232507725829
+OLMo 3.1 32B,32,OLMo,r3,Nesbit_The_Semi-detached,T4,True,0.5518516076976139
+Qwen3.8 27B,27,Qwen,r1,Nesbit_The_Semi-detached,T4,True,0.5923360270032758
+Qwen3.8 27B,27,Qwen,r2,Nesbit_The_Semi-detached,T4,True,0.577310303912831
+Qwen3.8 27B,27,Qwen,r3,Nesbit_The_Semi-detached,T4,True,0.5633947419102404
+Qwen3 4B,4,Qwen,r1,Nesbit_The_Semi-detached,T4,True,0.4495568906042286
+Qwen3 4B,4,Qwen,r2,Nesbit_The_Semi-detached,T4,True,0.43440471861248575
+Qwen3 4B,4,Qwen,r3,Nesbit_The_Semi-detached,T4,True,0.4495568906042286
+Gemma 4 31B,31,Gemma,r1,Wells_Diamond_Maker,T1,True,0.20738385518356744
+Gemma 4 31B,31,Gemma,r2,Wells_Diamond_Maker,T1,True,0.20632763386877156
+Gemma 4 31B,31,Gemma,r3,Wells_Diamond_Maker,T1,True,0.20738385518356744
+Mistral Small 3.2 24B,24,Mistral,r1,Wells_Diamond_Maker,T1,True,0.1461265004681713
+Mistral Small 3.2 24B,24,Mistral,r2,Wells_Diamond_Maker,T1,True,0.1054570772743622
+Mistral Small 3.2 24B,24,Mistral,r3,Wells_Diamond_Maker,T1,True,0.15869522935844696
+OLMo 3.1 32B,32,OLMo,r1,Wells_Diamond_Maker,T1,True,0.1027202546228085
+OLMo 3.1 32B,32,OLMo,r2,Wells_Diamond_Maker,T1,True,0.08360757098317025
+OLMo 3.1 32B,32,OLMo,r3,Wells_Diamond_Maker,T1,True,0.10624468501786807
+Qwen3.8 27B,27,Qwen,r1,Wells_Diamond_Maker,T1,True,0.16330531508135457
+Qwen3.8 27B,27,Qwen,r2,Wells_Diamond_Maker,T1,True,0.08974206963278175
+Qwen3.8 27B,27,Qwen,r3,Wells_Diamond_Maker,T1,True,0.11944351684627365
+Qwen3 4B,4,Qwen,r1,Wells_Diamond_Maker,T1,True,0.11850436956347152
+Qwen3 4B,4,Qwen,r2,Wells_Diamond_Maker,T1,True,0.1134156308301519
+Qwen3 4B,4,Qwen,r3,Wells_Diamond_Maker,T1,True,0.11107465257214129
+Gemma 4 31B,31,Gemma,r1,Wells_Diamond_Maker,T2,False,
+Gemma 4 31B,31,Gemma,r2,Wells_Diamond_Maker,T2,False,
+Gemma 4 31B,31,Gemma,r3,Wells_Diamond_Maker,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Wells_Diamond_Maker,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Wells_Diamond_Maker,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Wells_Diamond_Maker,T2,False,
+OLMo 3.1 32B,32,OLMo,r1,Wells_Diamond_Maker,T2,False,
+OLMo 3.1 32B,32,OLMo,r2,Wells_Diamond_Maker,T2,False,
+OLMo 3.1 32B,32,OLMo,r3,Wells_Diamond_Maker,T2,False,
+Qwen3.8 27B,27,Qwen,r1,Wells_Diamond_Maker,T2,False,
+Qwen3.8 27B,27,Qwen,r2,Wells_Diamond_Maker,T2,False,
+Qwen3.8 27B,27,Qwen,r3,Wells_Diamond_Maker,T2,False,
+Qwen3 4B,4,Qwen,r1,Wells_Diamond_Maker,T2,False,
+Qwen3 4B,4,Qwen,r2,Wells_Diamond_Maker,T2,False,
+Qwen3 4B,4,Qwen,r3,Wells_Diamond_Maker,T2,False,
+Gemma 4 31B,31,Gemma,r1,Wells_Diamond_Maker,T3,True,0.15189560937488342
+Gemma 4 31B,31,Gemma,r2,Wells_Diamond_Maker,T3,True,0.15469694996635228
+Gemma 4 31B,31,Gemma,r3,Wells_Diamond_Maker,T3,True,0.1590027824476989
+Mistral Small 3.2 24B,24,Mistral,r1,Wells_Diamond_Maker,T3,True,-0.015973453573358137
+Mistral Small 3.2 24B,24,Mistral,r2,Wells_Diamond_Maker,T3,True,0.0842805148668876
+Mistral Small 3.2 24B,24,Mistral,r3,Wells_Diamond_Maker,T3,True,0.07516743371134861
+OLMo 3.1 32B,32,OLMo,r1,Wells_Diamond_Maker,T3,True,0.10855210594969535
+OLMo 3.1 32B,32,OLMo,r2,Wells_Diamond_Maker,T3,True,0.07883592695578935
+OLMo 3.1 32B,32,OLMo,r3,Wells_Diamond_Maker,T3,True,0.07779554347459071
+Qwen3.8 27B,27,Qwen,r1,Wells_Diamond_Maker,T3,True,0.06533472548662762
+Qwen3.8 27B,27,Qwen,r2,Wells_Diamond_Maker,T3,True,0.10647145537605969
+Qwen3.8 27B,27,Qwen,r3,Wells_Diamond_Maker,T3,True,0.033679707151480165
+Qwen3 4B,4,Qwen,r1,Wells_Diamond_Maker,T3,True,0.049978984238325364
+Qwen3 4B,4,Qwen,r2,Wells_Diamond_Maker,T3,True,0.05947215674764091
+Qwen3 4B,4,Qwen,r3,Wells_Diamond_Maker,T3,True,0.050054483767742186
+Gemma 4 31B,31,Gemma,r1,Wells_Diamond_Maker,T4,True,0.22886513333769595
+Gemma 4 31B,31,Gemma,r2,Wells_Diamond_Maker,T4,True,0.22886513333769595
+Gemma 4 31B,31,Gemma,r3,Wells_Diamond_Maker,T4,True,0.23214395079418534
+Mistral Small 3.2 24B,24,Mistral,r1,Wells_Diamond_Maker,T4,True,0.2346205268459222
+Mistral Small 3.2 24B,24,Mistral,r2,Wells_Diamond_Maker,T4,True,0.2375136693373251
+Mistral Small 3.2 24B,24,Mistral,r3,Wells_Diamond_Maker,T4,True,0.2306263601305089
+OLMo 3.1 32B,32,OLMo,r1,Wells_Diamond_Maker,T4,True,0.1415346392915771
+OLMo 3.1 32B,32,OLMo,r2,Wells_Diamond_Maker,T4,True,0.1799286464435046
+OLMo 3.1 32B,32,OLMo,r3,Wells_Diamond_Maker,T4,True,0.1451618863645442
+Qwen3.8 27B,27,Qwen,r1,Wells_Diamond_Maker,T4,True,0.2608757534114205
+Qwen3.8 27B,27,Qwen,r2,Wells_Diamond_Maker,T4,True,0.2668601589697114
+Qwen3.8 27B,27,Qwen,r3,Wells_Diamond_Maker,T4,True,0.24815757267471794
+Qwen3 4B,4,Qwen,r1,Wells_Diamond_Maker,T4,True,0.1747474840048721
+Qwen3 4B,4,Qwen,r2,Wells_Diamond_Maker,T4,True,0.16962950943576868
+Qwen3 4B,4,Qwen,r3,Wells_Diamond_Maker,T4,True,0.16807149463658086
+Gemma 4 31B,31,Gemma,r1,Wharton_Miss_Mary,T1,True,0.25867422255448536
+Gemma 4 31B,31,Gemma,r2,Wharton_Miss_Mary,T1,True,0.24513047159578116
+Gemma 4 31B,31,Gemma,r3,Wharton_Miss_Mary,T1,True,0.24115422823299829
+Mistral Small 3.2 24B,24,Mistral,r1,Wharton_Miss_Mary,T1,True,0.11142443007701533
+Mistral Small 3.2 24B,24,Mistral,r2,Wharton_Miss_Mary,T1,True,0.11423020314880847
+Mistral Small 3.2 24B,24,Mistral,r3,Wharton_Miss_Mary,T1,True,0.11212076454783834
+OLMo 3.1 32B,32,OLMo,r1,Wharton_Miss_Mary,T1,True,0.12458250312181743
+OLMo 3.1 32B,32,OLMo,r2,Wharton_Miss_Mary,T1,True,0.16626757093014616
+OLMo 3.1 32B,32,OLMo,r3,Wharton_Miss_Mary,T1,True,0.1593968463245931
+Qwen3.8 27B,27,Qwen,r1,Wharton_Miss_Mary,T1,True,0.2694172040808669
+Qwen3.8 27B,27,Qwen,r2,Wharton_Miss_Mary,T1,True,0.2448700259154554
+Qwen3.8 27B,27,Qwen,r3,Wharton_Miss_Mary,T1,True,0.2659649118270242
+Qwen3 4B,4,Qwen,r1,Wharton_Miss_Mary,T1,True,0.19939074428376508
+Qwen3 4B,4,Qwen,r2,Wharton_Miss_Mary,T1,True,0.20749914414086576
+Qwen3 4B,4,Qwen,r3,Wharton_Miss_Mary,T1,True,0.18842179365324543
+Gemma 4 31B,31,Gemma,r1,Wharton_Miss_Mary,T2,True,-0.0698838291120899
+Gemma 4 31B,31,Gemma,r2,Wharton_Miss_Mary,T2,True,-0.06992488311313456
+Gemma 4 31B,31,Gemma,r3,Wharton_Miss_Mary,T2,True,-0.06992488311313456
+Mistral Small 3.2 24B,24,Mistral,r1,Wharton_Miss_Mary,T2,True,0.029441841163870126
+Mistral Small 3.2 24B,24,Mistral,r2,Wharton_Miss_Mary,T2,True,0.02923935451079574
+Mistral Small 3.2 24B,24,Mistral,r3,Wharton_Miss_Mary,T2,True,0.03216603256075225
+OLMo 3.1 32B,32,OLMo,r1,Wharton_Miss_Mary,T2,True,0.051617190935831614
+OLMo 3.1 32B,32,OLMo,r2,Wharton_Miss_Mary,T2,True,0.05620687285780921
+OLMo 3.1 32B,32,OLMo,r3,Wharton_Miss_Mary,T2,True,0.02720248092990011
+Qwen3.8 27B,27,Qwen,r1,Wharton_Miss_Mary,T2,True,-0.08323033024406243
+Qwen3.8 27B,27,Qwen,r2,Wharton_Miss_Mary,T2,True,-0.0804158020047825
+Qwen3.8 27B,27,Qwen,r3,Wharton_Miss_Mary,T2,True,-0.07875639179131848
+Qwen3 4B,4,Qwen,r1,Wharton_Miss_Mary,T2,True,-0.0427956353966899
+Qwen3 4B,4,Qwen,r2,Wharton_Miss_Mary,T2,True,-0.042347571565552834
+Qwen3 4B,4,Qwen,r3,Wharton_Miss_Mary,T2,True,-0.05814743440944596
+Gemma 4 31B,31,Gemma,r1,Wharton_Miss_Mary,T3,True,0.06822113151594665
+Gemma 4 31B,31,Gemma,r2,Wharton_Miss_Mary,T3,True,0.060205857232697994
+Gemma 4 31B,31,Gemma,r3,Wharton_Miss_Mary,T3,True,0.07212469128079957
+Mistral Small 3.2 24B,24,Mistral,r1,Wharton_Miss_Mary,T3,True,0.06419223802826994
+Mistral Small 3.2 24B,24,Mistral,r2,Wharton_Miss_Mary,T3,True,0.03622306822618475
+Mistral Small 3.2 24B,24,Mistral,r3,Wharton_Miss_Mary,T3,True,0.010738206152543499
+OLMo 3.1 32B,32,OLMo,r1,Wharton_Miss_Mary,T3,True,0.07360715609394784
+OLMo 3.1 32B,32,OLMo,r2,Wharton_Miss_Mary,T3,True,0.07140380470583892
+OLMo 3.1 32B,32,OLMo,r3,Wharton_Miss_Mary,T3,True,0.08955777599252923
+Qwen3.8 27B,27,Qwen,r1,Wharton_Miss_Mary,T3,True,0.07016641407549638
+Qwen3.8 27B,27,Qwen,r2,Wharton_Miss_Mary,T3,True,0.050989840765549764
+Qwen3.8 27B,27,Qwen,r3,Wharton_Miss_Mary,T3,True,0.05334704011374162
+Qwen3 4B,4,Qwen,r1,Wharton_Miss_Mary,T3,True,0.03001161581214685
+Qwen3 4B,4,Qwen,r2,Wharton_Miss_Mary,T3,True,0.03392158333967749
+Qwen3 4B,4,Qwen,r3,Wharton_Miss_Mary,T3,True,0.02542299476103131
+Gemma 4 31B,31,Gemma,r1,Wharton_Miss_Mary,T4,True,0.5555613872299976
+Gemma 4 31B,31,Gemma,r2,Wharton_Miss_Mary,T4,True,0.5588967460620138
+Gemma 4 31B,31,Gemma,r3,Wharton_Miss_Mary,T4,True,0.5532119995957617
+Mistral Small 3.2 24B,24,Mistral,r1,Wharton_Miss_Mary,T4,True,0.47537513889945
+Mistral Small 3.2 24B,24,Mistral,r2,Wharton_Miss_Mary,T4,True,0.47806047615430486
+Mistral Small 3.2 24B,24,Mistral,r3,Wharton_Miss_Mary,T4,True,0.4938017285645455
+OLMo 3.1 32B,32,OLMo,r1,Wharton_Miss_Mary,T4,True,0.37308950105969213
+OLMo 3.1 32B,32,OLMo,r2,Wharton_Miss_Mary,T4,True,0.4008766349890177
+OLMo 3.1 32B,32,OLMo,r3,Wharton_Miss_Mary,T4,True,0.3885098335950241
+Qwen3.8 27B,27,Qwen,r1,Wharton_Miss_Mary,T4,True,0.5543661363067595
+Qwen3.8 27B,27,Qwen,r2,Wharton_Miss_Mary,T4,True,0.568105497720737
+Qwen3.8 27B,27,Qwen,r3,Wharton_Miss_Mary,T4,True,0.5369926075789605
+Qwen3 4B,4,Qwen,r1,Wharton_Miss_Mary,T4,True,0.34583059194329946
+Qwen3 4B,4,Qwen,r2,Wharton_Miss_Mary,T4,True,0.34275820969548654
+Qwen3 4B,4,Qwen,r3,Wharton_Miss_Mary,T4,True,0.35906933460339346
+Gemma 4 31B,31,Gemma,r1,Wilde_Devoted_Friend,T1,True,0.3016402465612284
+Gemma 4 31B,31,Gemma,r2,Wilde_Devoted_Friend,T1,True,0.2930951636887308
+Gemma 4 31B,31,Gemma,r3,Wilde_Devoted_Friend,T1,True,0.3016402465612284
+Mistral Small 3.2 24B,24,Mistral,r1,Wilde_Devoted_Friend,T1,True,0.30033465891232997
+Mistral Small 3.2 24B,24,Mistral,r2,Wilde_Devoted_Friend,T1,True,0.2635206827474631
+Mistral Small 3.2 24B,24,Mistral,r3,Wilde_Devoted_Friend,T1,True,0.3060898517379943
+OLMo 3.1 32B,32,OLMo,r1,Wilde_Devoted_Friend,T1,True,0.2805434299403306
+OLMo 3.1 32B,32,OLMo,r2,Wilde_Devoted_Friend,T1,True,0.2757142219968416
+OLMo 3.1 32B,32,OLMo,r3,Wilde_Devoted_Friend,T1,True,0.29693679029355813
+Qwen3.8 27B,27,Qwen,r1,Wilde_Devoted_Friend,T1,True,0.37648021950164795
+Qwen3.8 27B,27,Qwen,r2,Wilde_Devoted_Friend,T1,True,0.4049435026352136
+Qwen3.8 27B,27,Qwen,r3,Wilde_Devoted_Friend,T1,True,0.44638944134943376
+Qwen3 4B,4,Qwen,r1,Wilde_Devoted_Friend,T1,True,0.16742537029872975
+Qwen3 4B,4,Qwen,r2,Wilde_Devoted_Friend,T1,True,0.17078935567159956
+Qwen3 4B,4,Qwen,r3,Wilde_Devoted_Friend,T1,True,0.16722005579078975
+Gemma 4 31B,31,Gemma,r1,Wilde_Devoted_Friend,T2,True,0.18903290607417145
+Gemma 4 31B,31,Gemma,r2,Wilde_Devoted_Friend,T2,True,0.1871890230668377
+Gemma 4 31B,31,Gemma,r3,Wilde_Devoted_Friend,T2,True,0.18903290607417145
+Mistral Small 3.2 24B,24,Mistral,r1,Wilde_Devoted_Friend,T2,True,0.20237518554683376
+Mistral Small 3.2 24B,24,Mistral,r2,Wilde_Devoted_Friend,T2,True,0.3012737346531682
+Mistral Small 3.2 24B,24,Mistral,r3,Wilde_Devoted_Friend,T2,True,0.22093605776784558
+OLMo 3.1 32B,32,OLMo,r1,Wilde_Devoted_Friend,T2,True,0.12555670644758943
+OLMo 3.1 32B,32,OLMo,r2,Wilde_Devoted_Friend,T2,True,0.041439919385282874
+OLMo 3.1 32B,32,OLMo,r3,Wilde_Devoted_Friend,T2,True,0.14892986416102139
+Qwen3.8 27B,27,Qwen,r1,Wilde_Devoted_Friend,T2,True,0.13092337015875724
+Qwen3.8 27B,27,Qwen,r2,Wilde_Devoted_Friend,T2,True,0.1347871493400925
+Qwen3.8 27B,27,Qwen,r3,Wilde_Devoted_Friend,T2,True,0.13176310201990027
+Qwen3 4B,4,Qwen,r1,Wilde_Devoted_Friend,T2,True,0.17160861204488054
+Qwen3 4B,4,Qwen,r2,Wilde_Devoted_Friend,T2,True,0.17671275611103676
+Qwen3 4B,4,Qwen,r3,Wilde_Devoted_Friend,T2,True,0.17624664606464577
+Gemma 4 31B,31,Gemma,r1,Wilde_Devoted_Friend,T3,True,0.19283152907353232
+Gemma 4 31B,31,Gemma,r2,Wilde_Devoted_Friend,T3,True,0.16303140857955759
+Gemma 4 31B,31,Gemma,r3,Wilde_Devoted_Friend,T3,True,0.17521364665369224
+Mistral Small 3.2 24B,24,Mistral,r1,Wilde_Devoted_Friend,T3,True,0.21973503395552177
+Mistral Small 3.2 24B,24,Mistral,r2,Wilde_Devoted_Friend,T3,True,0.12908049493156143
+Mistral Small 3.2 24B,24,Mistral,r3,Wilde_Devoted_Friend,T3,True,0.10020790828505292
+OLMo 3.1 32B,32,OLMo,r1,Wilde_Devoted_Friend,T3,True,0.18983332746915127
+OLMo 3.1 32B,32,OLMo,r2,Wilde_Devoted_Friend,T3,True,0.19105766071226407
+OLMo 3.1 32B,32,OLMo,r3,Wilde_Devoted_Friend,T3,True,0.19701343374885535
+Qwen3.8 27B,27,Qwen,r1,Wilde_Devoted_Friend,T3,True,0.16253126464737322
+Qwen3.8 27B,27,Qwen,r2,Wilde_Devoted_Friend,T3,True,0.20485477350590908
+Qwen3.8 27B,27,Qwen,r3,Wilde_Devoted_Friend,T3,True,0.20457678452532216
+Qwen3 4B,4,Qwen,r1,Wilde_Devoted_Friend,T3,True,0.15174682395131087
+Qwen3 4B,4,Qwen,r2,Wilde_Devoted_Friend,T3,True,0.1576912406534982
+Qwen3 4B,4,Qwen,r3,Wilde_Devoted_Friend,T3,True,0.15915344678519222
+Gemma 4 31B,31,Gemma,r1,Wilde_Devoted_Friend,T4,True,0.44412625967044367
+Gemma 4 31B,31,Gemma,r2,Wilde_Devoted_Friend,T4,True,0.45276321015044196
+Gemma 4 31B,31,Gemma,r3,Wilde_Devoted_Friend,T4,True,0.44455625864448545
+Mistral Small 3.2 24B,24,Mistral,r1,Wilde_Devoted_Friend,T4,True,0.4208181144622621
+Mistral Small 3.2 24B,24,Mistral,r2,Wilde_Devoted_Friend,T4,True,0.36004266020326003
+Mistral Small 3.2 24B,24,Mistral,r3,Wilde_Devoted_Friend,T4,True,0.4185120640728694
+OLMo 3.1 32B,32,OLMo,r1,Wilde_Devoted_Friend,T4,True,0.3767502602741029
+OLMo 3.1 32B,32,OLMo,r2,Wilde_Devoted_Friend,T4,True,0.37937436240596645
+OLMo 3.1 32B,32,OLMo,r3,Wilde_Devoted_Friend,T4,True,0.3759392324860887
+Qwen3.8 27B,27,Qwen,r1,Wilde_Devoted_Friend,T4,True,0.5067114906603323
+Qwen3.8 27B,27,Qwen,r2,Wilde_Devoted_Friend,T4,True,0.5386104200826476
+Qwen3.8 27B,27,Qwen,r3,Wilde_Devoted_Friend,T4,True,0.5271544497026727
+Qwen3 4B,4,Qwen,r1,Wilde_Devoted_Friend,T4,True,0.1979829666508646
+Qwen3 4B,4,Qwen,r2,Wilde_Devoted_Friend,T4,True,0.20045739195143122
+Qwen3 4B,4,Qwen,r3,Wilde_Devoted_Friend,T4,True,0.20236853814491262
+Gemma 4 31B,31,Gemma,r1,Wilde_Model_Millionaire,T1,False,
+Gemma 4 31B,31,Gemma,r2,Wilde_Model_Millionaire,T1,False,
+Gemma 4 31B,31,Gemma,r3,Wilde_Model_Millionaire,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Wilde_Model_Millionaire,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Wilde_Model_Millionaire,T1,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Wilde_Model_Millionaire,T1,False,
+OLMo 3.1 32B,32,OLMo,r1,Wilde_Model_Millionaire,T1,False,
+OLMo 3.1 32B,32,OLMo,r2,Wilde_Model_Millionaire,T1,False,
+OLMo 3.1 32B,32,OLMo,r3,Wilde_Model_Millionaire,T1,False,
+Qwen3.8 27B,27,Qwen,r1,Wilde_Model_Millionaire,T1,False,
+Qwen3.8 27B,27,Qwen,r2,Wilde_Model_Millionaire,T1,False,
+Qwen3.8 27B,27,Qwen,r3,Wilde_Model_Millionaire,T1,False,
+Qwen3 4B,4,Qwen,r1,Wilde_Model_Millionaire,T1,False,
+Qwen3 4B,4,Qwen,r2,Wilde_Model_Millionaire,T1,False,
+Qwen3 4B,4,Qwen,r3,Wilde_Model_Millionaire,T1,False,
+Gemma 4 31B,31,Gemma,r1,Wilde_Model_Millionaire,T2,False,
+Gemma 4 31B,31,Gemma,r2,Wilde_Model_Millionaire,T2,False,
+Gemma 4 31B,31,Gemma,r3,Wilde_Model_Millionaire,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Wilde_Model_Millionaire,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Wilde_Model_Millionaire,T2,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Wilde_Model_Millionaire,T2,False,
+OLMo 3.1 32B,32,OLMo,r1,Wilde_Model_Millionaire,T2,False,
+OLMo 3.1 32B,32,OLMo,r2,Wilde_Model_Millionaire,T2,False,
+OLMo 3.1 32B,32,OLMo,r3,Wilde_Model_Millionaire,T2,False,
+Qwen3.8 27B,27,Qwen,r1,Wilde_Model_Millionaire,T2,False,
+Qwen3.8 27B,27,Qwen,r2,Wilde_Model_Millionaire,T2,False,
+Qwen3.8 27B,27,Qwen,r3,Wilde_Model_Millionaire,T2,False,
+Qwen3 4B,4,Qwen,r1,Wilde_Model_Millionaire,T2,False,
+Qwen3 4B,4,Qwen,r2,Wilde_Model_Millionaire,T2,False,
+Qwen3 4B,4,Qwen,r3,Wilde_Model_Millionaire,T2,False,
+Gemma 4 31B,31,Gemma,r1,Wilde_Model_Millionaire,T3,False,
+Gemma 4 31B,31,Gemma,r2,Wilde_Model_Millionaire,T3,False,
+Gemma 4 31B,31,Gemma,r3,Wilde_Model_Millionaire,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r1,Wilde_Model_Millionaire,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r2,Wilde_Model_Millionaire,T3,False,
+Mistral Small 3.2 24B,24,Mistral,r3,Wilde_Model_Millionaire,T3,False,
+OLMo 3.1 32B,32,OLMo,r1,Wilde_Model_Millionaire,T3,False,
+OLMo 3.1 32B,32,OLMo,r2,Wilde_Model_Millionaire,T3,False,
+OLMo 3.1 32B,32,OLMo,r3,Wilde_Model_Millionaire,T3,False,
+Qwen3.8 27B,27,Qwen,r1,Wilde_Model_Millionaire,T3,False,
+Qwen3.8 27B,27,Qwen,r2,Wilde_Model_Millionaire,T3,False,
+Qwen3.8 27B,27,Qwen,r3,Wilde_Model_Millionaire,T3,False,
+Qwen3 4B,4,Qwen,r1,Wilde_Model_Millionaire,T3,False,
+Qwen3 4B,4,Qwen,r2,Wilde_Model_Millionaire,T3,False,
+Qwen3 4B,4,Qwen,r3,Wilde_Model_Millionaire,T3,False,
+Gemma 4 31B,31,Gemma,r1,Wilde_Model_Millionaire,T4,True,0.39109967464022366
+Gemma 4 31B,31,Gemma,r2,Wilde_Model_Millionaire,T4,True,0.39109967464022366
+Gemma 4 31B,31,Gemma,r3,Wilde_Model_Millionaire,T4,True,0.39109967464022366
+Mistral Small 3.2 24B,24,Mistral,r1,Wilde_Model_Millionaire,T4,True,0.4020091735219899
+Mistral Small 3.2 24B,24,Mistral,r2,Wilde_Model_Millionaire,T4,True,0.3733477198236104
+Mistral Small 3.2 24B,24,Mistral,r3,Wilde_Model_Millionaire,T4,True,0.4071634561923736
+OLMo 3.1 32B,32,OLMo,r1,Wilde_Model_Millionaire,T4,True,0.3191542100318452
+OLMo 3.1 32B,32,OLMo,r2,Wilde_Model_Millionaire,T4,True,0.3222797931747649
+OLMo 3.1 32B,32,OLMo,r3,Wilde_Model_Millionaire,T4,True,0.3206274810215515
+Qwen3.8 27B,27,Qwen,r1,Wilde_Model_Millionaire,T4,True,0.46634082293216983
+Qwen3.8 27B,27,Qwen,r2,Wilde_Model_Millionaire,T4,True,0.45581284690939916
+Qwen3.8 27B,27,Qwen,r3,Wilde_Model_Millionaire,T4,True,0.5401925182463732
+Qwen3 4B,4,Qwen,r1,Wilde_Model_Millionaire,T4,True,0.2714436818459527
+Qwen3 4B,4,Qwen,r2,Wilde_Model_Millionaire,T4,True,0.2738667449460271
+Qwen3 4B,4,Qwen,r3,Wilde_Model_Millionaire,T4,True,0.2753142639921409

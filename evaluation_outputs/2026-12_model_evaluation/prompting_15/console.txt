@@ -1,0 +1,87 @@
+few-shot:
+models and runs: {'Gemma 4 31B': ['r1'], 'Mistral Small 3.2 24B': ['r1'], 'OLMo 3.1 32B': ['r1'], 'Qwen3.8 27B': ['r1'], 'Qwen3 4B': ['r1']}
+15 stories
+Anderson_Hippogriff: done
+Boogher_Unknown_Warrior: done
+Chesterton_The_Salad: done
+Christie_Missing_Will: done
+De_Ford_Oh_Rats: done
+Doyle_The_Contest: done
+Gaskell_The_old_nurses: done
+Hemingway_The_killers: done
+Marks_Wedding_Day: done
+Munro_Defensive_Diamond: done
+Nesbit_The_Semi-detached: done
+Wells_Diamond_Maker: done
+Wharton_Miss_Mary: done
+Wilde_Devoted_Friend: done
+Wilde_Model_Millionaire: done
+zero-shot:
+models and runs: {'Gemma 4 31B': ['r1'], 'Mistral Small 3.2 24B': ['r1'], 'Qwen3.8 27B': ['r1']}
+15 stories
+Anderson_Hippogriff: done
+Boogher_Unknown_Warrior: done
+Chesterton_The_Salad: done
+Christie_Missing_Will: done
+De_Ford_Oh_Rats: done
+Doyle_The_Contest: done
+Gaskell_The_old_nurses: done
+Hemingway_The_killers: done
+Marks_Wedding_Day: done
+Munro_Defensive_Diamond: done
+Nesbit_The_Semi-detached: done
+Wells_Diamond_Maker: done
+Wharton_Miss_Mary: done
+Wilde_Devoted_Friend: done
+Wilde_Model_Millionaire: done
+models in both conditions: ['Gemma 4 31B', 'Mistral Small 3.2 24B', 'Qwen3.8 27B']
+
+own_gold: agreement with own-theory gold; zero-shot minus few-shot per story
+theory                 model  few_shot  zero_shot  zs_minus_fs  ci_low  ci_high  n_stories  zs_higher  p_wilcoxon  p_holm
+    T1           Gemma 4 31B     0.396      0.407        0.011  -0.013    0.034         12          6       0.380   1.000
+    T2           Gemma 4 31B     0.145      0.175        0.030  -0.012    0.067          7          6       0.156   0.312
+    T3           Gemma 4 31B     0.168      0.152       -0.017  -0.046    0.011         12          4       0.233   0.467
+    T1 Mistral Small 3.2 24B     0.330      0.325       -0.005  -0.032    0.020         12          7       0.970   1.000
+    T2 Mistral Small 3.2 24B     0.099      0.057       -0.042  -0.090    0.011          7          2       0.219   0.312
+    T3 Mistral Small 3.2 24B     0.189      0.194        0.005  -0.053    0.069         12          5       0.970   0.970
+    T1           Qwen3.8 27B     0.406      0.401       -0.005  -0.040    0.026         12          6       0.910   1.000
+    T2           Qwen3.8 27B     0.059      0.041       -0.018  -0.034   -0.004          7          1       0.047   0.141
+    T3           Qwen3.8 27B     0.139      0.173        0.033   0.001    0.074         12          7       0.129   0.388
+
+fidelity: own-theory gold minus T4 gold (higher = more faithful); zero-shot minus few-shot per story
+theory                 model  few_shot  zero_shot  zs_minus_fs  ci_low  ci_high  n_stories  zs_higher  p_wilcoxon  p_holm
+    T1           Gemma 4 31B    -0.043     -0.030        0.014  -0.010    0.037         11          8       0.175   0.524
+    T2           Gemma 4 31B    -0.111     -0.134       -0.023  -0.069    0.019          7          3       0.469   0.469
+    T3           Gemma 4 31B    -0.074     -0.034        0.040   0.004    0.077         11          9       0.123   0.369
+    T1 Mistral Small 3.2 24B    -0.076     -0.078       -0.002  -0.043    0.041         11          6       1.000   1.000
+    T2 Mistral Small 3.2 24B    -0.189     -0.287       -0.098  -0.168   -0.033          7          1       0.047   0.094
+    T3 Mistral Small 3.2 24B    -0.116     -0.108        0.008  -0.038    0.065         11          5       0.966   1.000
+    T1           Qwen3.8 27B    -0.054     -0.055       -0.001  -0.044    0.040         11          5       0.966   1.000
+    T2           Qwen3.8 27B    -0.219     -0.307       -0.088  -0.150   -0.038          7          1       0.031   0.094
+    T3           Qwen3.8 27B    -0.156     -0.136        0.020  -0.012    0.061         11          5       0.638   1.000
+
+divergence: shift away from own T4 like the humans (higher = better); zero-shot minus few-shot per story
+theory                 model  few_shot  zero_shot  zs_minus_fs  ci_low  ci_high  n_stories  zs_higher  p_wilcoxon  p_holm
+    T1           Gemma 4 31B     0.069      0.015       -0.055  -0.122    0.009         14          6       0.296   0.887
+    T2           Gemma 4 31B     0.236      0.173       -0.063  -0.111   -0.017         15          4       0.026   0.077
+    T3           Gemma 4 31B     0.140      0.099       -0.041  -0.083    0.002         15          5       0.095   0.189
+    T1 Mistral Small 3.2 24B     0.026     -0.023       -0.049  -0.156    0.049         14          6       0.626   0.887
+    T2 Mistral Small 3.2 24B     0.116      0.083       -0.032  -0.101    0.032         15          5       0.359   0.359
+    T3 Mistral Small 3.2 24B     0.003     -0.021       -0.024  -0.083    0.041         15          5       0.359   0.359
+    T1           Qwen3.8 27B     0.025      0.033        0.008  -0.099    0.136         14          5       0.426   0.887
+    T2           Qwen3.8 27B     0.262      0.207       -0.056  -0.108    0.003         15          3       0.083   0.167
+    T3           Qwen3.8 27B     0.104      0.029       -0.075  -0.119   -0.029         15          3       0.010   0.031
+
+closeness: agreement with own T4 output (lower = more differentiated); zero-shot minus few-shot per story
+theory                 model  few_shot  zero_shot  zs_minus_fs  ci_low  ci_high  n_stories  zs_higher  p_wilcoxon  p_holm
+    T1           Gemma 4 31B     0.883      0.892        0.009  -0.008    0.026         15          8       0.454   0.459
+    T2           Gemma 4 31B     0.279      0.357        0.060   0.023    0.105         12         10       0.007   0.015
+    T3           Gemma 4 31B     0.558      0.530       -0.028  -0.084    0.021         15          6       0.639   1.000
+    T1 Mistral Small 3.2 24B     0.806      0.842        0.036   0.011    0.063         15         13       0.026   0.077
+    T2 Mistral Small 3.2 24B     0.423      0.426        0.004  -0.020    0.027         13          7       0.893   0.893
+    T3 Mistral Small 3.2 24B     0.579      0.580        0.001  -0.043    0.047         15          7       0.978   1.000
+    T1           Qwen3.8 27B     0.873      0.887        0.014  -0.012    0.036         15          9       0.229   0.459
+    T2           Qwen3.8 27B     0.418      0.469        0.110   0.046    0.198         11         10       0.005   0.015
+    T3           Qwen3.8 27B     0.564      0.583        0.019  -0.034    0.073         15          9       0.524   1.000
+
+written to prompting_15: fewshot_vs_zeroshot.csv, position_profile_T2_T3.csv, position_profile_T2_T3.png/.pdf

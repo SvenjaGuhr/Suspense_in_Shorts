@@ -1,0 +1,2509 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Hector Munro, A DEFENSIVE DIAMOND | exported 2026-12-07T20:44:00.678Z | T1: mistralai/mistral-small-3.2-24b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T20:32:40.618Z, 67/67 sentences ; T2: mistralai/mistral-small-3.2-24b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T20:35:10.174Z, 67/67 sentences ; T3: mistralai/mistral-small-3.2-24b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T20:36:45.757Z, 67/67 sentences ; T4: mistralai/mistral-small-3.2-24b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T20:44:00.678Z, 67/67 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-07T20:44:00.678Z",
+  "author": "Hector Munro",
+  "title": "A DEFENSIVE DIAMOND",
+  "runs": {
+    "t1": {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1243",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T20:30:51.812Z",
+      "model_file": "Mistral-Small-3.2-24B-Instruct-2506-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "status": "completed",
+      "finished": "2026-12-07T20:32:40.618Z",
+      "sentences_total": 67,
+      "sentences_annotated": 67,
+      "sentences_without_answer": [],
+      "requests": 24,
+      "seconds_per_request": 4.53
+    },
+    "t2": {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1243",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T20:32:40.621Z",
+      "model_file": "Mistral-Small-3.2-24B-Instruct-2506-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "status": "completed",
+      "finished": "2026-12-07T20:35:10.174Z",
+      "sentences_total": 67,
+      "sentences_annotated": 67,
+      "sentences_without_answer": [],
+      "requests": 24,
+      "seconds_per_request": 6.23
+    },
+    "t3": {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1243",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T20:35:10.177Z",
+      "model_file": "Mistral-Small-3.2-24B-Instruct-2506-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "status": "completed",
+      "finished": "2026-12-07T20:36:45.757Z",
+      "sentences_total": 67,
+      "sentences_annotated": 67,
+      "sentences_without_answer": [],
+      "requests": 23,
+      "seconds_per_request": 4.15
+    },
+    "t4": {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1243",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T20:36:45.761Z",
+      "model_file": "Mistral-Small-3.2-24B-Instruct-2506-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "status": "completed",
+      "finished": "2026-12-07T20:44:00.678Z",
+      "sentences_total": 67,
+      "sentences_annotated": 67,
+      "sentences_without_answer": [],
+      "requests": 26,
+      "seconds_per_request": 16.73
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "A DEFENSIVE DIAMOND"
+    },
+    {
+      "id": 1,
+      "text": "Treddleford sat in an easeful arm-chair in front of a slumberous fire,\nwith a volume of verse in his hand and the comfortable consciousness that\noutside the club windows the rain was dripping and pattering with\npersistent purpose."
+    },
+    {
+      "id": 2,
+      "text": "A chill, wet October afternoon was merging into a\nbleak, wet October evening, and the club smoking-room seemed warmer and\ncosier by contrast."
+    },
+    {
+      "id": 3,
+      "text": "It was an afternoon on which to be wafted away from\none’s climatic surroundings, and “The Golden Journey to Samarkand”\npromised to bear Treddleford well and bravely into other lands and under\nother skies."
+    },
+    {
+      "id": 4,
+      "text": "He had already migrated from London the rain-swept to\nBagdad the Beautiful, and stood by the Sun Gate “in the olden time” when\nan icy breath of imminent annoyance seemed to creep between the book and\nhimself."
+    },
+    {
+      "id": 5,
+      "text": "Amblecope, the man with the restless, prominent eyes and the\nmouth ready mobilised for conversational openings, had planted himself in\na neighbouring arm-chair."
+    },
+    {
+      "id": 6,
+      "text": "For a twelvemonth and some odd weeks\nTreddleford had skilfully avoided making the acquaintance of his voluble\nfellow-clubman; he had marvellously escaped from the infliction of his\nrelentless record of tedious personal achievements, or alleged\nachievements, on golf links, turf, and gaming table, by flood and field\nand covert-side."
+    },
+    {
+      "id": 7,
+      "text": "Now his season of immunity was coming to an end."
+    },
+    {
+      "id": 8,
+      "text": "There\nwas no escape; in another moment he would be numbered among those who\nknew Amblecope to speak to—or rather, to suffer being spoken to."
+    },
+    {
+      "id": 9,
+      "text": "The intruder was armed with a copy of _Country Life_, not for purposes of\nreading, but as an aid to conversational ice-breaking."
+    },
+    {
+      "id": 10,
+      "text": "“Rather a good portrait of Throstlewing,” he remarked explosively,\nturning his large challenging eyes on Treddleford; “somehow it reminds me\nvery much of Yellowstep, who was supposed to be such a good thing for the\nGrand Prix in 1903."
+    },
+    {
+      "id": 11,
+      "text": "Curious race that was; I suppose I’ve seen every\nrace for the Grand Prix for the last—”"
+    },
+    {
+      "id": 12,
+      "text": "“Be kind enough never to mention the Grand Prix in my hearing,” said\nTreddleford desperately; “it awakens acutely distressing memories."
+    },
+    {
+      "id": 13,
+      "text": "I can’t explain why without going into a long and complicated story.”"
+    },
+    {
+      "id": 14,
+      "text": "“Oh, certainly, certainly,” said Amblecope hastily; long and complicated\nstories that were not told by himself were abominable in his eyes."
+    },
+    {
+      "id": 15,
+      "text": "He\nturned the pages of _Country Life_ and became spuriously interested in\nthe picture of a Mongolian pheasant."
+    },
+    {
+      "id": 16,
+      "text": "“Not a bad representation of the Mongolian variety,” he exclaimed,\nholding it up for his neighbour’s inspection."
+    },
+    {
+      "id": 17,
+      "text": "“They do very well in some\ncovers."
+    },
+    {
+      "id": 18,
+      "text": "Take some stopping too, once they’re fairly on the wing."
+    },
+    {
+      "id": 19,
+      "text": "I suppose the biggest bag I ever made in two successive days—”"
+    },
+    {
+      "id": 20,
+      "text": "“My aunt, who owns the greater part of Lincolnshire,” broke in\nTreddleford, with dramatic abruptness, “possesses perhaps the most\nremarkable record in the way of a pheasant bag that has ever been\nachieved."
+    },
+    {
+      "id": 21,
+      "text": "She is seventy-five and can’t hit a thing, but she always goes\nout with the guns."
+    },
+    {
+      "id": 22,
+      "text": "When I say she can’t hit a thing, I don’t mean to say\nthat she doesn’t occasionally endanger the lives of her fellow-guns,\nbecause that wouldn’t be true."
+    },
+    {
+      "id": 23,
+      "text": "In fact, the chief Government Whip won’t\nallow Ministerial M.P.’s to go out with her; ‘We don’t want to incur\nby-elections needlessly,’ he quite reasonably observed."
+    },
+    {
+      "id": 24,
+      "text": "Well, the other\nday she winged a pheasant, and brought it to earth with a feather or two\nknocked out of it; it was a runner, and my aunt saw herself in danger of\nbeing done out of about the only bird she’d hit during the present reign."
+    },
+    {
+      "id": 25,
+      "text": "Of course she wasn’t going to stand that; she followed it through bracken\nand brushwood, and when it took to the open country and started across a\nploughed field she jumped on to the shooting pony and went after it."
+    },
+    {
+      "id": 26,
+      "text": "The\nchase was a long one, and when my aunt at last ran the bird to a\nstandstill she was nearer home than she was to the shooting party; she\nhad left that some five miles behind her.”"
+    },
+    {
+      "id": 27,
+      "text": "“Rather a long run for a wounded pheasant,” snapped Amblecope."
+    },
+    {
+      "id": 28,
+      "text": "“The story rests on my aunt’s authority,” said Treddleford coldly, “and\nshe is local vice-president of the Young Women’s Christian Association."
+    },
+    {
+      "id": 29,
+      "text": "She trotted three miles or so to her home, and it was not till the middle\nof the afternoon that it was discovered that the lunch for the entire\nshooting party was in a pannier attached to the pony’s saddle."
+    },
+    {
+      "id": 30,
+      "text": "Anyway, she got her bird.”"
+    },
+    {
+      "id": 31,
+      "text": "“Some birds, of course, take a lot of killing,” said Amblecope; “so do\nsome fish."
+    },
+    {
+      "id": 32,
+      "text": "I remember once I was fishing in the Exe, lovely trout\nstream, lots of fish, though they don’t run to any great size—”"
+    },
+    {
+      "id": 33,
+      "text": "“One of them did,” announced Treddleford, with emphasis."
+    },
+    {
+      "id": 34,
+      "text": "“My uncle, the\nBishop of Southmolton, came across a giant trout in a pool just off the\nmain stream of the Exe near Ugworthy; he tried it with every kind of fly\nand worm every day for three weeks without an atom of success, and then\nFate intervened on his behalf."
+    },
+    {
+      "id": 35,
+      "text": "There was a low stone bridge just over\nthis pool, and on the last day of his fishing holiday a motor van ran\nviolently into the parapet and turned completely over; no one was hurt,\nbut part of the parapet was knocked away, and the entire load that the\nvan was carrying was pitched over and fell a little way into the pool."
+    },
+    {
+      "id": 36,
+      "text": "In a couple of minutes the giant trout was flapping and twisting on bare\nmud at the bottom of a waterless pool, and my uncle was able to walk down\nto him and fold him to his breast."
+    },
+    {
+      "id": 37,
+      "text": "The van-load consisted of\nblotting-paper, and every drop of water in that pool had been sucked up\ninto the mass of spilt cargo.”"
+    },
+    {
+      "id": 38,
+      "text": "There was silence for nearly half a minute in the smoking-room, and\nTreddleford began to let his mind steal back towards the golden road that\nled to Samarkand."
+    },
+    {
+      "id": 39,
+      "text": "Amblecope, however, rallied, and remarked in a rather\ntired and dispirited voice:"
+    },
+    {
+      "id": 40,
+      "text": "“Talking of motor accidents, the narrowest squeak I ever had was the\nother day, motoring with old Tommy Yarby in North Wales."
+    },
+    {
+      "id": 41,
+      "text": "Awfully good\nsort, old Yarby, thorough good sportsman, and the best—”"
+    },
+    {
+      "id": 42,
+      "text": "“It was in North Wales,” said Treddleford, “that my sister met with her\nsensational carriage accident last year."
+    },
+    {
+      "id": 43,
+      "text": "She was on her way to a\ngarden-party at Lady Nineveh’s, about the only garden-party that ever\ncomes to pass in those parts in the course of the year, and therefore a\nthing that she would have been very sorry to miss."
+    },
+    {
+      "id": 44,
+      "text": "She was driving a\nyoung horse that she’d only bought a week or two previously, warranted to\nbe perfectly steady with motor traffic, bicycles, and other common\nobjects of the roadside."
+    },
+    {
+      "id": 45,
+      "text": "The animal lived up to its reputation, and\npassed the most explosive of motor-bikes with an indifference that almost\namounted to apathy."
+    },
+    {
+      "id": 46,
+      "text": "However, I suppose we all draw the line somewhere,\nand this particular cob drew it at travelling wild beast shows."
+    },
+    {
+      "id": 47,
+      "text": "Of\ncourse my sister didn’t know that, but she knew it very distinctly when\nshe turned a sharp corner and found herself in a mixed company of camels,\npiebald horses, and canary-coloured vans."
+    },
+    {
+      "id": 48,
+      "text": "The dogcart was overturned in\na ditch and kicked to splinters, and the cob went home across country."
+    },
+    {
+      "id": 49,
+      "text": "Neither my sister nor the groom was hurt, but the problem of how to get\nto the Nineveh garden-party, some three miles distant, seemed rather\ndifficult to solve; once there, of course, my sister would easily find\nsome one to drive her home."
+    },
+    {
+      "id": 50,
+      "text": "‘I suppose you wouldn’t care for the loan of\na couple of my camels?’ the showman suggested, in humorous sympathy."
+    },
+    {
+      "id": 51,
+      "text": "‘I\nwould,’ said my sister, who had ridden camel-back in Egypt, and she\noverruled the objections of the groom, who hadn’t."
+    },
+    {
+      "id": 52,
+      "text": "She picked out two of\nthe most presentable-looking of the beasts and had them dusted and made\nas tidy as was possible at short notice, and set out for the Nineveh\nmansion."
+    },
+    {
+      "id": 53,
+      "text": "You may imagine the sensation that her small but imposing\ncaravan created when she arrived at the hall door."
+    },
+    {
+      "id": 54,
+      "text": "The entire\ngarden-party flocked up to gape."
+    },
+    {
+      "id": 55,
+      "text": "My sister was rather glad to slip down\nfrom her camel, and the groom was thankful to scramble down from his."
+    },
+    {
+      "id": 56,
+      "text": "Then young Billy Doulton, of the Dragoon Guards, who has been a lot at\nAden and thinks he knows camel-language backwards, thought he would show\noff by making the beasts kneel down in orthodox fashion."
+    },
+    {
+      "id": 57,
+      "text": "Unfortunately\ncamel words-of-command are not the same all the world over; these were\nmagnificent Turkestan camels, accustomed to stride up the stony terraces\nof mountain passes, and when Doulton shouted at them they went side by\nside up the front steps, into the entrance hall, and up the grand\nstaircase."
+    },
+    {
+      "id": 58,
+      "text": "The German governess met them just at the turn of the\ncorridor."
+    },
+    {
+      "id": 59,
+      "text": "The Ninevehs nursed her with devoted attention for weeks, and\nwhen I last heard from them she was well enough to go about her duties\nagain, but the doctor says she will always suffer from Hagenbeck heart.”"
+    },
+    {
+      "id": 60,
+      "text": "Amblecope got up from his chair and moved to another part of the room."
+    },
+    {
+      "id": 61,
+      "text": "Treddleford reopened his book and betook himself once more across The dragon-green, the luminous, the dark, the serpent-haunted sea."
+    },
+    {
+      "id": 62,
+      "text": "For a blessed half-hour he disported himself in imagination by the “gay\nAleppo-Gate,” and listened to the bird-voiced singing-man."
+    },
+    {
+      "id": 63,
+      "text": "Then the\nworld of to-day called him back; a page summoned him to speak with a\nfriend on the telephone."
+    },
+    {
+      "id": 64,
+      "text": "As Treddleford was about to pass out of the room he encountered\nAmblecope, also passing out, on his way to the billiard-room, where,\nperchance, some luckless wight might be secured and held fast to listen\nto the number of his attendances at the Grand Prix, with subsequent\nremarks on Newmarket and the Cambridgeshire."
+    },
+    {
+      "id": 65,
+      "text": "Amblecope made as if to\npass out first, but a new-born pride was surging in Treddleford’s breast\nand he waved him back."
+    },
+    {
+      "id": 66,
+      "text": "“I believe I take precedence,” he said coldly; “you are merely the club\nBore; I am the club Liar.”"
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Imminent annoyance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Imminent annoyance"
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Amblecope's interruption"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Amblecope's presence"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Foreshadowing — Amblecope's presence"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Immunity ending"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Immunity ending"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Forced interaction imminent"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "No escape"
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Treddleford",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Reader knows Treddleford's aversion"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Treddleford",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Distressing memories"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Foreshadowing — reader knows Treddleford will encounter Amblecope again"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Distressing memories"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Long, complicated story"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Foreshadowing — reader knows Treddleford's story will be relevant"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Long story"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Treddleford's sudden interruption"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Foreshadowing — Treddleford's abruptness hints at his strategy to avoid Amblecope's conversation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Treddleford's sudden interruption"
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "danger to lives"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "by-elections risked"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford's aunt",
+          "element": "Aunt chasing pheasant"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford's aunt",
+          "element": "Aunt far from party"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Story about fishing"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Treddleford's emphasis"
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Fate intervenes"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Fate's intervention"
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Van accident — consequences unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Motor van accident"
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Narrow squeak —"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Narrow motor accident"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Sister's accident"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Sister's garden-party"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Horse's steadiness"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford's sister",
+          "element": "Horse's unknown reaction"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Something bad"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Treddleford's sister",
+          "element": "Unexpected wild beast show"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "sister",
+          "element": "sister encounters wild beasts"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "sister",
+          "element": "Foreshadowing confirmed"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "sister",
+          "element": "Unexpected wild beasts"
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "How to get"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Treddleford's sister",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "How to get"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "Camels as transport"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "Loan of camels"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Sensation created"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Sensation created"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Billy Doulton",
+          "element": "Camel behavior unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Billy Doulton",
+          "element": "Reader knows camels"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Billy Doulton",
+          "element": "Showing off with camels"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Doulton",
+          "element": "Camels' unpredictable reaction"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Reader knows camels will not obey Doulton"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Billy Doulton",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Doulton",
+          "element": "Camels go wild"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doulton",
+          "element": "Governess's unexpected appearance"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Reader knows governess will be trampled"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Doulton",
+          "element": "Governess meets them"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "German governess",
+          "element": "Long-term health consequences"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Governess",
+          "element": "Governess's health condition"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Treddleford escapes"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Friend's call unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Friend on telephone"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Amblecope's relentless chatter"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Treddleford's new pride"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Treddleford's boldness"
+        }
+      }
+    }
+  }
+}

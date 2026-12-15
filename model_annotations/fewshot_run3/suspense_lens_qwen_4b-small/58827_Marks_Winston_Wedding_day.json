@@ -1,0 +1,4009 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Winston Marks, Wedding Day | exported 2026-12-07T18:01:47.718Z | T1: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T14:12:21.471Z, 108/108 sentences ; T2: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T14:12:42.249Z, 108/108 sentences ; T3: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T14:13:05.263Z, 108/108 sentences ; T4: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-07T18:01:47.718Z, 108/108 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-07T18:01:47.718Z",
+  "author": "Winston Marks",
+  "title": "Wedding Day",
+  "runs": {
+    "t1": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T14:11:59.450Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T14:12:21.471Z",
+      "sentences_total": 108,
+      "sentences_annotated": 108,
+      "sentences_without_answer": [],
+      "requests": 36,
+      "seconds_per_request": 0.61
+    },
+    "t2": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T14:12:21.473Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T14:12:42.249Z",
+      "sentences_total": 108,
+      "sentences_annotated": 108,
+      "sentences_without_answer": [],
+      "requests": 36,
+      "seconds_per_request": 0.58
+    },
+    "t3": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T14:12:42.252Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T14:13:05.263Z",
+      "sentences_total": 108,
+      "sentences_annotated": 108,
+      "sentences_without_answer": [],
+      "requests": 36,
+      "seconds_per_request": 0.64
+    },
+    "t4": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T18:01:47.090Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "qwen/qwen3-4b-2507",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1242",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-07T14:13:05.267Z",
+        "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+        "quantization": "Q4_K - Medium",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-07T14:13:26.784Z",
+        "sentences_total": 108,
+        "sentences_annotated": 107,
+        "sentences_without_answer": [
+          25
+        ],
+        "requests": 36,
+        "seconds_per_request": 0.6
+      },
+      "status": "completed",
+      "finished": "2026-12-07T18:01:47.718Z",
+      "sentences_total": 108,
+      "sentences_annotated": 108,
+      "sentences_without_answer": [],
+      "requests": 1,
+      "seconds_per_request": 0.63
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "Wedding Day"
+    },
+    {
+      "id": 1,
+      "text": "At breakfast Polly and June had an argument over the coffee."
+    },
+    {
+      "id": 2,
+      "text": "Polly had brewed it."
+    },
+    {
+      "id": 3,
+      "text": "June thought it was too strong."
+    },
+    {
+      "id": 4,
+      "text": "Doris and Sue stayed out of the argument at first."
+    },
+    {
+      "id": 5,
+      "text": "Polly defended, \"Sure, it's a little stronger, but men like it strong."
+    },
+    {
+      "id": 6,
+      "text": "You might as well get used to it.\""
+    },
+    {
+      "id": 7,
+      "text": "June said, \"See here, he's got to make some concessions."
+    },
+    {
+      "id": 8,
+      "text": "After all, why should four of us suffer--\" \"Suffer?"
+    },
+    {
+      "id": 9,
+      "text": "You call being married to Hollis Jamison suffering?\""
+    },
+    {
+      "id": 10,
+      "text": "\"Don't be so impressed."
+    },
+    {
+      "id": 11,
+      "text": "He's not doing badly marrying us, either."
+    },
+    {
+      "id": 12,
+      "text": "He could do a lot worse.\""
+    },
+    {
+      "id": 13,
+      "text": "\"Why, you vain witch!"
+    },
+    {
+      "id": 14,
+      "text": "Just because you play a fair game of chess--\""
+    },
+    {
+      "id": 15,
+      "text": "\"Oh, I'm not taking all the credit."
+    },
+    {
+      "id": 16,
+      "text": "You're a fine cook, Doris is witty and Sue's body would make any man's mouth water--but that's just the point!"
+    },
+    {
+      "id": 17,
+      "text": "Look what he's getting!"
+    },
+    {
+      "id": 18,
+      "text": "Why should we have to change all our habits and tastes to conform with his?\""
+    },
+    {
+      "id": 19,
+      "text": "Now Doris entered the argument."
+    },
+    {
+      "id": 20,
+      "text": "\"You know darn well why!"
+    },
+    {
+      "id": 21,
+      "text": "It's still a man's world and a man's choice."
+    },
+    {
+      "id": 22,
+      "text": "Back when there was a man for practically every woman, it was different."
+    },
+    {
+      "id": 23,
+      "text": "But it's five women to one man right now--don't ever forget that--five to one, and so far the law only requires a quadracell."
+    },
+    {
+      "id": 24,
+      "text": "Just be grateful you aren't the one who's left out."
+    },
+    {
+      "id": 25,
+      "text": "You and your chess-playing!"
+    },
+    {
+      "id": 26,
+      "text": "How far would you get attracting a man, all by yourself?\""
+    },
+    {
+      "id": 27,
+      "text": "\"Shhh, now, all of you,\" Sue broke into the telepathic conversation."
+    },
+    {
+      "id": 28,
+      "text": "\"Let's clear the dishes and get the apartment straightened up."
+    },
+    {
+      "id": 29,
+      "text": "Hollis did make one concession--moving in with us, instead of making us live in that dismal bachelor's hole of his."
+    },
+    {
+      "id": 30,
+      "text": "Let's not make him regret it.\""
+    },
+    {
+      "id": 31,
+      "text": "They heeded Sue and got busy."
+    },
+    {
+      "id": 32,
+      "text": "Sue was the arbiter."
+    },
+    {
+      "id": 33,
+      "text": "She ruled the quartet with a gentle but confident mind."
+    },
+    {
+      "id": 34,
+      "text": "All four knew that her lithe, athletic body with its soft curves and golden hair was the greatest asset in this transaction of matrimony."
+    },
+    {
+      "id": 35,
+      "text": "There had been no dissension on this point, nor could there have been."
+    },
+    {
+      "id": 36,
+      "text": "The bureau would never have allowed them to be together and form a marriage cell had there been the slightest dispute."
+    },
+    {
+      "id": 37,
+      "text": "Many differences of opinion were allowable, but the four had been carefully screened in certain matters of basic tastes."
+    },
+    {
+      "id": 38,
+      "text": "They liked the same colors, foods, styles of clothing, video programs, sports and vacation activities."
+    },
+    {
+      "id": 39,
+      "text": "All were carefully schooled ambiverts of roughly equal education."
+    },
+    {
+      "id": 40,
+      "text": "Instead of conflicting, their differences of skills, talents and personality traits complemented each other."
+    },
+    {
+      "id": 41,
+      "text": "Even with all this care in selecting and matching, however, the big test was the culmination of the marriage, itself--the whole purpose of this banding together."
+    },
+    {
+      "id": 42,
+      "text": "The unpredictable quality of the most stable feminine emotions made the choice of a mate most difficult of all."
+    },
+    {
+      "id": 43,
+      "text": "This awareness was in all their minds this day, and it made them a little nervous."
+    },
+    {
+      "id": 44,
+      "text": "Even the argument that had started over the coffee had been faintly alarming to Sue."
+    },
+    {
+      "id": 45,
+      "text": "They were a team, welded together by the wonderful gift of telepathy, which was only possible through formation of a marriage cell."
+    },
+    {
+      "id": 46,
+      "text": "The most complete intimacy of thought and feeling had been nurtured for a whole year before marriage was permissible."
+    },
+    {
+      "id": 47,
+      "text": "Sympathy, tolerance and sharing a common experience with mutual enjoyment and happiness was the keystone of the polygamous unions."
+    },
+    {
+      "id": 48,
+      "text": "Nothing must spoil it now."
+    },
+    {
+      "id": 49,
+      "text": "The delivery vault thumped, and the signal light flicked on."
+    },
+    {
+      "id": 50,
+      "text": "Sue rushed to slide up the door."
+    },
+    {
+      "id": 51,
+      "text": "\"Orchids!\" they chorused mentally, and Sue noticed with satisfaction that June's thought was as strong as the others."
+    },
+    {
+      "id": 52,
+      "text": "The lovely flowers were put in the cooler, the apartment was tidied and they turned to the exciting task of becoming beautiful for their handsome husband."
+    },
+    {
+      "id": 53,
+      "text": "The tiff over the coffee was forgotten as they became immersed in sprays, powders, tints, cosmetics, body ornaments and the precious nuptial perfume."
+    },
+    {
+      "id": 54,
+      "text": "This latter, issued to them only yesterday when they signed the register and received the license, was now as traditionally exclusive to weddings as trousseaus had been centuries ago."
+    },
+    {
+      "id": 55,
+      "text": "Feminine clothing, of course, had long since been eliminated from the occasion, along with other redundancies such as waggish and mischievous guests, old shoes, rice and hectic honeymoon trips."
+    },
+    {
+      "id": 56,
+      "text": "The official and religious arrangements had been completed yesterday at the registry and the chapel, the union to become legal and effective at noon on this day."
+    },
+    {
+      "id": 57,
+      "text": "When Hollis Jamison walked through their door at twelve o'clock he would bring four gold rings, and the moment the rings were placed on the proper fingers the ceremony was complete."
+    },
+    {
+      "id": 58,
+      "text": "Doris said, \"Let's steal just a tiny whiff of the perfume."
+    },
+    {
+      "id": 59,
+      "text": "I'm too curious to wait.\""
+    },
+    {
+      "id": 60,
+      "text": "June and Polly were game, but Sue cut them off."
+    },
+    {
+      "id": 61,
+      "text": "\"Not on your life!"
+    },
+    {
+      "id": 62,
+      "text": "I used to know a chemist at the hormone labs where they compound this stuff, and he told me about it."
+    },
+    {
+      "id": 63,
+      "text": "We have things to do, and if what he told me is true--well, it's very distracting.\""
+    },
+    {
+      "id": 64,
+      "text": "Polly backed her up, \"I hear it is terribly volatile."
+    },
+    {
+      "id": 65,
+      "text": "I guess we wouldn't want it to wear off before Hollis came.\""
+    },
+    {
+      "id": 66,
+      "text": "\"Hollis!\""
+    },
+    {
+      "id": 67,
+      "text": "The thought was June's, and it came thin and quavery."
+    },
+    {
+      "id": 68,
+      "text": "\"What--do you suppose it's like to be married?\""
+    },
+    {
+      "id": 69,
+      "text": "No one answered, for there was no experience among them."
+    },
+    {
+      "id": 70,
+      "text": "Each had her own romantic idea, so cherished, so private that even within the intimacy of their clique it was too sacred to discuss."
+    },
+    {
+      "id": 71,
+      "text": "Suddenly June said, \"I'm scared.\""
+    },
+    {
+      "id": 72,
+      "text": "The thought had come sharply and unexpectedly."
+    },
+    {
+      "id": 73,
+      "text": "It was contagious."
+    },
+    {
+      "id": 74,
+      "text": "Polly said, \"Me, too.\""
+    },
+    {
+      "id": 75,
+      "text": "\"Of what?\""
+    },
+    {
+      "id": 76,
+      "text": "Doris asked, \"Of drinking strong coffee the rest of your lives?\""
+    },
+    {
+      "id": 77,
+      "text": "It was a weak, nervous stab at humor, and Sue knew that Doris was as jumpy as the rest of them."
+    },
+    {
+      "id": 78,
+      "text": "\"Steady, gals,\" she said sympathetically."
+    },
+    {
+      "id": 79,
+      "text": "\"It'll be worth it."
+    },
+    {
+      "id": 80,
+      "text": "We want a baby, don't we?\""
+    },
+    {
+      "id": 81,
+      "text": "It was the right thought at the right time."
+    },
+    {
+      "id": 82,
+      "text": "Sue felt their minds relax, and the thought even did her some good."
+    },
+    {
+      "id": 83,
+      "text": "A sweet, little, round, pink baby--"
+    },
+    {
+      "id": 84,
+      "text": "She let the mental picture flow out to the others, and the little crisis passed."
+    },
+    {
+      "id": 85,
+      "text": "The minutes flew, and soon it was five minutes to twelve."
+    },
+    {
+      "id": 86,
+      "text": "\"Have we forgotten anything?\""
+    },
+    {
+      "id": 87,
+      "text": "Sue asked."
+    },
+    {
+      "id": 88,
+      "text": "\"The perfume!\""
+    },
+    {
+      "id": 89,
+      "text": "Polly and June said together."
+    },
+    {
+      "id": 90,
+      "text": "\"Hurry!\" Doris said."
+    },
+    {
+      "id": 91,
+      "text": "\"I think he's coming.\""
+    },
+    {
+      "id": 92,
+      "text": "The seal on the tiny vial was broken, one drop on each breast, and the rich, exotic fumes exuded a gentle, warm excitement that was entirely different from the innocent scents they had known."
+    },
+    {
+      "id": 93,
+      "text": "The door was unlocked, and now it opened."
+    },
+    {
+      "id": 94,
+      "text": "Hollis stepped in, bronzed body bared to the waist."
+    },
+    {
+      "id": 95,
+      "text": "\"The flowers!\""
+    },
+    {
+      "id": 96,
+      "text": "Polly wailed inwardly."
+    },
+    {
+      "id": 97,
+      "text": "\"We forgot the orchids--\""
+    },
+    {
+      "id": 98,
+      "text": "But Hollis Jamison didn't notice the discrepancy."
+    },
+    {
+      "id": 99,
+      "text": "He advanced smiling from his gray eyes and strong mouth."
+    },
+    {
+      "id": 100,
+      "text": "Sue opened her lips and her fine, white teeth showed a welcoming smile."
+    },
+    {
+      "id": 101,
+      "text": "She was proud of her lovely body, and June, Polly and Doris shared in that pride."
+    },
+    {
+      "id": 102,
+      "text": "Sue held out her left hand with fingers outstretched."
+    },
+    {
+      "id": 103,
+      "text": "Her man came forward jingling the four rings in his right hand."
+    },
+    {
+      "id": 104,
+      "text": "He paused before her, drew her left hand to his lips, kissed the little finger and slid the proper ring on it, then, in order he kissed Sue's other three fingers and banded them with the remaining rings, symbolic of the four separate feminine entities who dwelt in this one magnificent body."
+    },
+    {
+      "id": 105,
+      "text": "And with each ring he said a name: \"June, Polly, Doris, Sue--\""
+    },
+    {
+      "id": 106,
+      "text": "He straightened and gazed into the two blue eyes."
+    },
+    {
+      "id": 107,
+      "text": "\"I thee wed,\" he said simply."
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Argument over coffee — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Polly and June argue over coffee"
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Polly brewed the coffee"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "Coffee strength unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "June thinks coffee is too strong"
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Doris and Sue avoid conflict"
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Polly",
+          "element": "Men's preference uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Polly defends coffee strength"
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "Concessions unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "Polly might not change her mind"
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "What concessions? Uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "June demands concessions"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "June",
+          "element": "Suffering outcome ambiguous"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "June interrupts mid-sentence"
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "Marriage defined as suffering — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "June challenges marriage as suffering"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Polly",
+          "element": "Dismissive tone — reaction uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "June dismisses the idea of suffering"
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Marriage value — mutual acceptance uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Hollis marrying them is seen as acceptable"
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "He could do a lot worse — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "June insults Polly"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Polly",
+          "element": "Sharp insult — emotional reaction uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Polly",
+          "element": "Polly is shocked and angry"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "Fair game claim — validity and consequences unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "June defends her stance"
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "Polly's credit claimed — outcome of praise unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Polly downplays her role"
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Praise given — each trait's implications uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Doris's praise feels charged"
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "Marriage terms revealed — what he's getting unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "June's excitement turns to worry"
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "Habits and tastes unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Dramatic irony — reader knows Hollis will marry all four, so Doris's concern feels grounded"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "June challenges Polly's view"
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Entering argument — cause uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Foreshadowing — Doris anticipates change in marital dynamics"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Doris joins the argument"
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Doris",
+          "element": "Revealing truth — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Dramatic irony — reader knows the marriage will include all four women, so Doris's sharp tone reflects unmet expectations"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Doris",
+          "element": "Doris interrupts sharply"
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Man's world — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Hollis will marry Sue and others, but the societal imbalance lingers"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "A man's world is changing"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Past gender balance — history uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader anticipates gender imbalance in marriage"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Gender dynamics shift"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Five women to one man — ratio unbalanced"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Five women to one man"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Foreshadowing confirmed — reader knows the legal and social imbalance will persist"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Five women to one man, law fails"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "Who is left out unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "June implies exclusion"
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Polly",
+          "element": "Challenging self-worth unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "June confronts Polly about chess"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "June",
+          "element": "Attracting a man — outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "June questions her own appeal"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Telepathic conversation unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue interrupts telepathic talk"
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Dishes and apartment task ambiguous"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hollis",
+          "element": "Concession outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — reader knows Hollis's concession is positive but feels uncertainty about its implications"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hollis",
+          "element": "Hollis makes a concession"
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Hollis regretting move unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows Hollis will marry them, so Sue's concern feels grounded"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue warns against regret"
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue's authority unchallenged"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue holds authority"
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "She rules quartet — authority unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue holds power in the group"
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Sue's beauty — value in marriage uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Sue's physical appeal is key"
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Marriage cell denied — dispute unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Marriage cell blocked by dispute"
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Basic tastes screened — outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Basic tastes strictly screened"
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "No differences in tastes"
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Ambivert traits unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Ambiverts carefully schooled"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Complementary traits uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Differences complement each other"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Marriage outcome entirely unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — marriage as test"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Marriage test approaches"
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Feminine emotions unstable"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows marriage outcome is positive but emotional instability creates uncertainty"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Feminine emotions are unpredictable"
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Awareness of uncertainty"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "",
+          "element": "Team aware of emotional uncertainty"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows the wedding is positive but characters feel nervous"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "They feel nervous about mating"
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Coffee argument alarming"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue alarmed by coffee argument"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Foreshadowing confirmed — reader knows outcome is benign but Sue feels the argument as threatening"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Coffee argument felt alarming"
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Telepathy in marriage cell"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Telepathy enables marriage cell"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — telepathy implies emotional intimacy before wedding"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Telepathy in marriage cell"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "",
+          "element": "One year of telepathic intimacy"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Intimacy built over year"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows wedding is imminent, yet feels tension in anticipation"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Year-long telepathic bond"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Sympathy as union keystone"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Sympathy key to unions"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — shared experience hints at emotional bonding"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Sympathy as union keystone"
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Nothing must spoil it — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Nothing must spoil it now"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Vault thumps — event unanticipated"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Vault thumps and light flicks on"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Door slides — action and consequence uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Sue rushes to slide up the door"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Orchids mentally chorused"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows orchids are forgotten but Sue notices June's strong thought"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "June's thought is strong"
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Preparation for wedding"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows the wedding is positive but characters are preparing for it"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "They prepare for wedding"
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Cosmetic transformation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader sees cosmetic ritual as symbolic of the marriage"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Coffee argument forgotten"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Wedding exclusivity unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Perfume only for wedding"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — wedding tradition"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Wedding license just received"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Ceremonial traditions removed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "No feminine clothing allowed"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows no real conflict"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "No feminine clothing allowed"
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "",
+          "element": "Marriage timing confirmed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Marriage legal at noon"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — legal union confirmed"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Marriage legal at noon"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Four gold rings — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Rings signify marriage completion"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — rings symbolize union"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hollis brings four gold rings"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Steal perfume — forbidden act"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Perfume use foreshadowed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows perfume is exclusive"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Stealing a whiff of perfume"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Doris",
+          "element": "Curiosity about perfume — uncontrolled desire"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Doris desires perfume"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Doris",
+          "element": "Anticipation — reader knows outcome is imminent"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Unknown",
+          "element": "Curiosity about the rings"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue cuts off June and Polly"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue wants to smell the perfume"
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "June's defiance rejected"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "June refuses to share"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Chemist's secret revealed"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Sue",
+          "element": "Perfume is volatile"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Sue reveals secret source"
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Perfume volatility unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Sue",
+          "element": "Perfume is volatile; reader knows it could affect Hollis"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows the perfume is volatile"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Hollis's secret is volatile"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Perfume volatility unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Polly",
+          "element": "Perfume is volatile; reader knows it could affect Hollis"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Dramatic irony — reader knows the perfume is volatile but characters react with concern"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Polly",
+          "element": "The perfume is volatile"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Perfume duration uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Polly",
+          "element": "Perfume could wear off before Hollis arrives"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Foreshadowing confirmed — reader anticipates the perfume's effect before Hollis arrives"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Perfume might wear off"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "Hollis arrives — unknown nature of meeting"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "Hollis arrives unexpectedly"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "June's thin thought — emotional vulnerability"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "June",
+          "element": "Dramatic irony — reader knows outcome is positive but June feels uncertainty"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "June's voice trembles with fear"
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "Marriage experience — unknown and uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "Reader knows marriage is volatile; June desires to warn but cannot"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "June",
+          "element": "Foreshadowing — reader knows marriage is joyful but June fears the unknown"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "June questions marriage deeply"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "No shared experience — unknown origin of fear"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "No one has married experience"
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "Private romantic ideas — unknown content or impact"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "Romantic ideas are secret"
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "June",
+          "element": "Fear of marriage — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "June",
+          "element": "June fears marriage"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "Dramatic irony — reader knows Hollis will marry them and the outcome is positive, yet June feels fear"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "June",
+          "element": "June expresses fear"
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "Thought arrives sharply"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "June",
+          "element": "June feels fear unexpectedly"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "Dramatic irony — reader knows Hollis will marry them, but June's fear is real"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "June",
+          "element": "Thought comes sharply"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "Emotional contagion spreads"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "All",
+          "element": "Fear spreads to others"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Polly",
+          "element": "Foreshadowing — reader knows the wedding is imminent, but anxiety spreads"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "Anxiety spreads to others"
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Shared fear confirmed"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Polly",
+          "element": "Polly shares her fear"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Dramatic irony — reader knows the outcome, but Polly's shared fear reflects collective uncertainty"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Polly shares fear"
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Unclear marital expectation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "What does she mean?"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Doris",
+          "element": "Marriage terms unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Dramatic irony — reader knows Hollis will marry them and the coffee argument is trivial"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Hollis's marriage proposal"
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Doris's jumpy state"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Foreshadowing — reader knows the outcome is positive but Doris feels jumpy"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Doris is nervous"
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Group anxiety about marriage"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows wedding is secure but Sue comforts others"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue offers reassurance"
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Marriage outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows marriage is complete but Sue expresses hope"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Hollis's marriage promise"
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Fertility and future children"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Foreshadowing confirmed — reader knows outcome is positive but characters feel uncertain"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "They want a baby together"
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Right thought at right time"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows baby is central to wedding outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Right thought at right time"
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Minds relax together"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows wedding is complete but Sue still feels relief"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Minds relax and feel better"
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Baby's appearance unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Foreshadowing confirmed — reader anticipates baby as emotional climax"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Baby is sweet and round"
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Mental picture shared — unknown emotional impact"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Time approaching wedding — uncertainty of events"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Forgotten item — outcome of preparation unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows the wedding is about to begin"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Ask about perfume"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Reader knows perfume is volatile; Sue fears it may affect Hollis's arrival"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue asks about perfume"
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Perfume revelation"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Polly",
+          "element": "Reader knows perfume is volatile; Polly desires to warn others but cannot"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Polly and June",
+          "element": "Perfume is mentioned"
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Polly and June",
+          "element": "Joint response to perfume"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Polly",
+          "element": "Reader knows perfume is volatile; Polly and June desire to warn others but cannot"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly and June",
+          "element": "They agree to speak"
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Doris",
+          "element": "Hollis approaching — unknown timing"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Hollis approaching soon"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Foreshadowing — reader knows the perfume's effect but feels Doris's urgency"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Doris",
+          "element": "Hollis is arriving soon"
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "Hollis arrival — imminent and uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Hollis arrival imminent"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows Hollis is coming but characters feel uncertainty"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "June",
+          "element": "Hollis is approaching"
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Perfume effect — unknown physiological response"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "All",
+          "element": "Perfume effect begins"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Pathetic fallacy — reader senses the perfume's effect as a symbol of impending change"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Perfume activates instantly"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Door unlocked — entry unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows Hollis arrives and flowers are expected"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Door unlocked and opens"
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Hollis",
+          "element": "Hollis enters — identity and intentions unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hollis",
+          "element": "Dramatic irony — reader knows the wedding is complete and Hollis's actions are symbolic"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Hollis",
+          "element": "Hollis enters bare-chested"
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "June",
+          "element": "Flowers revealed — significance uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows the flowers are a non-issue and the ceremony is over"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Sue",
+          "element": "Hollis asks for flowers"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 4,
+          "character": "Polly",
+          "element": "Polly wails inwardly"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Polly",
+          "element": "Dramatic irony — reader knows outcome is positive but Polly feels anxiety"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Polly",
+          "element": "Polly wails inwardly"
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Orchids forgotten"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows orchids are forgotten but Sue feels dread"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "They forgot the orchids"
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hollis",
+          "element": "Hollis ignores discrepancy"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Hollis",
+          "element": "Dramatic irony — reader knows Hollis is unaware of the mistake"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hollis",
+          "element": "Hollis doesn't notice"
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Hollis's smile unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows Hollis won't notice the missing orchids but Sue feels anxious"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hollis",
+          "element": "Hollis approaches smiling"
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Sue's smile unverified"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Sue",
+          "element": "Foreshadowing — reader knows the wedding is proceeding normally but Sue's smile feels forced"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue smiles warmly"
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Group pride uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Dramatic irony — reader knows the pride is superficial but Sue still feels it"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Group shares body pride"
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Hollis presents rings"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Sue",
+          "element": "Sue holds out her hand"
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hollis",
+          "element": "Four rings revealed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hollis",
+          "element": "Hollis jingles four rings"
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Sue",
+          "element": "Ring ceremony completed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hollis",
+          "element": "Rings are placed on fingers"
+        }
+      }
+    },
+    "105": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Names revealed one by one"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Ceremony complete"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Hollis names the women"
+        }
+      }
+    },
+    "106": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hollis gazes into eyes"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Hollis gazes at Sue"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Hollis gazes into Sue's eyes"
+        }
+      }
+    },
+    "107": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "",
+          "element": "Wedding vow spoken"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Wedding vow spoken"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Wedding vow is spoken"
+        }
+      }
+    }
+  }
+}

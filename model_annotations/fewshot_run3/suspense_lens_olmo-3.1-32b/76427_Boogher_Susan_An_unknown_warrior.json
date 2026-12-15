@@ -1,0 +1,5165 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Susan Boogher, AN UNKNOWN WARRIOR | exported 2026-12-08T19:41:45.188Z | T1: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-08T19:41:23.121Z, 138/138 sentences ; T2: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-08T19:41:28.157Z, 138/138 sentences ; T3: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-08T19:41:34.250Z, 138/138 sentences ; T4: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-08T19:41:45.187Z, 138/138 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-08T19:41:45.188Z",
+  "author": "Susan Boogher",
+  "title": "AN UNKNOWN WARRIOR",
+  "runs": {
+    "t1": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T19:41:20.050Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1242",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-08T07:31:25.047Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-08T07:35:51.644Z",
+        "sentences_total": 138,
+        "sentences_annotated": 137,
+        "sentences_without_answer": [
+          44
+        ],
+        "requests": 46,
+        "seconds_per_request": 5.79
+      },
+      "status": "completed",
+      "finished": "2026-12-08T19:41:23.121Z",
+      "sentences_total": 138,
+      "sentences_annotated": 138,
+      "sentences_without_answer": [],
+      "requests": 1,
+      "seconds_per_request": 3.07
+    },
+    "t2": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T19:41:23.127Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1242",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-08T07:35:51.649Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-08T07:40:09.246Z",
+        "sentences_total": 138,
+        "sentences_annotated": 137,
+        "sentences_without_answer": [
+          107
+        ],
+        "requests": 46,
+        "seconds_per_request": 5.6
+      },
+      "status": "completed",
+      "finished": "2026-12-08T19:41:28.157Z",
+      "sentences_total": 138,
+      "sentences_annotated": 138,
+      "sentences_without_answer": [],
+      "requests": 1,
+      "seconds_per_request": 5.03
+    },
+    "t3": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T19:41:28.163Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1242",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-08T07:40:09.252Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-08T07:45:13.090Z",
+        "sentences_total": 138,
+        "sentences_annotated": 136,
+        "sentences_without_answer": [
+          8,
+          107
+        ],
+        "requests": 46,
+        "seconds_per_request": 6.6
+      },
+      "status": "completed",
+      "finished": "2026-12-08T19:41:34.250Z",
+      "sentences_total": 138,
+      "sentences_annotated": 138,
+      "sentences_without_answer": [],
+      "requests": 2,
+      "seconds_per_request": 3.04
+    },
+    "t4": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T19:41:34.256Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1242",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-08T07:45:13.095Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-08T07:49:32.075Z",
+        "sentences_total": 138,
+        "sentences_annotated": 134,
+        "sentences_without_answer": [
+          8,
+          77,
+          104,
+          107
+        ],
+        "requests": 46,
+        "seconds_per_request": 5.63
+      },
+      "status": "completed",
+      "finished": "2026-12-08T19:41:45.187Z",
+      "sentences_total": 138,
+      "sentences_annotated": 138,
+      "sentences_without_answer": [],
+      "requests": 4,
+      "seconds_per_request": 2.73
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "AN UNKNOWN WARRIOR"
+    },
+    {
+      "id": 1,
+      "text": "Snow was falling over London; a great blur of zig-zagging flakes; the\nembankment was deserted; the streets half-filled; in the houses of\nParliament long windows etched themselves in light; Westminster Abbey\nwas almost obliterated by the downfall, its time-stained crevices had\nfilled, like cups, with drifts of snow."
+    },
+    {
+      "id": 2,
+      "text": "Out of the obscurity and the snow a soldier approached Westminster."
+    },
+    {
+      "id": 3,
+      "text": "He paused a moment on the opposite side of the street to peer at\nthe great pile before him, and in his eyes was the half-incredulous\namazement of one who finds himself at home again after strange,\nunhappy wanderings."
+    },
+    {
+      "id": 4,
+      "text": "For an instant the Abbey seemed subtly changed; vague, intangible,\nunearthly."
+    },
+    {
+      "id": 5,
+      "text": "It was the drifting snow, of course, that obliterated the\nstains of time in its multitudinous delicate crevices; the drifting\nsnow that was like a veil about his vision."
+    },
+    {
+      "id": 6,
+      "text": "The zig-zagging flakes momentarily blinded the soldier, confused him\n... for an instant in the falling snow, he saw the Abbey white and\nstainless like a transcendent chalice lifted to the sky."
+    },
+    {
+      "id": 7,
+      "text": "Then the soldier passed through the high-pointed portal."
+    },
+    {
+      "id": 8,
+      "text": "The padded\ndoors fell to behind him."
+    },
+    {
+      "id": 9,
+      "text": "Dim and quiet, the great nave stretched\naway into the gloom."
+    },
+    {
+      "id": 10,
+      "text": "After a moment the soldier raised his bared head; his eyes, grown\naccustomed to the twilight, lifted to the rose window above the altar."
+    },
+    {
+      "id": 11,
+      "text": "He had taken off the heavy coat he wore; shorn of its bulk, he seemed\nextremely young, boyish, child-like even."
+    },
+    {
+      "id": 12,
+      "text": "There was something of\nchildhood in the hidden, secret happiness of his eyes; something of\nchildhood in the furtive way he fingered the column at whose base he\nstood, then quickly withdrew his hand."
+    },
+    {
+      "id": 13,
+      "text": "As one touches a flower, his gaze fondled the dim Abbey."
+    },
+    {
+      "id": 14,
+      "text": "Presently he moved slowly down the splendid nave, pausing now and\nthen to drink in with thirsty eyes the beauty about him...."
+    },
+    {
+      "id": 15,
+      "text": "In a distant chapel, candles like captive fireflies were flickering\namid the gloom of drooping banners, and the furled flags of forgotten\nwars...."
+    },
+    {
+      "id": 16,
+      "text": "The vastness of Westminster, the stateliness, lifted him as wings\nlift."
+    },
+    {
+      "id": 17,
+      "text": "It had always been so; throughout his childhood the Abbey had held\nfor him the beauty and romance that other boys find in sport, in\ngirls, in love."
+    },
+    {
+      "id": 18,
+      "text": "He was remembering how often and often as a child he had brought\nlunch with him and spent whole days exploring the Abbey--its great\nnaves and chapels, its crypts and tombs."
+    },
+    {
+      "id": 19,
+      "text": "And it was still the same."
+    },
+    {
+      "id": 20,
+      "text": "War had not changed the Abbey."
+    },
+    {
+      "id": 21,
+      "text": "The soldier now was standing before the chancel at the high altar,\nhis face lifted to the rose window that glowed above it."
+    },
+    {
+      "id": 22,
+      "text": "And\nsuddenly, like light, transcendent happiness was about him."
+    },
+    {
+      "id": 23,
+      "text": "War had not changed him either!"
+    },
+    {
+      "id": 24,
+      "text": "The thought that was like light about him bore him in an ecstasy of\nthanksgiving to his knees."
+    },
+    {
+      "id": 25,
+      "text": "His prayer was incoherent; a feeling of\ninfinite, lifted happiness: to have gone from college, physically\nuntrained for war, psychologically unprepared, to have spent three\nyears in the mud and blood,--and to have remained unchanged!"
+    },
+    {
+      "id": 26,
+      "text": "War had not changed him."
+    },
+    {
+      "id": 27,
+      "text": "War was an interruption, a suspension, a\nholding of one’s breath ... the things for which he had lived--poetry\nand beauty still were first."
+    },
+    {
+      "id": 28,
+      "text": "Irrelevantly, and with an overwhelming longing, he remembered the\ncasual eyes of men who dwell in peace; he remembered English lanes\nthat call out to be trod; violets like music in the grass; the\ncloistral quality of libraries; that first faint tremble in the\ntrees of spring; moonlight like snow upon the night....\n\nAnd then, a tremendous symphony, the poems he had loved broke over\nhim."
+    },
+    {
+      "id": 29,
+      "text": "For an interval he was breathless, remembering the unbearable\nbeauty of Shakespeare’s sonnets; Chaucer, like a dayesie in the\ngrass; the music of Milton; Shelley’s “luminous wings”; Wordsworth,\n“whose dwelling is the light of setting suns.”\n\nPoetry!"
+    },
+    {
+      "id": 30,
+      "text": "English poetry!"
+    },
+    {
+      "id": 31,
+      "text": "He felt abased and purified and lifted."
+    },
+    {
+      "id": 32,
+      "text": "In\na sudden flash he re-beheld his England as the land of poets."
+    },
+    {
+      "id": 33,
+      "text": "Not\nof shopkeepers, sailors, empire-builders."
+    },
+    {
+      "id": 34,
+      "text": "But of poets--the winged\nvoices of the race!"
+    },
+    {
+      "id": 35,
+      "text": "There were Ireland, of course, and India, and Egypt, and opium;\ndreadful ills!"
+    },
+    {
+      "id": 36,
+      "text": "He shuddered imperceptibly."
+    },
+    {
+      "id": 37,
+      "text": "But these things, in the\nfinal analysis, were not England."
+    },
+    {
+      "id": 38,
+      "text": "England was the poets whose voices\nsing always of freedom; England was the barons at Runnymede; Magna\nCarta; England was America, too; the pilgrims who planted a dream\nupon the wilderness; and that still prophetic voice speaking today\nabove the roar and belch of war to the heart of the world."
+    },
+    {
+      "id": 39,
+      "text": "England\nwas Westminster: Shakespeare and Wordsworth and Wilson."
+    },
+    {
+      "id": 40,
+      "text": "“Cloud-capped towers” ... “and visions splendid” ... “men too proud\nto fight.”\n\nThen the young soldier thought of his king; instinctively his eyes\nlifted, his hand rose to the salute."
+    },
+    {
+      "id": 41,
+      "text": "Not as a kindly, middle-aged\nman, slightly shrunken with mediocrity, did the young soldier think\nof his king."
+    },
+    {
+      "id": 42,
+      "text": "To him, he was a knightly, shining figure, splendid with\nromance."
+    },
+    {
+      "id": 43,
+      "text": "Medieval mysticism; crusaders faring forth to holy lands;\nthe glamour of Elizabeth’s bright reign; all the lesser poets like\nfugitive and falling stars upon the night; these things were England\nto the young soldier, were his king."
+    },
+    {
+      "id": 44,
+      "text": "King and Country!"
+    },
+    {
+      "id": 45,
+      "text": "The phrase\nlifted him again in exaltation."
+    },
+    {
+      "id": 46,
+      "text": "King and Country!"
+    },
+    {
+      "id": 47,
+      "text": "It was for that\nhe was a warrior; it was for poetry and peace--tranquility like the\nsilence here in Westminster, where dreams unfold."
+    },
+    {
+      "id": 48,
+      "text": "War was a cloud that would pass from before the shining beauty of\nlife."
+    },
+    {
+      "id": 49,
+      "text": "Others would know it again."
+    },
+    {
+      "id": 50,
+      "text": "_Others_...."
+    },
+    {
+      "id": 51,
+      "text": "Bitterness and grief for a moment assailed him."
+    },
+    {
+      "id": 52,
+      "text": "He had felt life\npoignantly."
+    },
+    {
+      "id": 53,
+      "text": "A poet does; most poignantly, perhaps, the man not quite\na poet."
+    },
+    {
+      "id": 54,
+      "text": "Beauty had been so vividly acute; the laughter of forsythia\nin the spring; summer’s perfumed, star-sown nights, the flaunting\nflags of autumn, the thrill like military music on the wind."
+    },
+    {
+      "id": 55,
+      "text": "These\nthings to him were happiness as sharp as pain."
+    },
+    {
+      "id": 56,
+      "text": "And winter, too, with\nits largo of snow."
+    },
+    {
+      "id": 57,
+      "text": "It was winter now ... and snowing."
+    },
+    {
+      "id": 58,
+      "text": "As the exaltation of his mood subsided, the soldier found his\ndown-cast gaze caught by an insignia on the overcoat that hung across\nhis arm; the number of a regiment, a division."
+    },
+    {
+      "id": 59,
+      "text": "The symbols seemed\nto him suddenly utterly divorced from himself, alien."
+    },
+    {
+      "id": 60,
+      "text": "War was not\npossible, _the war was not_."
+    },
+    {
+      "id": 61,
+      "text": "It could not be that yesterday he had been\nin France; tomorrow he would be there again."
+    },
+    {
+      "id": 62,
+      "text": "Incredulity swept him."
+    },
+    {
+      "id": 63,
+      "text": "In the silence and the solitude and the twilight of Westminster, the\nthing that he had left, the thing to which he must return, seemed\nimpossible, an unreality, delirium."
+    },
+    {
+      "id": 64,
+      "text": "He thought suddenly of death ... it was the first time he had thought\nof death since he had entered the Abbey."
+    },
+    {
+      "id": 65,
+      "text": "It seemed incredible that\nmen were dying at that instant, killing each other with terrible\nguns, when the quiet here was so profound."
+    },
+    {
+      "id": 66,
+      "text": "For an instant one of those moments of distorted sensation assailed\nhim, of familiarity with what occurs; the silence was acute with\nsoundless sounds; in the shadow about him crowded unseen presences;\nthe pounding of his heart was louder than a drum ... and suddenly he\nknew that he had never been surprised, always the things that had\ncome to him he had foreseen."
+    },
+    {
+      "id": 67,
+      "text": "Suddenly he knew that he had always\nknown that this would happen to him; war and death."
+    },
+    {
+      "id": 68,
+      "text": "For an instant he\nclosed his eyes against memory, against war, presentiment."
+    },
+    {
+      "id": 69,
+      "text": "Like terrible and bitter waters, despair engulfed him; he was\nconscious of a fumbling, still-born gesture after the youth that he\nhad lost, the beauty forgotten, the poems he would not write."
+    },
+    {
+      "id": 70,
+      "text": "_He had meant to be a poet._\n\nAlways, as a child, a youth, he had meant to be a poet, and write\nphrases like the “vision splendid,” and sleep in Westminster with the\nmighty dead."
+    },
+    {
+      "id": 71,
+      "text": "A strangling agony was in his throat...."
+    },
+    {
+      "id": 72,
+      "text": "He felt betrayed."
+    },
+    {
+      "id": 73,
+      "text": "War had\nbetrayed him."
+    },
+    {
+      "id": 74,
+      "text": "Fate had."
+    },
+    {
+      "id": 75,
+      "text": "Now he would never be a poet and sleep in\nWestminster."
+    },
+    {
+      "id": 76,
+      "text": "He was only a soldier, a warrior ... an unknown warrior."
+    },
+    {
+      "id": 77,
+      "text": "The terrible and bitter waters, the strangling agony at length\nsubsided."
+    },
+    {
+      "id": 78,
+      "text": "He felt spent, exhausted, devoid of emotion."
+    },
+    {
+      "id": 79,
+      "text": "And after a moment he rose from his knees; he was remembering why he\nhad come back to England on this strange leave; he was remembering he\nmust hurry if he were to stand again among the mighty dead."
+    },
+    {
+      "id": 80,
+      "text": "The look of childhood, the look of hidden, secret happiness returned\nto his face as he turned away from the high altar and traversed the\ntransept."
+    },
+    {
+      "id": 81,
+      "text": "When at last he had come to the Poets’ Corner, he paused, he relaxed,\nhe drew a deep breath, as one who has indeed come home."
+    },
+    {
+      "id": 82,
+      "text": "Above him in the stained glass windows myriad colors gleamed."
+    },
+    {
+      "id": 83,
+      "text": "It was\nlighter there than any place in the Abbey, than any place in England,\nthe young soldier thought ... any place in the world."
+    },
+    {
+      "id": 84,
+      "text": "England’s poets!"
+    },
+    {
+      "id": 85,
+      "text": "He found himself again among them."
+    },
+    {
+      "id": 86,
+      "text": "It was a tryst he kept!"
+    },
+    {
+      "id": 87,
+      "text": "As he stood there, the twilight, and the storm, and war, all the\nweary weight he carried, vanished from about him."
+    },
+    {
+      "id": 88,
+      "text": "Like a rush of\npurifying waters, poetry and beauty swept his soul."
+    },
+    {
+      "id": 89,
+      "text": "It was for this he had come home!"
+    },
+    {
+      "id": 90,
+      "text": "Hot, unexpected tears in his eyes startled the young soldier."
+    },
+    {
+      "id": 91,
+      "text": "Poetry!"
+    },
+    {
+      "id": 92,
+      "text": "He had not until today really thought of poetry for three\nhideous years of war."
+    },
+    {
+      "id": 93,
+      "text": "Poetry!"
+    },
+    {
+      "id": 94,
+      "text": "The very word was the loveliest in the\nlanguage."
+    },
+    {
+      "id": 95,
+      "text": "Unexpectedly, he remembered his bookshelves, his volumes of\npoems, certain pages--words themselves were before his eyes."
+    },
+    {
+      "id": 96,
+      "text": "“Whither is fled the visionary gleam?”\n\n“Where is it now, the glory and the dream?”\n\nLike a deep-toned organ, the music of Wordsworth’s Ode was about him."
+    },
+    {
+      "id": 97,
+      "text": "“Our birth is but a sleep and a forgetting.”..."
+    },
+    {
+      "id": 98,
+      "text": "The words suggested\nphraseless things; they lifted him, he soared upon their beauty."
+    },
+    {
+      "id": 99,
+      "text": "Suddenly illusion swept him...."
+    },
+    {
+      "id": 100,
+      "text": "Visions swirled upon the dark; about him the dim distances leaped\ninto light; the great Abbey was ablaze with candles; through its\nwindows gleamed the sun; a thronging multitude was gathered beneath\nthe drooping banners and the furled flags of forgotten wars; upon the\nsilence pulsed the slow beat of funeral music, as a vast procession\npassed in insubstantial pageantry behind a flag-draped bier to where\nthe mighty dead of England sleep."
+    },
+    {
+      "id": 101,
+      "text": "Illusion crowded upon the young soldier; blinded him; dazzled him....\nLife had been too stabbing to last, poetry too poignant."
+    },
+    {
+      "id": 102,
+      "text": "And now it\ndid not matter; _his_ life, _his_ death, _his_ poetry."
+    },
+    {
+      "id": 103,
+      "text": "“Another race hath been, and other palms are won.”\n\nA flag-draped bier!"
+    },
+    {
+      "id": 104,
+      "text": "Like great protecting wings about his soul\npresentiment enfolded him.... Peace comes after war; death after\nlife; and always to the poet, come poetry and beauty."
+    },
+    {
+      "id": 105,
+      "text": "A shining\nsomething, like light, was about him, was in his eyes and soul."
+    },
+    {
+      "id": 106,
+      "text": "Unsung songs ... a voiceless poet ... a soldier, an unknown warrior\n... _sleeping in Westminster with the mighty dead_!"
+    },
+    {
+      "id": 107,
+      "text": "The swirling visions vanished."
+    },
+    {
+      "id": 108,
+      "text": "Illusion fell away."
+    },
+    {
+      "id": 109,
+      "text": "The young soldier sank to his knees; for an instant his head was\nbowed in prayer ... “thoughts too deep for tears.”\n\nThe vision he had seen had blinded him, and humbled him and healed."
+    },
+    {
+      "id": 110,
+      "text": "Gradually his eyes re-focused to the dark, but the shining something,\nlike light, remained in his soul."
+    },
+    {
+      "id": 111,
+      "text": "In the stained glass window the colors had blurred together, but\nstill a lantern, in the hand of a figure grown shadowy and dull,\nretained its fire; the soldier watched it fade."
+    },
+    {
+      "id": 112,
+      "text": "And then he rose and moved away."
+    },
+    {
+      "id": 113,
+      "text": "Beyond a transparent dimming\nwindow, he glimpsed a gargoyle vague with snow."
+    },
+    {
+      "id": 114,
+      "text": "The great nave as\nhe traversed it was a well of darkness."
+    },
+    {
+      "id": 115,
+      "text": "Out of the silence came the\nmuffled sound of a padded door."
+    },
+    {
+      "id": 116,
+      "text": "In the vestibule, a ragged newsboy flitted past him like a bat; his\nface and the papers under his arm made white blots in the gloom."
+    },
+    {
+      "id": 117,
+      "text": "“’Ello!"
+    },
+    {
+      "id": 118,
+      "text": "A soldier hin the Habbey!” The boy drew up at his side."
+    },
+    {
+      "id": 119,
+      "text": "“Paper, sir?"
+    },
+    {
+      "id": 120,
+      "text": "News from the front?”\n\nThe soldier looked about him tentatively, as one waking from a dream."
+    },
+    {
+      "id": 121,
+      "text": "In the shadows the newsboy’s face was strangely white, and he had\neerie eyes."
+    },
+    {
+      "id": 122,
+      "text": "The man wondered what he was doing in the Abbey."
+    },
+    {
+      "id": 123,
+      "text": "“Hit’s the quiet ’ere hafter the streets,” the boy volunteered, as if\nin answer to the unspoken thought."
+    },
+    {
+      "id": 124,
+      "text": "His strangely white face and his\neyes fascinated the soldier, hypnotized him."
+    },
+    {
+      "id": 125,
+      "text": "“Hit’s quiet ’ere too hafter the guns!” The boy was pirouetting from\none foot to another."
+    },
+    {
+      "id": 126,
+      "text": "“Yes,” the soldier said."
+    },
+    {
+      "id": 127,
+      "text": "He wanted to tell the boy to come here\noften."
+    },
+    {
+      "id": 128,
+      "text": "He wanted to tell the boy about poetry and beauty--the\nIntimations of Immortality."
+    },
+    {
+      "id": 129,
+      "text": "“Hi come to the big shows they pulls off ’ere, too,” the child said\nunexpectedly."
+    },
+    {
+      "id": 130,
+      "text": "For an instant his illusion recurred to the soldier; a vast crowd,\nlights and banners--funeral music, a _flag-draped bier_!"
+    },
+    {
+      "id": 131,
+      "text": "“But Hi likes hit better when hit’s dark and quiet--like now!”\n\nThe newsboy’s eerie eyes re-focused to the soldier’s vision."
+    },
+    {
+      "id": 132,
+      "text": "It had\ncome to him that this boy, other boys, loved the Abbey as he had."
+    },
+    {
+      "id": 133,
+      "text": "For\nan instant he realized the linked chain of life."
+    },
+    {
+      "id": 134,
+      "text": "He saw a passing\ntorch."
+    },
+    {
+      "id": 135,
+      "text": "Then he got into his overcoat."
+    },
+    {
+      "id": 136,
+      "text": "Shrinking a little as one does who\nleaves home for the darkness and the cold, the young soldier passed\nout from Westminster."
+    },
+    {
+      "id": 137,
+      "text": "Snow was falling over London; a great blur of zig-zagging flakes...."
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown warrior approaches"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown warrior appears"
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy—snow foreshadows isolation, coldness, impending fate"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Soldier's intentions concealed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Foreshadowing—approaching a significant location with unknown purpose"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Soldier nears Abbey"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Uncertainty of intentions"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Dramatic irony — reader knows Abbey's significance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Soldier's uncertain approach"
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Subtle change ambiguity"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Atmospheric change foreshadowing emotion"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Abbey appears changed"
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Vision obscured uncertainty"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy — snow as veil"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Snow obscures Abbey details"
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Uncertain vision of Abbey"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "sees Abbey as chalice"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "foreshadowing — snow as transformation"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Abbey appears transformed mysteriously"
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Entering unknown space"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "dramatic irony — entering sacred space before revelation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Entering unknown interior"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Doors close, isolation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown interior ahead"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy — snow, dimness foreshadow mood"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Gloom deepens in nave"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Unclear intentions of space"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Dramatic irony — reader knows Abbey's significance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Uncertain about surroundings"
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Soldier's appearance ambiguous"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Foreshadowing — youth vs. duty"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Appearance suggests vulnerability"
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "hidden happiness, uncertain past"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Dramatic irony — reader knows his fate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "The soldier",
+          "element": "Hidden happiness in eyes"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "fondling Abbey, concealed emotion"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Pathetic fallacy — Abbey's beauty foreshadows emotion"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Fondling the dim Abbey"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "moving through nave, anticipation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Foreshadowing — anticipation of emotional resolution"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "The soldier",
+          "element": "Thirsty eyes, moving slowly"
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown chapel candles, banners"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — candles, banners, forgotten wars"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Candles flicker in gloom"
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Lifting effect ambiguous"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Abbey's significance"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Vastness lifts him up"
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — childhood attachment"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Childhood memories unknown consequences"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader knows Abbey's enduring beauty despite war"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Childhood memories return"
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader expects change but sees continuity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "War's effect on Abbey uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows war's impact is absent here"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "uncertain emotional outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Reader knows war is coming; wants to warn him but cannot."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Dramatic irony — reader knows ending"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The soldier",
+          "element": "Standing before the altar"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "unexpected transcendence source"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Emotional climax foreshadowed"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The soldier",
+          "element": "Sudden transcendent happiness"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "identity stability questioned"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The soldier",
+          "element": "Realization of unchanged self"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Uncertainty of prayer's outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Reader knows war will return; soldier unaware of coming danger."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader knows the ending is positive but feels tension in the prayer"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Ecstasy interrupts routine"
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Contradiction between war and unchanged self"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Reader anticipates future change; soldier feels safe."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader anticipates the affirmation but senses narrator's awe"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Remains unchanged after war"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Reader senses irony; soldier's belief in permanence."
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Uncertainty of war's lasting effect"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "War interrupts life; desires poetry"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader knows war’s impact from ending, feels narrator’s awe"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "War as interruption, breath held"
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Longing for lost peace"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Longing for peace; memory of beauty"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — reader anticipates emotional resolution, feels narrator’s nostalgia"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Longing for lost peace"
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Memory evokes poetic beauty"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader senses narrator’s reverence, foreknows poetic climax"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Memory of beauty"
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Unknown emotional outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader anticipates future conflict with war and identity loss"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader anticipates later emotional contrast"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Mood shift foreshadows trouble"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Retrospective reflection"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Revelation of identity"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "England's poetic ideal may be threatened"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — poetic vision sets up later emotional reversal"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown connection to poets"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing—reader anticipates poet-centric identity"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Identity of the race questioned"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony—reader knows poet ideal prevails"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dreadful ills foreshadowed"
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Imperceptible shudder hints at inner turmoil."
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Reader senses foreshadowing of unease"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader anticipates emotional revelation from ending"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Imperceptible shudder"
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Reader anticipates exclusion"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain future of England's ideals."
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows Abbey's enduring beauty, but not yet narrator's full realization"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "England's essence uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader anticipates outcome for England"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows Abbey's fate"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "England as Westminster"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "King's reaction unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "young soldier",
+          "element": "No immediate gap in knowledge"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Dramatic irony — reader anticipates king's fate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "instinctive salute to king"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "King's true nature concealed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader senses soldier's conflicted view"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "unknown perception of king"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "dramatic irony — foreknowledge of king's fate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Romantic vision of king"
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "romanticized vision of England"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "foreshadowing — England's ideals vs. reality"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Poetic associations with England"
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Uncertain emotional outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Reader anticipates threat to peace"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader senses coming emotional shift"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Exaltation from phrase"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows this is not the end"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Peace is fragile"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — peaceful Abbey foreshadows resolution"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Uncertainty of war's end"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "narrator",
+          "element": "War as passing cloud"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — cloud metaphor"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Cloud of war passing"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Vague reference to others"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "narrator",
+          "element": "Others will know beauty"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows Abbey endures"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "narrator",
+          "element": "Impending loss of peace"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Bitterness and grief attack unexpectedly"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "grief foreshadows loss"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader anticipates emotional resolution"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Bitterness and grief attack"
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "life felt sharply"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Retrospective reflection"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — emotional tone"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Vivid memories of lost beauty"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates coming loss of beauty"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader knows happiness will be interrupted"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Vivid memories of beauty"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Contrast of happiness and pain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader senses foreshadowed pain"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader anticipates loss of beauty"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Winter as unresolved metaphor"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Winter snow foreshadows return to war"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — winter hints at coming hardship"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Pathetic fallacy — snow foreshadows isolation"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "unseen insignia meaning"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Return to war inevitable"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — insignia hints at fate"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "unfamiliar insignia on coat"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "alien symbols disconnect"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Symbols alienate him"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Alienation — insignia as symbol of change"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "symbols feel alien to him"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Reality of war uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "War seems unreal; cannot believe return"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony—outcome known"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Contradiction of time and place"
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Future deployment unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "Must return to France"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Foreshadowing—uncertainty of return"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Uncertainty about future and past"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Emotional disbelief"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Doubt overwhelms him"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony—disbelief"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Sudden emotional shift"
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "reality of return uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "The soldier",
+          "element": "Must return to war"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "dramatic irony—knows war rages outside"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The soldier",
+          "element": "Return to war reality"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "thought of death"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The soldier",
+          "element": "First thought of death"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "foreshadowing—contemplation of death"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The soldier",
+          "element": "Thought of death"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "contrast with ongoing war"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Reader",
+          "element": "Men dying now"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "pathetic fallacy—contrast of quiet and violence"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The soldier",
+          "element": "Contrast with violence outside"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "distorted sensation, unseen presences"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "knows he has foreseen war and death; cannot prevent it"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "foreshadowing of fate"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "distorted sensation, unseen presences"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "foreseen inevitability, war and death"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "realizes inevitability of fate"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "inevitability of outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "foreseen war and death"
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "memory, presentiment of danger"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "closes eyes against memory of war"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "resisting memory"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "memory, presentiment"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "soldier",
+          "element": "uncertain fate after war"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Despair engulfs; cannot prevent loss"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "soldier",
+          "element": "Pathetic fallacy — despair mirrors snow"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "overwhelming despair and loss"
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "lost potential as poet"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Meant to be poet; fate closes path"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "Foreshadowing — unfulfilled poetic ambition"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "unfulfilled poetic ambition"
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "physical and emotional pain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Strangling agony; powerlessness to write"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "Internal conflict — thwarted dreams"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "physical and emotional pain"
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "betrayal by war"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "The soldier",
+          "element": "Betrayal by war"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "soldier",
+          "element": "Dramatic irony — reader knows his fate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "the soldier",
+          "element": "sense of betrayal"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "uncertain fate"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "The soldier",
+          "element": "War's betrayal foreshadows danger"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "soldier",
+          "element": "Dramatic irony — fate foreshadowed"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "the soldier",
+          "element": "war's betrayal"
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "vague fate statement"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "The soldier",
+          "element": "Fate's inevitability"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "Foreshadowing — inevitability"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "the soldier",
+          "element": "inevitability of fate"
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Lost poetic future uncertain"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "soldier",
+          "element": "Will he write poetry?"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Foreshadowed loss of dreams"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Lost poetic dreams forever"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Identity as unknown warrior"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "Lost dreams; fate sealed"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony—outcome known"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Identity as unknown warrior"
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The soldier",
+          "element": "Emotional aftermath lingers"
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Residual emotional exhaustion"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "must hurry—uncertain consequences ahead"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Must return to war"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony—reader knows urgency but not outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Must hurry to stand among the mighty dead"
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "hidden happiness—unclear intentions"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Leaving peace behind"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Foreshadowing of mood shift"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Return of hidden happiness"
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "young soldier",
+          "element": "uncertain purpose here"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "young soldier",
+          "element": "Reader knows he will soon leave the Abbey, cannot prevent his return to war."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "young soldier",
+          "element": "foreshadowing of loss"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Arrival at Poets’ Corner"
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "young soldier",
+          "element": "comparison to anywhere else"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "dramatic irony—reader knows Abbey’s light will soon be associated with memory and loss"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "young soldier",
+          "element": "Comparative brightness of light"
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Poets' presence unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wants to warn him about fate"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony—reader knows Abbey’s significance"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Poets' presence anticipated"
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Return to poets uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader desires to guide him"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing—return to poets’ corner"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Return to poets"
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Tryst outcome concealed"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader senses his happiness is fragile"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Pathetic fallacy—tryst implies anticipation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Kept tryst meaning"
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "uncertain fate dissolves weight"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Weight vanishes unexpectedly"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "young soldier",
+          "element": "Dramatic irony—knows war awaits"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "weight vanished unexpectedly"
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "Foreshadowing—anticipates loss"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "purpose revealed uncertainly"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "Pathetic fallacy—relief vs. impending return"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "return purpose revealed"
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "unexpected tears—unclear emotional outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "tears betray emotion before return to duty"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "emotional breakdown foreshadowed"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "unexpected tears betray emotion"
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "narrator",
+          "element": "poetry recalls beauty"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "poetry as lost dream"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "young soldier",
+          "element": "unthought poetry—memory and future uncertainty"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "lost years of poetry"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "lost time and aspiration"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "young soldier",
+          "element": "realization of lost poetry"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Poetry evokes memory uncertainty"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader wants to preserve poetry's beauty"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Foreshadowing (final lines read)"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Poetry evokes memory"
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Anticipation of emotional revelation"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Desire to protect poetic language"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Pathetic fallacy (light, color)"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Beautiful word stirs emotion"
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Discovery of forgotten poetic words"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Foreshadowing (lost poetry)"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Memory of poetry volumes"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Unresolved poetic invocation"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wants to warn him to cherish poetry"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader knows the Abbey's beauty is fleeting"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Wordsworth's Ode evokes memory"
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Mysterious poetic continuation"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader senses impending loss"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader anticipates loss of innocence"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Quoted line about birth and sleep"
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Elevated emotional state"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader feels tension between beauty and fate"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — beauty contrasts with coming darkness"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Phraseless suggestion of beauty"
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "illusion sweeps him unexpectedly"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "He foresees irreversible fate."
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "Dramatic irony—knows ending is peaceful but feels illusion"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "the young soldier",
+          "element": "sudden illusion sweeps him"
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "soldier",
+          "element": "uncertain vision of death and pageantry"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Reader knows outcome; soldier unaware."
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "soldier",
+          "element": "Foreshadowing—funeral music, bier, pageantry"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "the young soldier",
+          "element": "visions and pageantry surround him"
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "uncertainty about reality and future"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Life and poetry seem fleeting."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "Pathetic fallacy—life and poetry too intense"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "the young soldier",
+          "element": "overwhelmed by illusion"
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "soldier",
+          "element": "uncertain fate and poetry"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "He knows outcome is sealed"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Foreshadowing of fate"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Fate of poetry and life uncertain"
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "soldier",
+          "element": "identity of the bier"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Flag-draped bier foreshadows death"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony – bier"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Mysterious bier and flag"
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "uncertainty of future after war"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Peace after war, sealed fate"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Pathetic fallacy – peace after war"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Presentiment enfolded him"
+        }
+      }
+    },
+    "105": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "uncertain spiritual state"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "the young soldier",
+          "element": "light in his soul"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony—knows ending but not yet realized"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Transcendent presence, light in eyes"
+        }
+      }
+    },
+    "106": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "fate of narrator uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "the young soldier",
+          "element": "unknown warrior sleeps"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Pathetic fallacy and foreshadowing"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Vision of sleeping with dead"
+        }
+      }
+    },
+    "107": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Illusion dissolves"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Visions vanish unexpectedly"
+        }
+      }
+    },
+    "108": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "young soldier",
+          "element": "illusion falls away"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Vision's loss; return to reality"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "young soldier",
+          "element": "Dramatic irony — reader knows outcome is not literal blindness"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "109": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "uncertain vision aftermath"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "Blinded by vision; cannot undo seeing"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "Pathetic fallacy — healing after vision"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "young soldier",
+          "element": "blinded, humbled, healed"
+        }
+      }
+    },
+    "110": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "young soldier",
+          "element": "lingering spiritual change"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Light remains in soul"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "young soldier",
+          "element": "Foreshadowing — lingering light after vision"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "111": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "uncertain fate of lantern"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "lantern's fire fading; foreboding"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "foreshadowing of fading light"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "lantern's fading light"
+        }
+      }
+    },
+    "112": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "uncertainty after vision"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "leaving sanctuary; return to war"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "anticipation of departure"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "113": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "unseen gargoyle in snow"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "gargoyle in snow"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "pathetic fallacy (snow)"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "gargoyle in snow"
+        }
+      }
+    },
+    "114": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "uncertain darkness in nave"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Darkness conceals danger"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "narrator",
+          "element": "Dramatic irony—knows Abbey’s beauty, feels solitude"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Darkness of the nave"
+        }
+      }
+    },
+    "115": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "muffled door sound"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Door sound hints movement"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "narrator",
+          "element": "Foreshadowing—door sounds suggest movement"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Muffled door sound"
+        }
+      }
+    },
+    "116": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "newsboy",
+          "element": "uncertain approach in gloom"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "newsboy",
+          "element": "Eerie boy in gloom"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Atmosphere—uncanny child in darkness"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Newsboy in gloom"
+        }
+      }
+    },
+    "117": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious greeting"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "newsboy",
+          "element": "boy's eerie eyes"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "newsboy",
+          "element": "dramatic irony—reader knows soldier's state"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unexpected greeting"
+        }
+      }
+    },
+    "118": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "boy",
+          "element": "Unclear announcement"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "boy's strange appearance"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "newsboy",
+          "element": "foreshadowing—boy's mistaken speech hints at soldier's presence"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "boy",
+          "element": "Suspicious approach"
+        }
+      }
+    },
+    "119": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "120": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "uncertain awakening"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Cannot warn newsboy of danger outside"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Dramatic irony — reader knows war's outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "The soldier",
+          "element": "Awakening from a dream"
+        }
+      }
+    },
+    "121": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "newsboy",
+          "element": "eeriness of face"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "reader",
+          "element": "Eerie boy hints at war's toll"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "newsboy",
+          "element": "Pathetic fallacy — eerie atmosphere"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The soldier",
+          "element": "Eerie newsboy eyes"
+        }
+      }
+    },
+    "122": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "unclear purpose"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "Unsure of boy's purpose"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Internal conflict — uncertainty"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The soldier",
+          "element": "Uncertain presence"
+        }
+      }
+    },
+    "123": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "boy's cryptic remark"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Wants to warn boy about war"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony—reader knows boy's eerie significance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "boy's cryptic remark"
+        }
+      }
+    },
+    "124": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "boy's eerie eyes"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Boy's eyes suggest hidden knowledge"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing—soldier's fascination with boy"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "boy's eerie eyes"
+        }
+      }
+    },
+    "125": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "boy",
+          "element": "unpredictable movement"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Boy's words echo battlefield trauma"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Atmospheric tension—boy's odd behavior"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "boy's restless movement"
+        }
+      }
+    },
+    "126": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wants to warn soldier to not reveal intent"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Dramatic irony—knows boy’s fate"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "127": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "unspoken invitation to boy"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader desires to guide soldier to comfort boy"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Foreshadowing—longing to connect"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "128": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "soldier",
+          "element": "withheld desire to share beauty"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wants to urge soldier to share poetry"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "soldier",
+          "element": "Pathos—unspoken beauty"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unspoken desire to share beauty"
+        }
+      }
+    },
+    "129": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "newsboy",
+          "element": "unknown intentions of newsboy"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Wants to warn boy; cannot speak."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "newsboy",
+          "element": "foreshadowing (funeral music)"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "child's unexpected statement"
+        }
+      }
+    },
+    "130": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "uncertainty of vision reality"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "soldier",
+          "element": "Recalls vision; cannot change outcome."
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "dramatic irony (bier)"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "recurrence of illusion"
+        }
+      }
+    },
+    "131": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "newsboy",
+          "element": "strange behavior hints at secret"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "newsboy",
+          "element": "Eerie eyes; soldier's unease."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "atmospheric tension"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "newsboy's eerie eyes focus"
+        }
+      }
+    },
+    "132": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "boy's love for Abbey"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "The young soldier",
+          "element": "Wants to warn boy"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "the soldier",
+          "element": "foreshadowing connection"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "boy loves Abbey too"
+        }
+      }
+    },
+    "133": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "chain of life"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "The young soldier",
+          "element": "Desire to communicate connection"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "the soldier",
+          "element": "dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "chain of life"
+        }
+      }
+    },
+    "134": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "passing torch"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "135": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "the young soldier",
+          "element": "foreshadowing — leaving the Abbey"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "136": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "the young soldier",
+          "element": "leaving Westminster uncertainly"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "the young soldier",
+          "element": "dramatic irony — reader knows his journey is not yet over"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "the young soldier",
+          "element": "leaving Westminster for darkness"
+        }
+      }
+    },
+    "137": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "pathetic fallacy — snow intensifies atmosphere"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "young soldier",
+          "element": "declaration foreshadows conflict"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "National slogan invocation"
+        },
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Uncertain outcome of phrase"
+        }
+      }
+    }
+  }
+}

@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Excel lock files, macOS metadata, local archives
+~$*
+.DS_Store
+*.tgz

@@ -1,0 +1,5065 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Oscar Wilde, THE MODEL MILLIONAIRE | exported 2026-12-07T12:28:36.888Z | T1: google/gemma-4-31b-it-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T12:13:28.145Z, 138/138 sentences ; T2: google/gemma-4-31b-it-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T12:18:13.018Z, 138/138 sentences ; T3: google/gemma-4-31b-it-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T12:23:04.436Z, 138/138 sentences ; T4: google/gemma-4-31b-it-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T12:28:36.888Z, 138/138 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-07T12:28:36.888Z",
+  "author": "Oscar Wilde",
+  "title": "THE MODEL MILLIONAIRE",
+  "runs": {
+    "t1": {
+      "model": "google/gemma-4-31b-it-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T12:08:23.967Z",
+      "model_file": "gemma-4-31B-it-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T12:13:28.145Z",
+      "sentences_total": 138,
+      "sentences_annotated": 138,
+      "sentences_without_answer": [],
+      "requests": 46,
+      "seconds_per_request": 6.61
+    },
+    "t2": {
+      "model": "google/gemma-4-31b-it-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T12:13:28.149Z",
+      "model_file": "gemma-4-31B-it-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T12:18:13.018Z",
+      "sentences_total": 138,
+      "sentences_annotated": 138,
+      "sentences_without_answer": [],
+      "requests": 46,
+      "seconds_per_request": 6.19
+    },
+    "t3": {
+      "model": "google/gemma-4-31b-it-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T12:18:13.023Z",
+      "model_file": "gemma-4-31B-it-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T12:23:04.436Z",
+      "sentences_total": 138,
+      "sentences_annotated": 138,
+      "sentences_without_answer": [],
+      "requests": 46,
+      "seconds_per_request": 6.33
+    },
+    "t4": {
+      "model": "google/gemma-4-31b-it-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T12:23:04.442Z",
+      "model_file": "gemma-4-31B-it-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T12:28:36.888Z",
+      "sentences_total": 138,
+      "sentences_annotated": 138,
+      "sentences_without_answer": [],
+      "requests": 46,
+      "seconds_per_request": 7.23
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "THE MODEL MILLIONAIRE\nA NOTE OF ADMIRATION"
+    },
+    {
+      "id": 1,
+      "text": "UNLESS one is wealthy there is no use in being a charming fellow."
+    },
+    {
+      "id": 2,
+      "text": "Romance is the privilege of the rich, not the profession of the\nunemployed."
+    },
+    {
+      "id": 3,
+      "text": "The poor should be practical and prosaic."
+    },
+    {
+      "id": 4,
+      "text": "It is better to\nhave a permanent income than to be fascinating."
+    },
+    {
+      "id": 5,
+      "text": "These are the great\ntruths of modern life which Hughie Erskine never realised."
+    },
+    {
+      "id": 6,
+      "text": "Poor Hughie!"
+    },
+    {
+      "id": 7,
+      "text": "Intellectually, we must admit, he was not of much importance."
+    },
+    {
+      "id": 8,
+      "text": "He never\nsaid a brilliant or even an ill-natured thing in his life."
+    },
+    {
+      "id": 9,
+      "text": "But then he\nwas wonderfully good-looking, with his crisp brown hair, his clear-cut\nprofile, and his grey eyes."
+    },
+    {
+      "id": 10,
+      "text": "He was as popular with men as he was with\nwomen and he had every accomplishment except that of making money."
+    },
+    {
+      "id": 11,
+      "text": "His\nfather had bequeathed him his cavalry sword and a _History of the\nPeninsular War_ in fifteen volumes."
+    },
+    {
+      "id": 12,
+      "text": "Hughie hung the first over his\nlooking-glass, put the second on a shelf between _Ruff’s Guide_ and\n_Bailey’s Magazine_, and lived on two hundred a year that an old aunt\nallowed him."
+    },
+    {
+      "id": 13,
+      "text": "He had tried everything."
+    },
+    {
+      "id": 14,
+      "text": "He had gone on the Stock Exchange\nfor six months; but what was a butterfly to do among bulls and bears?"
+    },
+    {
+      "id": 15,
+      "text": "He\nhad been a tea-merchant for a little longer, but had soon tired of pekoe\nand souchong."
+    },
+    {
+      "id": 16,
+      "text": "Then he had tried selling dry sherry."
+    },
+    {
+      "id": 17,
+      "text": "That did not\nanswer; the sherry was a little too dry."
+    },
+    {
+      "id": 18,
+      "text": "Ultimately he became nothing, a\ndelightful, ineffectual young man with a perfect profile and no\nprofession."
+    },
+    {
+      "id": 19,
+      "text": "To make matters worse, he was in love."
+    },
+    {
+      "id": 20,
+      "text": "The girl he loved was Laura\nMerton, the daughter of a retired Colonel who had lost his temper and his\ndigestion in India, and had never found either of them again."
+    },
+    {
+      "id": 21,
+      "text": "Laura\nadored him, and he was ready to kiss her shoe-strings."
+    },
+    {
+      "id": 22,
+      "text": "They were the\nhandsomest couple in London, and had not a penny-piece between them."
+    },
+    {
+      "id": 23,
+      "text": "The\nColonel was very fond of Hughie, but would not hear of any engagement."
+    },
+    {
+      "id": 24,
+      "text": "‘Come to me, my boy, when you have got ten thousand pounds of your own,\nand we will see about it,’ he used to say; and Hughie looked very glum in\nthose days, and had to go to Laura for consolation."
+    },
+    {
+      "id": 25,
+      "text": "One morning, as he was on his way to Holland Park, where the Mertons\nlived, he dropped in to see a great friend of his, Alan Trevor."
+    },
+    {
+      "id": 26,
+      "text": "Trevor\nwas a painter."
+    },
+    {
+      "id": 27,
+      "text": "Indeed, few people escape that nowadays."
+    },
+    {
+      "id": 28,
+      "text": "But he was also\nan artist, and artists are rather rare."
+    },
+    {
+      "id": 29,
+      "text": "Personally he was a strange\nrough fellow, with a freckled face and a red ragged beard."
+    },
+    {
+      "id": 30,
+      "text": "However, when\nhe took up the brush he was a real master, and his pictures were eagerly\nsought after."
+    },
+    {
+      "id": 31,
+      "text": "He had been very much attracted by Hughie at first, it\nmust be acknowledged, entirely on account of his personal charm."
+    },
+    {
+      "id": 32,
+      "text": "‘The\nonly people a painter should know,’ he used to say, ‘are people who are\n_bête_ and beautiful, people who are an artistic pleasure to look at and\nan intellectual repose to talk to."
+    },
+    {
+      "id": 33,
+      "text": "Men who are dandies and women who are\ndarlings rule the world, at least they should do so.’  However, after he\ngot to know Hughie better, he liked him quite as much for his bright,\nbuoyant spirits and his generous, reckless nature, and had given him the\npermanent _entrée_ to his studio."
+    },
+    {
+      "id": 34,
+      "text": "When Hughie came in he found Trevor putting the finishing touches to a\nwonderful life-size picture of a beggar-man."
+    },
+    {
+      "id": 35,
+      "text": "The beggar himself was\nstanding on a raised platform in a corner of the studio."
+    },
+    {
+      "id": 36,
+      "text": "He was a\nwizened old man, with a face like wrinkled parchment, and a most piteous\nexpression."
+    },
+    {
+      "id": 37,
+      "text": "Over his shoulders was flung a coarse brown cloak, all tears\nand tatters; his thick boots were patched and cobbled, and with one hand\nhe leant on a rough stick, while with the other he held out his battered\nhat for alms."
+    },
+    {
+      "id": 38,
+      "text": "‘What an amazing model!’ whispered Hughie, as he shook hands with his\nfriend."
+    },
+    {
+      "id": 39,
+      "text": "‘An amazing model?’ shouted Trevor at the top of his voice; ‘I should\nthink so!"
+    },
+    {
+      "id": 40,
+      "text": "Such beggars as he are not to be met with every day."
+    },
+    {
+      "id": 41,
+      "text": "A\n_trouvaille_, _mon cher_; a living Velasquez!"
+    },
+    {
+      "id": 42,
+      "text": "My stars!"
+    },
+    {
+      "id": 43,
+      "text": "what an etching\nRembrandt would have made of him!’"
+    },
+    {
+      "id": 44,
+      "text": "‘Poor old chap!’ said Hughie, ‘how miserable he looks!"
+    },
+    {
+      "id": 45,
+      "text": "But I suppose, to\nyou painters, his face is his fortune?’"
+    },
+    {
+      "id": 46,
+      "text": "‘Certainly,’ replied Trevor, ‘you don’t want a beggar to look happy, do\nyou?’"
+    },
+    {
+      "id": 47,
+      "text": "‘How much does a model get for sitting?’ asked Hughie, as he found\nhimself a comfortable seat on a divan."
+    },
+    {
+      "id": 48,
+      "text": "‘A shilling an hour.’"
+    },
+    {
+      "id": 49,
+      "text": "‘And how much do you get for your picture, Alan?’"
+    },
+    {
+      "id": 50,
+      "text": "‘Oh, for this I get two thousand!’"
+    },
+    {
+      "id": 51,
+      "text": "‘Pounds?’"
+    },
+    {
+      "id": 52,
+      "text": "‘Guineas."
+    },
+    {
+      "id": 53,
+      "text": "Painters, poets, and physicians always get guineas.’"
+    },
+    {
+      "id": 54,
+      "text": "‘Well, I think the model should have a percentage,’ cried Hughie,\nlaughing; ‘they work quite as hard as you do.’"
+    },
+    {
+      "id": 55,
+      "text": "‘Nonsense, nonsense!"
+    },
+    {
+      "id": 56,
+      "text": "Why, look at the trouble of laying on the paint\nalone, and standing all day long at one’s easel!"
+    },
+    {
+      "id": 57,
+      "text": "It’s all very well,\nHughie, for you to talk, but I assure you that there are moments when Art\nalmost attains to the dignity of manual labour."
+    },
+    {
+      "id": 58,
+      "text": "But you mustn’t chatter;\nI’m very busy."
+    },
+    {
+      "id": 59,
+      "text": "Smoke a cigarette, and keep quiet.’"
+    },
+    {
+      "id": 60,
+      "text": "After some time the servant came in, and told Trevor that the framemaker\nwanted to speak to him."
+    },
+    {
+      "id": 61,
+      "text": "‘Don’t run away, Hughie,’ he said, as he went out, ‘I will be back in a\nmoment.’"
+    },
+    {
+      "id": 62,
+      "text": "The old beggar-man took advantage of Trevor’s absence to rest for a\nmoment on a wooden bench that was behind him."
+    },
+    {
+      "id": 63,
+      "text": "He looked so forlorn and\nwretched that Hughie could not help pitying him, and felt in his pockets\nto see what money he had."
+    },
+    {
+      "id": 64,
+      "text": "All he could find was a sovereign and some\ncoppers."
+    },
+    {
+      "id": 65,
+      "text": "‘Poor old fellow,’ he thought to himself, ‘he wants it more\nthan I do, but it means no hansoms for a fortnight’; and he walked across\nthe studio and slipped the sovereign into the beggar’s hand."
+    },
+    {
+      "id": 66,
+      "text": "The old man started, and a faint smile flitted across his withered lips."
+    },
+    {
+      "id": 67,
+      "text": "‘Thank you, sir,’ he said, ‘thank you.’"
+    },
+    {
+      "id": 68,
+      "text": "Then Trevor arrived, and Hughie took his leave, blushing a little at what\nhe had done."
+    },
+    {
+      "id": 69,
+      "text": "He spent the day with Laura, got a charming scolding for\nhis extravagance, and had to walk home."
+    },
+    {
+      "id": 70,
+      "text": "That night he strolled into the Palette Club about eleven o’clock, and\nfound Trevor sitting by himself in the smoking-room drinking hock and\nseltzer."
+    },
+    {
+      "id": 71,
+      "text": "‘Well, Alan, did you get the picture finished all right?’ he said, as he\nlit his cigarette."
+    },
+    {
+      "id": 72,
+      "text": "‘Finished and framed, my boy!’ answered Trevor; ‘and, by the bye, you\nhave made a conquest."
+    },
+    {
+      "id": 73,
+      "text": "That old model you saw is quite devoted to you."
+    },
+    {
+      "id": 74,
+      "text": "I\nhad to tell him all about you—who you are, where you live, what your\nincome is, what prospects you have—’"
+    },
+    {
+      "id": 75,
+      "text": "‘My dear Alan,’ cried Hughie, ‘I shall probably find him waiting for me\nwhen I go home."
+    },
+    {
+      "id": 76,
+      "text": "But of course you are only joking."
+    },
+    {
+      "id": 77,
+      "text": "Poor old wretch!"
+    },
+    {
+      "id": 78,
+      "text": "I\nwish I could do something for him."
+    },
+    {
+      "id": 79,
+      "text": "I think it is dreadful that any one\nshould be so miserable."
+    },
+    {
+      "id": 80,
+      "text": "I have got heaps of old clothes at home—do you\nthink he would care for any of them?"
+    },
+    {
+      "id": 81,
+      "text": "Why, his rags were falling to\nbits.’"
+    },
+    {
+      "id": 82,
+      "text": "‘But he looks splendid in them,’ said Trevor."
+    },
+    {
+      "id": 83,
+      "text": "‘I wouldn’t paint him in a\nfrock coat for anything."
+    },
+    {
+      "id": 84,
+      "text": "What you call rags I call romance."
+    },
+    {
+      "id": 85,
+      "text": "What seems\npoverty to you is picturesqueness to me."
+    },
+    {
+      "id": 86,
+      "text": "However, I’ll tell him of your\noffer.’"
+    },
+    {
+      "id": 87,
+      "text": "‘Alan,’ said Hughie seriously, ‘you painters are a heartless lot.’"
+    },
+    {
+      "id": 88,
+      "text": "‘An artist’s heart is his head,’ replied Trevor; ‘and besides, our\nbusiness is to realise the world as we see it, not to reform it as we\nknow it."
+    },
+    {
+      "id": 89,
+      "text": "_À chacun son métier_."
+    },
+    {
+      "id": 90,
+      "text": "And now tell me how Laura is."
+    },
+    {
+      "id": 91,
+      "text": "The old\nmodel was quite interested in her.’\n\n‘You don’t mean to say you talked to him about her?’ said Hughie."
+    },
+    {
+      "id": 92,
+      "text": "‘Certainly I did."
+    },
+    {
+      "id": 93,
+      "text": "He knows all about the relentless colonel, the lovely\nLaura, and the £10,000.’\n\n‘You told that old beggar all my private affairs?’ cried Hughie, looking\nvery red and angry."
+    },
+    {
+      "id": 94,
+      "text": "‘My dear boy,’ said Trevor, smiling, ‘that old beggar, as you call him,\nis one of the richest men in Europe."
+    },
+    {
+      "id": 95,
+      "text": "He could buy all London to-morrow\nwithout overdrawing his account."
+    },
+    {
+      "id": 96,
+      "text": "He has a house in every capital, dines\noff gold plate, and can prevent Russia going to war when he chooses.’"
+    },
+    {
+      "id": 97,
+      "text": "‘What on earth do you mean?’ exclaimed Hughie."
+    },
+    {
+      "id": 98,
+      "text": "‘What I say,’ said Trevor."
+    },
+    {
+      "id": 99,
+      "text": "‘The old man you saw to-day in the studio was\nBaron Hausberg."
+    },
+    {
+      "id": 100,
+      "text": "He is a great friend of mine, buys all my pictures and\nthat sort of thing, and gave me a commission a month ago to paint him as\na beggar."
+    },
+    {
+      "id": 101,
+      "text": "_Que voulez-vous_?"
+    },
+    {
+      "id": 102,
+      "text": "_La fantaisie d’un millionnaire_!"
+    },
+    {
+      "id": 103,
+      "text": "And I\nmust say he made a magnificent figure in his rags, or perhaps I should\nsay in my rags; they are an old suit I got in Spain.’"
+    },
+    {
+      "id": 104,
+      "text": "‘Baron Hausberg!’ cried Hughie."
+    },
+    {
+      "id": 105,
+      "text": "‘Good heavens!"
+    },
+    {
+      "id": 106,
+      "text": "I gave him a sovereign!’\nand he sank into an armchair the picture of dismay."
+    },
+    {
+      "id": 107,
+      "text": "‘Gave him a sovereign!’ shouted Trevor, and he burst into a roar of\nlaughter."
+    },
+    {
+      "id": 108,
+      "text": "‘My dear boy, you’ll never see it again."
+    },
+    {
+      "id": 109,
+      "text": "_Son affaire c’est\nl’argent des autres_.’"
+    },
+    {
+      "id": 110,
+      "text": "‘I think you might have told me, Alan,’ said Hughie sulkily, ‘and not\nhave let me make such a fool of myself.’"
+    },
+    {
+      "id": 111,
+      "text": "‘Well, to begin with, Hughie,’ said Trevor, ‘it never entered my mind\nthat you went about distributing alms in that reckless way."
+    },
+    {
+      "id": 112,
+      "text": "I can\nunderstand your kissing a pretty model, but your giving a sovereign to an\nugly one—by Jove, no!"
+    },
+    {
+      "id": 113,
+      "text": "Besides, the fact is that I really was not at home\nto-day to any one; and when you came in I didn’t know whether Hausberg\nwould like his name mentioned."
+    },
+    {
+      "id": 114,
+      "text": "You know he wasn’t in full dress.’"
+    },
+    {
+      "id": 115,
+      "text": "‘What a duffer he must think me!’ said Hughie."
+    },
+    {
+      "id": 116,
+      "text": "‘Not at all."
+    },
+    {
+      "id": 117,
+      "text": "He was in the highest spirits after you left; kept\nchuckling to himself and rubbing his old wrinkled hands together."
+    },
+    {
+      "id": 118,
+      "text": "I\ncouldn’t make out why he was so interested to know all about you; but I\nsee it all now."
+    },
+    {
+      "id": 119,
+      "text": "He’ll invest your sovereign for you, Hughie, pay you the\ninterest every six months, and have a capital story to tell after\ndinner.’"
+    },
+    {
+      "id": 120,
+      "text": "‘I am an unlucky devil,’ growled Hughie."
+    },
+    {
+      "id": 121,
+      "text": "‘The best thing I can do is to\ngo to bed; and, my dear Alan, you mustn’t tell any one."
+    },
+    {
+      "id": 122,
+      "text": "I shouldn’t dare\nshow my face in the Row.’"
+    },
+    {
+      "id": 123,
+      "text": "‘Nonsense!"
+    },
+    {
+      "id": 124,
+      "text": "It reflects the highest credit on your philanthropic spirit,\nHughie."
+    },
+    {
+      "id": 125,
+      "text": "And don’t run away."
+    },
+    {
+      "id": 126,
+      "text": "Have another cigarette, and you can talk\nabout Laura as much as you like.’"
+    },
+    {
+      "id": 127,
+      "text": "However, Hughie wouldn’t stop, but walked home, feeling very unhappy, and\nleaving Alan Trevor in fits of laughter."
+    },
+    {
+      "id": 128,
+      "text": "The next morning, as he was at breakfast, the servant brought him up a\ncard on which was written, ‘Monsieur Gustave Naudin, _de la part de_ M.\nle Baron Hausberg.’  ‘I suppose he has come for an apology,’ said Hughie\nto himself; and he told the servant to show the visitor up."
+    },
+    {
+      "id": 129,
+      "text": "An old gentleman with gold spectacles and grey hair came into the room,\nand said, in a slight French accent, ‘Have I the honour of addressing\nMonsieur Erskine?’"
+    },
+    {
+      "id": 130,
+      "text": "Hughie bowed."
+    },
+    {
+      "id": 131,
+      "text": "‘I have come from Baron Hausberg,’ he continued."
+    },
+    {
+      "id": 132,
+      "text": "‘The Baron—’"
+    },
+    {
+      "id": 133,
+      "text": "‘I beg, sir, that you will offer him my sincerest apologies,’ stammered\nHughie."
+    },
+    {
+      "id": 134,
+      "text": "‘The Baron,’ said the old gentleman with a smile, ‘has commissioned me to\nbring you this letter’; and he extended a sealed envelope."
+    },
+    {
+      "id": 135,
+      "text": "On the outside was written, ‘A wedding present to Hugh Erskine and Laura\nMerton, from an old beggar,’ and inside was a cheque for £10,000."
+    },
+    {
+      "id": 136,
+      "text": "When they were married Alan Trevor was the best man, and the Baron made a\nspeech at the wedding breakfast."
+    },
+    {
+      "id": 137,
+      "text": "‘Millionaire models,’ remarked Alan, ‘are rare enough; but, by Jove,\nmodel millionaires are rarer still!’"
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — outcome is wealth"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — outcome is wealth"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hughie's failure to realize truths"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — outcome contradicts truths"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hughie's lack of practical realization"
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — financial struggle"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Failure to find employment"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Love interest introduces potential conflict"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Complications of being in love"
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Colonel's temperament suggests future obstacles"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Colonel's temperament"
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — outcome is wealth"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Engagement refused; future relationship uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Dramatic irony — obstacle is temporary"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Colonel refuses engagement"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Financial requirement for marriage unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is £10,000"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Financial barrier to marriage"
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is Baron"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is Baron"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows model is wealthy"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows model is wealthy"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows model is wealthy"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is actually wealthy"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — wealth disparity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Extreme pay disparity"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Framemaker's purpose unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows beggar's identity"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is millionaire"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows beggar's identity"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is millionaire"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Financial sacrifice; future transport uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is millionaire"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Dramatic irony — reader knows identity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Giving away limited money"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is Baron"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — beggar is Baron"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Embarrassment over impulsive charity"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Embarrassment over his impulsive charity"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Ambiguous 'conquest' outcome"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Meaning of 'made a conquest'"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Beggar's devotion reason unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Model's devotion to Hughie"
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Personal details revealed to stranger"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows model is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Personal details revealed to beggar"
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Potential unexpected visitor"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows model is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Dramatic irony — reader knows identity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Beggar might be waiting at home"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows model is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows model is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows identity"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is millionaire"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is millionaire"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows beggar is millionaire"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows model is wealthy"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows model is wealthy"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — model is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Hughie",
+          "element": "Reader knows model is wealthy"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — model is millionaire"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Beggar's reaction to clothes offer unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Baron"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Privacy of relationship shared with beggar"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Dramatic irony — reader knows model's identity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Trevor discussed Laura with the beggar"
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Confirmation of shared personal details"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows model's identity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Trevor confirming he spoke of Laura"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Private affairs revealed to stranger"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Reader knows beggar's identity; Hughie doesn't"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Private affairs revealed to stranger"
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Beggar's true identity revealed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reveal of identity"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Beggar is actually wealthy"
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Extent of beggar's wealth"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows reward"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Extent of beggar's wealth"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Beggar's true identity revealed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — Baron's true identity"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "The beggar's true identity"
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Confusion over beggar's wealth"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Dramatic irony — Hughie's ignorance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Confusion over the beggar's wealth"
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Anticipation of explanation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — impending revelation"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Anticipation of the explanation"
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Identity reveal; consequences of charity unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Realizes beggar is Baron Hausberg"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Beggar is actually Baron Hausberg"
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Realization of mistake; social embarrassment"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Realizes he gave money to millionaire"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Hughie gave money to a millionaire"
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dread of being seen as fool"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Uncertainty of Baron's reaction"
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Realization of giving money to millionaire"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Realizes he gave money to millionaire"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Realization of giving money to millionaire"
+        }
+      }
+    },
+    "105": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Reaction of Baron to charity"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Realization of mistake"
+        }
+      }
+    },
+    "106": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Fear of offending a millionaire"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Gave money to a millionaire"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Embarrassment of giving money to millionaire"
+        }
+      }
+    },
+    "107": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Uncertainty of Baron's actual reaction"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "108": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Loss of sovereign"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is positive"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Loss of the sovereign"
+        }
+      }
+    },
+    "109": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is positive"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "110": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Embarrassment over mistaken identity"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Hughie feels foolish; cannot undo gift"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is positive"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Embarrassment over the mistake"
+        }
+      }
+    },
+    "111": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "112": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "113": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "114": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "115": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Baron's opinion of Hughie unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Fear of being judged a fool"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is positive"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Fear of being judged"
+        }
+      }
+    },
+    "116": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Resolution of Baron's opinion"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Resolution of Hughie's worry"
+        }
+      }
+    },
+    "117": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hausberg's reaction to Hughie's gift"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — Baron's future generosity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hausberg's mysterious reaction"
+        }
+      }
+    },
+    "118": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Trevor's realization of Hausberg's interest"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — outcome already known"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Trevor's realization"
+        }
+      }
+    },
+    "119": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Potential outcome of the sovereign"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — joke masks actual reward"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "120": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Embarrassment over sovereign"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Believes he made a fool himself"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is positive"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Embarrassment over giving money"
+        }
+      }
+    },
+    "121": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Fear of social exposure"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Fear of social embarrassment"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is positive"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Fear of public ridicule"
+        }
+      }
+    },
+    "122": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Fear of public ridicule"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Fear of public ridicule"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is positive"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Fear of social shame"
+        }
+      }
+    },
+    "123": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "124": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "125": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "126": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "127": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Embarrassment over sovereign"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome is positive"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Embarrassment over the sovereign"
+        }
+      }
+    },
+    "128": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Baron's messenger; purpose unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Reader knows Baron's generosity; Hughie fears apology"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Dramatic irony — reader knows reward"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Unexpected visit from Baron Hausberg"
+        }
+      }
+    },
+    "129": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Baron's messenger's purpose unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Reader knows gift coming; Hughie fears apology"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Baron Hausberg's messenger arrives"
+        }
+      }
+    },
+    "130": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Baron's messenger's purpose unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Reader knows gift coming; Hughie fears apology"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Anticipation of the messenger's purpose"
+        }
+      }
+    },
+    "131": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Anticipation of Baron's message"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Reader knows gift coming; Hughie fears apology"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Confirmation of Baron Hausberg's visit"
+        }
+      }
+    },
+    "132": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Baron's purpose unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Expects Baron's disapproval"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Baron's messenger has arrived"
+        }
+      }
+    },
+    "133": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Fear of Baron's reaction"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Reader knows Baron is generous"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Fear of Baron's reaction"
+        }
+      }
+    },
+    "134": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Sealed envelope content unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Residual tension"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Contents of the sealed letter"
+        }
+      }
+    },
+    "135": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Envelope content reveals outcome"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Resolution of dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "The contents of the envelope"
+        }
+      }
+    },
+    "136": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "137": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    }
+  }
+}

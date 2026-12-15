@@ -1,0 +1,4983 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Arthur Doyle, The Contest | exported 2026-12-08T19:36:14.054Z | T1: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-08T03:01:01.092Z, 135/135 sentences ; T2: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-08T03:05:21.352Z, 135/135 sentences ; T3: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-08T19:36:14.053Z, 135/135 sentences ; T4: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-08T03:14:45.519Z, 135/135 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-08T19:36:14.054Z",
+  "author": "Arthur Doyle",
+  "title": "The Contest",
+  "runs": {
+    "t1": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T02:56:38.422Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-08T03:01:01.092Z",
+      "sentences_total": 135,
+      "sentences_annotated": 135,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 5.83
+    },
+    "t2": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T03:01:01.095Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-08T03:05:21.352Z",
+      "sentences_total": 135,
+      "sentences_annotated": 135,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 5.78
+    },
+    "t3": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T19:36:04.008Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1241",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-08T03:05:21.356Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-08T03:10:25.465Z",
+        "sentences_total": 135,
+        "sentences_annotated": 132,
+        "sentences_without_answer": [
+          26,
+          35,
+          53
+        ],
+        "requests": 45,
+        "seconds_per_request": 6.76
+      },
+      "status": "completed",
+      "finished": "2026-12-08T19:36:14.053Z",
+      "sentences_total": 135,
+      "sentences_annotated": 135,
+      "sentences_without_answer": [],
+      "requests": 3,
+      "seconds_per_request": 3.35
+    },
+    "t4": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T03:10:25.469Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-08T03:14:45.519Z",
+      "sentences_total": 135,
+      "sentences_annotated": 135,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 5.78
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "The Contest"
+    },
+    {
+      "id": 1,
+      "text": "In the year of our Lord 66, the Emperor Nero, being at that time in the\ntwenty-ninth year of his life and the thirteenth of his reign, set sail\nfor Greece with the strangest company and the most singular design that\nany monarch has ever entertained."
+    },
+    {
+      "id": 2,
+      "text": "With ten galleys he went forth from\nPuteoli, carrying with him great stores of painted scenery and\ntheatrical properties, together with a number of knights and senators,\nwhom he feared to leave behind him at Rome, and who were all marked for\ndeath in the course of his wanderings."
+    },
+    {
+      "id": 3,
+      "text": "In his train he took Natus, his\nsinging coach; Cluvius, a man with a monstrous voice, who should bawl\nout his titles; and a thousand trained youths who had learned to applaud\nin unison whenever their master sang or played in public."
+    },
+    {
+      "id": 4,
+      "text": "So deftly had\nthey been taught that each had his own rôle to play."
+    },
+    {
+      "id": 5,
+      "text": "Some did no more\nthan give forth a low deep hum of speechless appreciation."
+    },
+    {
+      "id": 6,
+      "text": "Some clapped\nwith enthusiasm."
+    },
+    {
+      "id": 7,
+      "text": "Some, rising from approbation into absolute frenzy,\nshrieked, stamped, and beat sticks upon the benches."
+    },
+    {
+      "id": 8,
+      "text": "Some--and they were\nthe most effective--had learned from an Alexandrian a long droning\nmusical note which they all uttered together, so that it boomed over the\nassembly."
+    },
+    {
+      "id": 9,
+      "text": "With the aid of these mercenary admirers, Nero had every hope,\nin spite of his indifferent voice and clumsy execution, to return to\nRome, bearing with him the chaplets for song offered for free\ncompetition by the Greek cities."
+    },
+    {
+      "id": 10,
+      "text": "As his great gilded galley with two\ntiers of oars passed down the Mediterranean, the Emperor sat in his\ncabin all day, his teacher by his side, rehearsing from morning to night\nthose compositions which he had selected, whilst every few hours a\nNubian slave massaged the Imperial throat with oil and balsam, that it\nmight be ready for the great ordeal which lay before it in the land of\npoetry and song."
+    },
+    {
+      "id": 11,
+      "text": "His food, his drink, and his exercise were prescribed\nfor him as for an athlete who trains for a contest, and the twanging of\nhis lyre, with the strident notes of his voice, resounded continually\nfrom the Imperial quarters."
+    },
+    {
+      "id": 12,
+      "text": "Now it chanced that there lived in those days a Grecian goatherd named\nPolicles, who tended and partly owned a great flock which grazed upon\nthe long flanks of the hills near Herœa, which is five miles north of\nthe river Alpheus, and no great distance from the famous Olympia."
+    },
+    {
+      "id": 13,
+      "text": "This\nperson was noted over all the country-side as a man of strange gifts and\nsingular character."
+    },
+    {
+      "id": 14,
+      "text": "He was a poet who had twice been crowned for his\nverses, and he was a musician to whom the use and sound of an instrument\nwere so natural that one would more easily meet him without his staff\nthan his harp."
+    },
+    {
+      "id": 15,
+      "text": "Even in his lonely vigils on the winter hills he would\nbear it always slung over his shoulder, and would pass the long hours by\nits aid, so that it had come to be part of his very self."
+    },
+    {
+      "id": 16,
+      "text": "He was\nbeautiful also, swarthy and eager, with a head like Adonis, and in\nstrength there was no one who could compete with him."
+    },
+    {
+      "id": 17,
+      "text": "But all was ruined\nby his disposition, which was so masterful that he would brook no\nopposition nor contradiction."
+    },
+    {
+      "id": 18,
+      "text": "For this reason he was continually at\nenmity with all his neighbours, and in his fits of temper he would\nspend months at a time in his stone hut among the mountains, hearing\nnothing from the world, and living only for his music and his goats."
+    },
+    {
+      "id": 19,
+      "text": "One spring morning, in the year of 67, Policles, with the aid of his boy\nDorus, had driven his goats over to a new pasturage which overlooked\nfrom afar the town of Olympia."
+    },
+    {
+      "id": 20,
+      "text": "Gazing down upon it from the mountain,\nthe shepherd was surprised to see that a portion of the famous\namphitheatre had been roofed in, as though some performance was being\nenacted."
+    },
+    {
+      "id": 21,
+      "text": "Living far from the world and from all news, Policles could not\nimagine what was afoot, for he was well aware that the Grecian games\nwere not due for two years to come."
+    },
+    {
+      "id": 22,
+      "text": "Surely some poetic or musical\ncontest must be proceeding of which he had heard nothing."
+    },
+    {
+      "id": 23,
+      "text": "If so, there\nwould perhaps be some chance of his gaining the votes of the judges; and\nin any case he loved to hear the compositions and admire the execution\nof the great minstrels who assembled on such an occasion."
+    },
+    {
+      "id": 24,
+      "text": "Calling to\nDorus, therefore, he left the goats to his charge, and strode swiftly\naway, his harp upon his back, to see what was going forward in the\ntown."
+    },
+    {
+      "id": 25,
+      "text": "When Policles came into the suburbs, he found them deserted; but he was\nstill more surprised when he reached the main street to see no single\nhuman being in the place."
+    },
+    {
+      "id": 26,
+      "text": "He hastened his steps, therefore, and as he\napproached the theatre he was conscious of a low sustained hum which\nannounced the concourse of a huge assembly."
+    },
+    {
+      "id": 27,
+      "text": "Never in all his dreams had\nhe imagined any musical competition upon so vast a scale as this."
+    },
+    {
+      "id": 28,
+      "text": "There\nwere some soldiers clustering outside the door; but Policles pushed his\nway swiftly through them, and found himself upon the outskirts of the\nmultitude who filled the great space formed by roofing over a portion of\nthe national stadium."
+    },
+    {
+      "id": 29,
+      "text": "Looking around him, Policles saw a great number of\nhis neighbours, whom he knew by sight, tightly packed upon the benches,\nall with their eyes fixed upon the stage."
+    },
+    {
+      "id": 30,
+      "text": "He also observed that there\nwere soldiers round the walls, and that a considerable part of the hall\nwas filled by a body of youths of foreign aspect, with white gowns and\nlong hair."
+    },
+    {
+      "id": 31,
+      "text": "All this he perceived; but what it meant he could not\nimagine."
+    },
+    {
+      "id": 32,
+      "text": "He bent over to a neighbour to ask him, but a soldier prodded\nhim at once with the butt end of his spear, and commanded him fiercely\nto hold his peace."
+    },
+    {
+      "id": 33,
+      "text": "The man whom he had addressed, thinking that Policles\nhad demanded a seat, pressed closer to his neighbour, and so the\nshepherd found himself sitting at the end of the bench which was nearest\nto the door."
+    },
+    {
+      "id": 34,
+      "text": "Thence he concentrated himself upon the stage, on which\nMetas, a well-known minstrel from Corinth and an old friend of Policles,\nwas singing and playing without much encouragement from the audience."
+    },
+    {
+      "id": 35,
+      "text": "To\nPolicles it seemed that Metas was having less than his due, so he\napplauded loudly, but he was surprised to observe that the soldiers\nfrowned at him, and that all his neighbours regarded him with some\nsurprise."
+    },
+    {
+      "id": 36,
+      "text": "Being a man of strong and obstinate character, he was the more\ninclined to persevere in his clapping when he perceived that the general\nsentiment was against him."
+    },
+    {
+      "id": 37,
+      "text": "But what followed filled the shepherd poet with absolute amazement."
+    },
+    {
+      "id": 38,
+      "text": "When\nMetas of Corinth had made his bow and withdrawn to half-hearted and\nperfunctory applause, there appeared upon the stage, amid the wildest\nenthusiasm upon the part of the audience, a most extraordinary figure."
+    },
+    {
+      "id": 39,
+      "text": "He was a short fat man, neither old nor young, with a bull neck and a\nround, heavy face, which hung in creases in front like the dewlap of an\nox."
+    },
+    {
+      "id": 40,
+      "text": "He was absurdly clad in a short blue tunic, braced at the waist with\na golden belt."
+    },
+    {
+      "id": 41,
+      "text": "His neck and part of his chest were exposed, and his\nshort, fat legs were bare from the buskins below to the middle of his\nthighs, which was as far as his tunic extended."
+    },
+    {
+      "id": 42,
+      "text": "In his hair were two\ngolden wings, and the same upon his heels, after the fashion of the god\nMercury."
+    },
+    {
+      "id": 43,
+      "text": "Behind him walked a negro bearing a harp, and beside him a\nrichly dressed officer who bore rolls of music."
+    },
+    {
+      "id": 44,
+      "text": "This strange creature\ntook the harp from the hands of the attendant, and advanced to the front\nof the stage, whence he bowed and smiled to the cheering audience."
+    },
+    {
+      "id": 45,
+      "text": "\"This\nis some foppish singer from Athens,\" thought Policles to himself, but at\nthe same time he understood that only a great master of song could\nreceive such a reception from a Greek audience."
+    },
+    {
+      "id": 46,
+      "text": "This was evidently some\nwonderful performer whose reputation had preceded him."
+    },
+    {
+      "id": 47,
+      "text": "Policles settled\ndown, therefore, and prepared to give his soul up to the music."
+    },
+    {
+      "id": 48,
+      "text": "The blue-clad player struck several chords upon his lyre, and then\nburst suddenly out into the \"Ode of Niobe.\""
+    },
+    {
+      "id": 49,
+      "text": "Policles sat straight up on\nhis bench and gazed at the stage in amazement."
+    },
+    {
+      "id": 50,
+      "text": "The tune demanded a rapid\ntransition from a low note to a high, and had been purposely chosen for\nthis reason."
+    },
+    {
+      "id": 51,
+      "text": "The low note was a grunting, a rumble, the deep discordant\ngrowling of an ill-conditioned dog."
+    },
+    {
+      "id": 52,
+      "text": "Then suddenly the singer threw up\nhis face, straightened his tubby figure, rose upon his tiptoes, and with\nwagging head and scarlet cheeks emitted such a howl as the same dog\nmight have given had his growl been checked by a kick from his master."
+    },
+    {
+      "id": 53,
+      "text": "All the while the lyre twanged and thrummed, sometimes in front of and\nsometimes behind the voice of the singer."
+    },
+    {
+      "id": 54,
+      "text": "But what amazed Policles most\nof all was the effect of this performance upon the audience."
+    },
+    {
+      "id": 55,
+      "text": "Every Greek\nwas a trained critic, and as unsparing in his hisses as he was lavish in\nhis applause."
+    },
+    {
+      "id": 56,
+      "text": "Many a singer far better than this absurd fop had been\ndriven amid execration and abuse from the platform."
+    },
+    {
+      "id": 57,
+      "text": "But now, as the man\nstopped and wiped the abundant sweat from his fat face, the whole\nassembly burst into a delirium of appreciation."
+    },
+    {
+      "id": 58,
+      "text": "The shepherd held his\nhands to his bursting head, and felt that his reason must be leaving\nhim."
+    },
+    {
+      "id": 59,
+      "text": "It was surely a dreadful musical nightmare, and he would wake soon\nand laugh at the remembrance."
+    },
+    {
+      "id": 60,
+      "text": "But no; the figures were real, the faces\nwere those of his neighbours, the cheers which resounded in his ears\nwere indeed from an audience which filled the theatre of Olympia."
+    },
+    {
+      "id": 61,
+      "text": "The\nwhole chorus was in full blast, the hummers humming, the shouters\nbellowing, the tappers hard at work upon the benches, while every now\nand then came a musical cyclone of \"Incomparable!"
+    },
+    {
+      "id": 62,
+      "text": "Divine!\""
+    },
+    {
+      "id": 63,
+      "text": "from the\ntrained phalanx who intoned their applause, their united voices sweeping\nover the tumult as the drone of the wind dominates the roar of the sea."
+    },
+    {
+      "id": 64,
+      "text": "It was madness--insufferable madness!"
+    },
+    {
+      "id": 65,
+      "text": "If this were allowed to pass,\nthere was an end of all musical justice in Greece."
+    },
+    {
+      "id": 66,
+      "text": "Policles' conscience\nwould not permit him to be still."
+    },
+    {
+      "id": 67,
+      "text": "Standing upon his bench with waving\nhands and up-raised voice, he protested with all the strength of his\nlungs against the mad judgment of the audience."
+    },
+    {
+      "id": 68,
+      "text": "At first, amid the tumult, his action was hardly noticed."
+    },
+    {
+      "id": 69,
+      "text": "His voice was\ndrowned in the universal roar which broke out afresh at each bow and\nsmirk from the fatuous musician."
+    },
+    {
+      "id": 70,
+      "text": "But gradually the folk round Policles\nceased clapping, and stared at him in astonishment."
+    },
+    {
+      "id": 71,
+      "text": "The silence grew in\never widening circles, until the whole great assembly sat mute, staring\nat this wild and magnificent creature who was storming at them from his\nperch near the door."
+    },
+    {
+      "id": 72,
+      "text": "\"Fools!\""
+    },
+    {
+      "id": 73,
+      "text": "he cried."
+    },
+    {
+      "id": 74,
+      "text": "\"What are you clapping at?"
+    },
+    {
+      "id": 75,
+      "text": "What are you cheering?"
+    },
+    {
+      "id": 76,
+      "text": "Is\nthis what you call music?"
+    },
+    {
+      "id": 77,
+      "text": "Is this cat-calling to earn an Olympian prize?"
+    },
+    {
+      "id": 78,
+      "text": "The fellow has not a note in his voice."
+    },
+    {
+      "id": 79,
+      "text": "You are either deaf or mad, and\nI for one cry shame upon you for your folly.\""
+    },
+    {
+      "id": 80,
+      "text": "Soldiers ran to pull him down, and the whole audience was in confusion,\nsome of the bolder cheering the sentiments of the shepherd, and others\ncrying that he should be cast out of the building."
+    },
+    {
+      "id": 81,
+      "text": "Meanwhile the\nsuccessful singer, having handed his lyre to his negro attendant, was\nenquiring from those around him on the stage as to the cause of the\nuproar."
+    },
+    {
+      "id": 82,
+      "text": "Finally a herald with an enormously powerful voice stepped\nforward to the front, and proclaimed that if the foolish person at the\nback of the hall, who appeared to differ from the opinion of the rest\nof the audience, would come forward upon the platform, he might, if he\ndared, exhibit his own powers, and see if he could outdo the admirable\nand wonderful exhibition which they had just had the privilege of\nhearing."
+    },
+    {
+      "id": 83,
+      "text": "Policles sprang readily to his feet at the challenge, and the great\ncompany making way for him to pass, he found himself a minute later\nstanding in his unkempt garb, with his frayed and weather-beaten harp in\nhis hand, before the expectant crowd."
+    },
+    {
+      "id": 84,
+      "text": "He stood for a moment tightening a\nstring here and slackening another there until his chords rang true."
+    },
+    {
+      "id": 85,
+      "text": "Then, amid a murmur of laughter and jeers from the Roman benches\nimmediately before him, he began to sing."
+    },
+    {
+      "id": 86,
+      "text": "He had prepared no composition, but he had trained himself to improvise,\nsinging out of his heart for the joy of the music."
+    },
+    {
+      "id": 87,
+      "text": "He told of the land\nof Elis, beloved of Jupiter, in which they were gathered that day, of\nthe great bare mountain slopes, of the swift shadows of the clouds, of\nthe winding blue river, of the keen air of the uplands, of the chill of\nthe evenings, and the beauties of earth and sky."
+    },
+    {
+      "id": 88,
+      "text": "It was all simple and\nchildlike, but it went to the hearts of the Olympians, for it spoke of\nthe land which they knew and loved."
+    },
+    {
+      "id": 89,
+      "text": "Yet when he at last dropped his\nhand, few of them dared to applaud, and their feeble voices were drowned\nby a storm of hisses and groans from his opponents."
+    },
+    {
+      "id": 90,
+      "text": "He shrank back in\nhorror from so unusual a reception, and in an instant his blue-clad\nrival was in his place."
+    },
+    {
+      "id": 91,
+      "text": "If he had sung badly before, his performance now\nwas inconceivable."
+    },
+    {
+      "id": 92,
+      "text": "His screams, his grunts, his discords, and harsh\njarring cacophonies were an outrage to the very name of music."
+    },
+    {
+      "id": 93,
+      "text": "And yet\nevery time that he paused for breath or to wipe his streaming forehead a\nfresh thunder of applause came rolling back from the audience."
+    },
+    {
+      "id": 94,
+      "text": "Policles\nsank his face in his hands and prayed that he might not be insane."
+    },
+    {
+      "id": 95,
+      "text": "Then,\nwhen the dreadful performance ceased, and the uproar of admiration\nshowed that the crown was certainly awarded to this impostor, a horror\nof the audience, a hatred of this race of fools, and a craving for the\npeace and silence of the pastures mastered every feeling in his mind."
+    },
+    {
+      "id": 96,
+      "text": "He\ndashed through the mass of people waiting at the wings, and emerged in\nthe open air."
+    },
+    {
+      "id": 97,
+      "text": "His old rival and friend Metas of Corinth was waiting\nthere with an anxious face."
+    },
+    {
+      "id": 98,
+      "text": "\"Quick, Policles, quick!\""
+    },
+    {
+      "id": 99,
+      "text": "he cried."
+    },
+    {
+      "id": 100,
+      "text": "\"My pony is tethered behind yonder\ngrove."
+    },
+    {
+      "id": 101,
+      "text": "A grey he is, with red trappings."
+    },
+    {
+      "id": 102,
+      "text": "Get you gone as hard as hoof\nwill bear you, for if you are taken you will have no easy death.\""
+    },
+    {
+      "id": 103,
+      "text": "\"No easy death!"
+    },
+    {
+      "id": 104,
+      "text": "What mean you, Metas?"
+    },
+    {
+      "id": 105,
+      "text": "Who is the fellow?\""
+    },
+    {
+      "id": 106,
+      "text": "\"Great Jupiter!"
+    },
+    {
+      "id": 107,
+      "text": "did you not know?"
+    },
+    {
+      "id": 108,
+      "text": "Where have you lived?"
+    },
+    {
+      "id": 109,
+      "text": "It is Nero the\nEmperor!"
+    },
+    {
+      "id": 110,
+      "text": "Never would he pardon what you have said about his voice."
+    },
+    {
+      "id": 111,
+      "text": "Quick, man, quick, or the guards will be at your heels!\""
+    },
+    {
+      "id": 112,
+      "text": "*       *       *       *       *\n\nAn hour later the shepherd was well on his way to his mountain home, and\nabout the same time the Emperor, having received the Chaplet of Olympia\nfor the incomparable excellence of his performance, was making enquiries\nwith a frowning brow as to who the insolent person might be who had\ndared to utter such contemptuous criticisms."
+    },
+    {
+      "id": 113,
+      "text": "\"Bring him to me here this instant,\" said he, \"and let Marcus with his\nknife and branding-iron be in attendance.\""
+    },
+    {
+      "id": 114,
+      "text": "\"If it please you, great Cæsar,\" said Arsenius Platus, the officer of\nattendance, \"the man cannot be found, and there are some very strange\nrumours flying about.\""
+    },
+    {
+      "id": 115,
+      "text": "\"Rumours!\""
+    },
+    {
+      "id": 116,
+      "text": "cried the angry Nero."
+    },
+    {
+      "id": 117,
+      "text": "\"What do you mean, Arsenius?"
+    },
+    {
+      "id": 118,
+      "text": "I tell you\nthat the fellow was an ignorant upstart with the bearing of a boor and\nthe voice of a peacock."
+    },
+    {
+      "id": 119,
+      "text": "I tell you also that there are a good many who\nare as guilty as he among the people, for I heard them with my own ears\nraise cheers for him when he had sung his ridiculous ode."
+    },
+    {
+      "id": 120,
+      "text": "I have half a\nmind to burn their town about their ears so that they may remember my\nvisit.\""
+    },
+    {
+      "id": 121,
+      "text": "\"It is not to be wondered at if he won their votes, Cæsar,\" said the\nsoldier, \"for from what I hear it would have been no disgrace had you,\neven you, been conquered in this contest.\""
+    },
+    {
+      "id": 122,
+      "text": "\"I conquered!"
+    },
+    {
+      "id": 123,
+      "text": "You are mad, Arsenius."
+    },
+    {
+      "id": 124,
+      "text": "What do you mean?\""
+    },
+    {
+      "id": 125,
+      "text": "\"None know him, great Cæsar!"
+    },
+    {
+      "id": 126,
+      "text": "He came from the mountains, and he\ndisappeared into the mountains."
+    },
+    {
+      "id": 127,
+      "text": "You marked the wildness and strange\nbeauty of his face."
+    },
+    {
+      "id": 128,
+      "text": "It is whispered that for once the great god Pan has\ncondescended to measure himself against a mortal.\""
+    },
+    {
+      "id": 129,
+      "text": "The cloud cleared from Nero's brow."
+    },
+    {
+      "id": 130,
+      "text": "\"Of course, Arsenius!"
+    },
+    {
+      "id": 131,
+      "text": "You are right!"
+    },
+    {
+      "id": 132,
+      "text": "No man would have dared to brave me so."
+    },
+    {
+      "id": 133,
+      "text": "What a story for Rome!"
+    },
+    {
+      "id": 134,
+      "text": "Let the\nmessenger leave this very night, Arsenius, to tell them how their\nEmperor has upheld their honour in Olympia this day.\""
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain voyage purpose"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows Emperor's journey is pivotal"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Emperor's mysterious journey"
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Threat of death"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader anticipates danger for those left behind"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dangerous entourage aboard"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unclear purpose of entourage"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain reception in Greece"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates Nero's struggle ahead"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows outcome is uncertain"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain outcome of contest"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Preparation for unknown challenge"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows ordeal awaits Nero"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader anticipates Nero's anxiety but knows he will sing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Preparation for high-stakes performance"
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Imminent public performance"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader senses Nero's intense preparation"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy possible"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Continuous pressure to perform"
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown fate of goatherd"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — goatherd's significance hinted"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Goatherd with strange gifts introduced"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Hints at hidden talents"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Policles will matter"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Country-side notes his uniqueness"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Instrument presence foreshadows event"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — musician and poet traits relevant"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Poet and musician with harp"
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Instrument's significance unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows Policles is important"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Instrument is part of him"
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader senses significance of his beauty"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Character flaw foreshadowed"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Disposition causes conflict"
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Isolation from world unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Powerless to change his isolation"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Foreshadowing — reader knows something significant will occur at Olympia"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Isolation and temper hint at trouble"
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unseen activity below"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader anticipates event, Policles is curious but not anxious yet"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Something unusual at Olympia"
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unclear purpose of roofing"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Imminent unknown event"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Pathetic fallacy — the roofed amphitheatre hints at impending drama"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Roofed amphitheatre suggests secret event"
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unknown reason for amphitheatre use"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Wonders about the event; reader knows it is Nero's contest."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows something is amiss"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unknown event at Olympia"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Uncertain contest possibility"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Guesses contest; reader knows true danger."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Uncertainty — Policles wonders about the event"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Possible contest he missed"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Hope for recognition"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Hopes for votes; reader anticipates trouble."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows event is significant"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Hope to impress judges"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unknown event in town"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Wonders about event in Olympia"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Foreshadowing — reader knows something is amiss in Olympia"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Something unusual in town"
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Empty deserted streets"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Deserted town, large crowd inside"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader senses danger, Policles is puzzled"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Empty deserted streets"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Mysterious hum from theatre"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Hears hum, suspects large gathering"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Mysterious hum from theatre"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Foreshadowing — reader knows something is amiss but not what"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "unknown competition scale"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Scale hints at danger."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Foreshadowing — reader knows event is significant"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Scale of competition"
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "soldiers and crowd"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Soldiers and crowd unsettle."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader senses scale but not purpose"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Pushing through soldiers"
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "neighbours' fixed attention"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Neighbours' fixed gaze."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Policles is about to witness something important"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Crowded neighbours watching"
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Foreign youths and soldiers present"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Wonders about soldiers and youths; wants to ask but cannot."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows event is not hostile but Policles feels tension"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Foreign youths and soldiers present"
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unclear purpose of gathering"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unclear meaning of the assembly; reader wants to understand."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Uncertainty — reader foresees danger, Policles puzzled"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unclear purpose of gathering"
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Threatened for asking questions"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Soldier prevents him from asking; anxiety at being silenced."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader senses threat is not real but Policles feels fear"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Threatened by a soldier"
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Uncertain reason for seating press"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows tension but Policles is confused"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Policles sits near the door"
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unexpected audience reaction"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — audience's indifference hints at coming conflict"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Metas performs poorly"
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Confusion over disapproval"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Worries about reaction"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Policles is noticed by soldiers"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Metas is not in danger yet"
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Defiance despite opposition"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Reader wants to warn Policles."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows tension will escalate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Obstinate clapping against opposition"
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unexpected stage appearance"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Policles wonders what will happen next."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Foreshadowing — anticipation of surprise event"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unexpected stage appearance"
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Mysterious new performer"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates a surprising performer."
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Foreshadowing — extraordinary figure appears"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Extraordinary figure enters"
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious figure appears"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader suspects this is not a typical performer."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unusual appearance foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious short fat man appears"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unusual costume details"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wonders about the significance of his attire."
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Costume detail dramatic irony"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unclear identity and intent"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader notes unusual costume; anticipates importance."
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unconventional attire foreshadowing"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious figure with wings"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader suspects this is not a real contestant"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — golden wings hint at divinity"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious figure with wings appears"
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown purpose of rolls"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wonders about the significance of the entourage"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Symbolic imagery — reader anticipates mythic significance"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unusual props and attendants introduced"
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unclear intentions of performer"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates something is amiss with the performer"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic setup — props foreshadow performance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Figure bows to audience, builds anticipation"
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unknown performer's identity and skill"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Wonders if singer is truly great"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the Emperor's true identity but Policles does not"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unknown singer's reputation"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Anticipation of greatness"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Reputation unknown to reader"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader anticipates the reveal of the Emperor's disguise"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Wonderful performer appears"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Unexpected song choice"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader expects something impressive."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Foreshadowing — reader knows outcome is dramatic, Policles senses tension"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unexpectedly difficult musical transition"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Amazed by performer"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Worries about quality of performance."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — reader anticipates Policles' reaction to the performance"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Amazed by performer's skill"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Musical technique foreshadowed"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadows technical difficulty."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader understands the musical challenge, no character anxiety shown"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Music tests technical limits"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Unexpected vocal transformation"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader expects Policles to react to the dog-like growl."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows the singer's style will clash with Nero"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Unexpected vocal transformation"
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain outcome of performance"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates audience reaction to the howl."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader expects Nero's reaction"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Intensifying, bizarre performance"
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Lyre accompaniment contrasts voice"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader notes discord, expects criticism."
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncanny musical accompaniment"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the singer's true identity and fate"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "audience reaction unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wants to warn Policles"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows the Emperor's plan"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "audience reaction to performance"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "critics' response anticipated"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader foreknowledge"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "criticism from Greek audience"
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "fate of better singers"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — future rejection"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "fear of failure for singers"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "audience's reaction uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Wants to protest; audience adores impostor"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — knows final outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Audience's wild appreciation"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "losing grip on reality"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Reason slipping; cannot stop spectacle"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Character anxiety — overwhelmed by performance"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Feeling reason leave"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "uncertainty of waking"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Hopes it is a dream"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Foreshadowing — anticipates awakening from nightmare"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Fear it's a nightmare"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Reality of performance uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Wants to warn audience; can't interfere"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — knows audience but not cause"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Confusion about reality"
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Audience reaction unpredictable"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Desires to stop applause"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Foreshadowing — mounting enthusiasm"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Overwhelming audience reaction"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Short exclamation ambiguous"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Pathetic fallacy — overwhelming sound"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Sudden exclamation"
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "unusual audience reaction"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles wants to stop applause"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows audience's reaction is forced"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Overwhelming, unnatural applause"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "emotional outburst uncertainty"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles feels madness of crowd"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Character anxiety — reaction to perceived injustice"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Outrage at injustice"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "future of music justice"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles fears end of justice"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Foreshadowing — threat to musical justice"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Fear for tradition"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "conscience compels protest"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Desire to warn audience; knows Nero is Emperor"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows outcome is futile but feels Policles' moral outrage"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Conscience compels protest"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "effect of his protest uncertain"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Powerless to prevent Nero's victory"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Pathetic fallacy — tension in crowd mirrors Policles' inner turmoil"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Defying audience's judgment"
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "will he be heard"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Worries his protest is ineffective"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader anticipates his protest will be ignored"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Action goes unnoticed"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Voice drowned by roar"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Cannot stop the applause; fears consequences"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows performance is poor but Policles feels compelled to protest"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "His voice is drowned out"
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Silence grows around him"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Audience turning; isolation grows"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — audience silence foreshadows his isolation"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Audience stops clapping"
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Assembly stares in silence"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Trapped; cannot escape attention"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Pathetic fallacy — mounting tension mirrors Policles' rising anxiety"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Silence grows, all eyes on him"
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "public protest uncertainty"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Desire to warn audience"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — knows performance is bad"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Confronting the audience"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "audience reaction"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Emotional outburst risk"
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "confrontation outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Desire to stop applause"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Pathetic fallacy — his outrage"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Challenging crowd reaction"
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Confronting audience reaction"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Wants to silence crowd"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — knows performance is poor but audience applauds"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Confronting the audience's approval"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Challenging musical legitimacy"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Wants to stop performance"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — reader foresees his outburst"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Challenging the musical performance"
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Unclear outcome of protest"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Desires to protest injustice"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Foreshadowing — reader anticipates his confrontation"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Questioning the validity of the contest"
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Outrage against musical quality"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Reader knows Nero is the singer; wants to warn Policles but cannot."
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows performance is poor but Policles feels compelled to protest"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Confronting the audience's poor taste"
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Consequences of protest uncertain"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles fears consequences of his outburst; cannot retract words."
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Passionate confrontation — reader anticipates consequences of Policles' boldness"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Risking arrest by authorities"
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Immediate danger from authorities"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles powerless as soldiers approach; audience divided."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Escalating tension — audience divided"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Being overpowered by soldiers"
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unknown outcome of challenge"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "About to be confronted"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows he will challenge the singer"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Challenge to perform onstage"
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Must prove himself publicly"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Must prove himself now"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Foreshadowing — reader anticipates Policles' performance"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Must prove himself or be humiliated"
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Facing hostile audience"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Exposed to hostile audience"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Pathetic fallacy — tension in crowd"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Facing hostile audience and judges"
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "tuning harp before crowd"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Knows Nero is Emperor; fears consequences of his critique"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Foreshadowing — reader knows Policles will challenge the singer"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Tuning harp before crowd"
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "improvised singing begins"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "About to sing against Emperor; audience hostile"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — audience expects spectacle, reader knows Policles will subvert it"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Facing hostile audience"
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "uncertain reception by audience"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Improvising; knows danger of his action"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Character improvisation — reader anticipates contrast with previous performer"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain reception by audience"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Reader knows Nero is on stage; Policles powerless to change outcome"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing of Policles' performance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Uncertain reception after performance"
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Will audience accept performance?"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathos — audience reaction"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Audience reaction uncertain"
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Opposition reaction unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Knows applause is futile; anxiety about rejection"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Facing hostile audience reaction"
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "hostile audience reaction"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Worries he cannot undo the damage"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows he will challenge the singer but Policles feels humiliation"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "hostile audience reaction"
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "uncertain performance outcome"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Realizes Nero's performance is even worse"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Foreshadowing — reader anticipates his performance will fail again"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "fear of failure"
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "judgment of critics"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Horrified by the cacophony"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Pathetic fallacy — tension in atmosphere mirrors his distress"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "musical disaster unfolding"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "uncertain audience reaction"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Reader wants to stop the applause"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the applause is undeserved but Policles suffers from it"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Unexpected audience reaction"
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "mental stability uncertainty"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Policles fears madness"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Pathetic fallacy — internal turmoil mirrors his isolation"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Fear of insanity"
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "emotional turmoil aftermath"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Policles wants to escape crowd"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Foreshadowing — reader anticipates his future rebellion and exile"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Overwhelming hatred and craving"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Escaping the hostile crowd"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Escaping crowd; danger unknown"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows he faces danger"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Emerging into open air after chaos"
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Metas's anxious greeting"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Metas' anxiety; imminent threat"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Reunion with rival"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Meeting anxious old rival"
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Urgent warning from Metas"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Metas",
+          "element": "Urgent warning to Policles"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Urgent warning"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Urgent warning from Metas"
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Emotional outburst consequence unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the confrontation is coming"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Mysterious pony location"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Escape plan urgency"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — mention of pony and trappings hints at departure"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious pony mentioned"
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unseen pony description"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Danger imminent"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — colour and trappings may signal importance"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Description of pony"
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Threat of death"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Fears capture and death"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows danger ahead"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Threat of death"
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Uncertain fate"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Understands threat"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Foreshadowing — threat of death"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Unclear danger"
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Metas's meaning unclear"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Wants to know danger"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Metas",
+          "element": "Dramatic irony — audience knows Policles is fleeing danger"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Metas",
+          "element": "Questioning Policles' reaction"
+        }
+      }
+    },
+    "105": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Identity of rival unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Danger from unknown singer"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's identity"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Who is the fellow?"
+        }
+      }
+    },
+    "106": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unexpected revelation"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Threat from powerful figure"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Foreshadowing — impending danger"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Great Jupiter!"
+        }
+      }
+    },
+    "107": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unclear accusation"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Realization of peril"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Metas is warning about Nero"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "did you not know?"
+        }
+      }
+    },
+    "108": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Unknown response to question"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Realizes danger from Nero"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Policles is in danger"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Question about identity"
+        }
+      }
+    },
+    "109": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Emperor's presence revealed"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Identifies Emperor; danger realized"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's power"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Emperor's identity revealed"
+        }
+      }
+    },
+    "110": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Threat of imperial retribution"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Understands no pardon possible"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Foreshadowing — threat of punishment"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Threat of imperial wrath"
+        }
+      }
+    },
+    "111": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Escaping imperial guards"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Needs to escape danger"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero seeks him"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Fleeing from imperial guards"
+        }
+      }
+    },
+    "112": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Identity of critic unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Nero seeks him"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Foreshadowing — danger closing in"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Emperor seeks the critic"
+        }
+      }
+    },
+    "113": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Nero",
+          "element": "Threat of punishment imminent"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Nero",
+          "element": "Wants to punish critic"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Imminent threat — Nero's anger"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Summoned to face Nero"
+        }
+      }
+    },
+    "114": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Arsenius Platus",
+          "element": "Man cannot be found"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Arsenius Platus",
+          "element": "Rumours unsettle Caesar"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Arsenius Platus",
+          "element": "Uncertainty about the critic's fate"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Arsenius Platus",
+          "element": "Man cannot be found"
+        }
+      }
+    },
+    "115": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Rumours fly"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Caesar suspects hidden threat"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Escalating threat"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Rumours spread"
+        }
+      }
+    },
+    "116": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Anger masks fear"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's anger"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "117": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Arsenius Platus",
+          "element": "Unclear reason for concern"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Nero",
+          "element": "Doesn't know who insulted him"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Arsenius",
+          "element": "Unclear threat"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Arsenius Platus",
+          "element": "Unclear threat or danger"
+        }
+      }
+    },
+    "118": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Arsenius Platus",
+          "element": "Threatening emperor's reaction"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Nero",
+          "element": "Worries about opposition"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Arsenius",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Emperor's anger rising"
+        }
+      }
+    },
+    "119": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Arsenius Platus",
+          "element": "Potential rebellion among people"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Nero",
+          "element": "Fears more dissent"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Arsenius",
+          "element": "Foreshadowing — danger for others"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Potential unrest among people"
+        }
+      }
+    },
+    "120": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Threat to burn town"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Threat to burn the town"
+        }
+      }
+    },
+    "121": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Questioning Nero's victory"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows Nero's insecurity"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Questioning Nero's victory"
+        }
+      }
+    },
+    "122": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Nero's pride threatened"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Nero's victory"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's defiant retort"
+        }
+      }
+    },
+    "123": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Arsenius",
+          "element": "Defiance of Emperor"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Arsenius",
+          "element": "Arsenius questions Nero's sanity; reader knows Policles is in danger."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Arsenius",
+          "element": "Defiance of Emperor"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Arsenius",
+          "element": "defiance of emperor"
+        }
+      }
+    },
+    "124": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Arsenius",
+          "element": "Unclear accusation"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Arsenius",
+          "element": "Arsenius pressed; reader anticipates his fate."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Arsenius",
+          "element": "Unclear accusation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Arsenius",
+          "element": "unclear accusation"
+        }
+      }
+    },
+    "125": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Arsenius",
+          "element": "Emperor's anger"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Mystery of the unknown man."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Arsenius",
+          "element": "Mysterious stranger"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Arsenius",
+          "element": "emperor's anger"
+        }
+      }
+    },
+    "126": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious disappearance into mountains"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows Policles is in danger."
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Nero's fate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Mysterious disappearance into mountains"
+        }
+      }
+    },
+    "127": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unrevealed character's beauty"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates Nero's wrath."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Policles's reaction"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Marked wildness and beauty"
+        }
+      }
+    },
+    "128": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Pan challenges mortal"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader suspects divine intervention."
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — divine intervention hinted"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Pan challenges a mortal"
+        }
+      }
+    },
+    "129": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's mood shift"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Policles' fate"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "130": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Arsenius' reply"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "131": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's admission"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "132": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Nero",
+          "element": "Unanswered defiance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Nero",
+          "element": "anger at insult"
+        }
+      }
+    },
+    "133": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Future consequences"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows the messenger's fate"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "134": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Messenger's departure"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathos — reader anticipates consequences"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    }
+  }
+}

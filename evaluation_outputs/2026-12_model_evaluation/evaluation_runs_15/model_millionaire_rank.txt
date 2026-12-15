@@ -1,0 +1,9 @@
+theory                   story  models  humans  rank_models  rank_humans  n_stories
+    T4 Wilde_Model_Millionaire   0.373   0.285           10           10         14
+theory                 T4
+model                    
+Gemma 4 31B            10
+Mistral Small 3.2 24B  10
+OLMo 3.1 32B            9
+Qwen3 4B                7
+Qwen3.8 27B             9

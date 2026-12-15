@@ -1,0 +1,4957 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Arthur Doyle, The Contest | exported 2026-12-05T00:18:58.705Z | T1: qwen/qwen3.8-27b-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-05T00:01:03.156Z, 135/135 sentences ; T2: qwen/qwen3.8-27b-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-05T00:06:52.015Z, 135/135 sentences ; T3: qwen/qwen3.8-27b-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-05T00:12:57.998Z, 135/135 sentences ; T4: qwen/qwen3.8-27b-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-05T00:18:58.705Z, 135/135 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-05T00:18:58.705Z",
+  "author": "Arthur Doyle",
+  "title": "The Contest",
+  "runs": {
+    "t1": {
+      "model": "qwen/qwen3.8-27b-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-04T23:55:11.781Z",
+      "model_file": "Qwen3.8-27B-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-05T00:01:03.156Z",
+      "sentences_total": 135,
+      "sentences_annotated": 135,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 7.81
+    },
+    "t2": {
+      "model": "qwen/qwen3.8-27b-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-05T00:01:03.160Z",
+      "model_file": "Qwen3.8-27B-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-05T00:06:52.015Z",
+      "sentences_total": 135,
+      "sentences_annotated": 135,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 7.75
+    },
+    "t3": {
+      "model": "qwen/qwen3.8-27b-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-05T00:06:52.019Z",
+      "model_file": "Qwen3.8-27B-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-05T00:12:57.998Z",
+      "sentences_total": 135,
+      "sentences_annotated": 135,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 8.13
+    },
+    "t4": {
+      "model": "qwen/qwen3.8-27b-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-05T00:12:58.001Z",
+      "model_file": "Qwen3.8-27B-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-05T00:18:58.705Z",
+      "sentences_total": 135,
+      "sentences_annotated": 135,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 8.01
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "The Contest"
+    },
+    {
+      "id": 1,
+      "text": "In the year of our Lord 66, the Emperor Nero, being at that time in the\ntwenty-ninth year of his life and the thirteenth of his reign, set sail\nfor Greece with the strangest company and the most singular design that\nany monarch has ever entertained."
+    },
+    {
+      "id": 2,
+      "text": "With ten galleys he went forth from\nPuteoli, carrying with him great stores of painted scenery and\ntheatrical properties, together with a number of knights and senators,\nwhom he feared to leave behind him at Rome, and who were all marked for\ndeath in the course of his wanderings."
+    },
+    {
+      "id": 3,
+      "text": "In his train he took Natus, his\nsinging coach; Cluvius, a man with a monstrous voice, who should bawl\nout his titles; and a thousand trained youths who had learned to applaud\nin unison whenever their master sang or played in public."
+    },
+    {
+      "id": 4,
+      "text": "So deftly had\nthey been taught that each had his own rôle to play."
+    },
+    {
+      "id": 5,
+      "text": "Some did no more\nthan give forth a low deep hum of speechless appreciation."
+    },
+    {
+      "id": 6,
+      "text": "Some clapped\nwith enthusiasm."
+    },
+    {
+      "id": 7,
+      "text": "Some, rising from approbation into absolute frenzy,\nshrieked, stamped, and beat sticks upon the benches."
+    },
+    {
+      "id": 8,
+      "text": "Some--and they were\nthe most effective--had learned from an Alexandrian a long droning\nmusical note which they all uttered together, so that it boomed over the\nassembly."
+    },
+    {
+      "id": 9,
+      "text": "With the aid of these mercenary admirers, Nero had every hope,\nin spite of his indifferent voice and clumsy execution, to return to\nRome, bearing with him the chaplets for song offered for free\ncompetition by the Greek cities."
+    },
+    {
+      "id": 10,
+      "text": "As his great gilded galley with two\ntiers of oars passed down the Mediterranean, the Emperor sat in his\ncabin all day, his teacher by his side, rehearsing from morning to night\nthose compositions which he had selected, whilst every few hours a\nNubian slave massaged the Imperial throat with oil and balsam, that it\nmight be ready for the great ordeal which lay before it in the land of\npoetry and song."
+    },
+    {
+      "id": 11,
+      "text": "His food, his drink, and his exercise were prescribed\nfor him as for an athlete who trains for a contest, and the twanging of\nhis lyre, with the strident notes of his voice, resounded continually\nfrom the Imperial quarters."
+    },
+    {
+      "id": 12,
+      "text": "Now it chanced that there lived in those days a Grecian goatherd named\nPolicles, who tended and partly owned a great flock which grazed upon\nthe long flanks of the hills near Herœa, which is five miles north of\nthe river Alpheus, and no great distance from the famous Olympia."
+    },
+    {
+      "id": 13,
+      "text": "This\nperson was noted over all the country-side as a man of strange gifts and\nsingular character."
+    },
+    {
+      "id": 14,
+      "text": "He was a poet who had twice been crowned for his\nverses, and he was a musician to whom the use and sound of an instrument\nwere so natural that one would more easily meet him without his staff\nthan his harp."
+    },
+    {
+      "id": 15,
+      "text": "Even in his lonely vigils on the winter hills he would\nbear it always slung over his shoulder, and would pass the long hours by\nits aid, so that it had come to be part of his very self."
+    },
+    {
+      "id": 16,
+      "text": "He was\nbeautiful also, swarthy and eager, with a head like Adonis, and in\nstrength there was no one who could compete with him."
+    },
+    {
+      "id": 17,
+      "text": "But all was ruined\nby his disposition, which was so masterful that he would brook no\nopposition nor contradiction."
+    },
+    {
+      "id": 18,
+      "text": "For this reason he was continually at\nenmity with all his neighbours, and in his fits of temper he would\nspend months at a time in his stone hut among the mountains, hearing\nnothing from the world, and living only for his music and his goats."
+    },
+    {
+      "id": 19,
+      "text": "One spring morning, in the year of 67, Policles, with the aid of his boy\nDorus, had driven his goats over to a new pasturage which overlooked\nfrom afar the town of Olympia."
+    },
+    {
+      "id": 20,
+      "text": "Gazing down upon it from the mountain,\nthe shepherd was surprised to see that a portion of the famous\namphitheatre had been roofed in, as though some performance was being\nenacted."
+    },
+    {
+      "id": 21,
+      "text": "Living far from the world and from all news, Policles could not\nimagine what was afoot, for he was well aware that the Grecian games\nwere not due for two years to come."
+    },
+    {
+      "id": 22,
+      "text": "Surely some poetic or musical\ncontest must be proceeding of which he had heard nothing."
+    },
+    {
+      "id": 23,
+      "text": "If so, there\nwould perhaps be some chance of his gaining the votes of the judges; and\nin any case he loved to hear the compositions and admire the execution\nof the great minstrels who assembled on such an occasion."
+    },
+    {
+      "id": 24,
+      "text": "Calling to\nDorus, therefore, he left the goats to his charge, and strode swiftly\naway, his harp upon his back, to see what was going forward in the\ntown."
+    },
+    {
+      "id": 25,
+      "text": "When Policles came into the suburbs, he found them deserted; but he was\nstill more surprised when he reached the main street to see no single\nhuman being in the place."
+    },
+    {
+      "id": 26,
+      "text": "He hastened his steps, therefore, and as he\napproached the theatre he was conscious of a low sustained hum which\nannounced the concourse of a huge assembly."
+    },
+    {
+      "id": 27,
+      "text": "Never in all his dreams had\nhe imagined any musical competition upon so vast a scale as this."
+    },
+    {
+      "id": 28,
+      "text": "There\nwere some soldiers clustering outside the door; but Policles pushed his\nway swiftly through them, and found himself upon the outskirts of the\nmultitude who filled the great space formed by roofing over a portion of\nthe national stadium."
+    },
+    {
+      "id": 29,
+      "text": "Looking around him, Policles saw a great number of\nhis neighbours, whom he knew by sight, tightly packed upon the benches,\nall with their eyes fixed upon the stage."
+    },
+    {
+      "id": 30,
+      "text": "He also observed that there\nwere soldiers round the walls, and that a considerable part of the hall\nwas filled by a body of youths of foreign aspect, with white gowns and\nlong hair."
+    },
+    {
+      "id": 31,
+      "text": "All this he perceived; but what it meant he could not\nimagine."
+    },
+    {
+      "id": 32,
+      "text": "He bent over to a neighbour to ask him, but a soldier prodded\nhim at once with the butt end of his spear, and commanded him fiercely\nto hold his peace."
+    },
+    {
+      "id": 33,
+      "text": "The man whom he had addressed, thinking that Policles\nhad demanded a seat, pressed closer to his neighbour, and so the\nshepherd found himself sitting at the end of the bench which was nearest\nto the door."
+    },
+    {
+      "id": 34,
+      "text": "Thence he concentrated himself upon the stage, on which\nMetas, a well-known minstrel from Corinth and an old friend of Policles,\nwas singing and playing without much encouragement from the audience."
+    },
+    {
+      "id": 35,
+      "text": "To\nPolicles it seemed that Metas was having less than his due, so he\napplauded loudly, but he was surprised to observe that the soldiers\nfrowned at him, and that all his neighbours regarded him with some\nsurprise."
+    },
+    {
+      "id": 36,
+      "text": "Being a man of strong and obstinate character, he was the more\ninclined to persevere in his clapping when he perceived that the general\nsentiment was against him."
+    },
+    {
+      "id": 37,
+      "text": "But what followed filled the shepherd poet with absolute amazement."
+    },
+    {
+      "id": 38,
+      "text": "When\nMetas of Corinth had made his bow and withdrawn to half-hearted and\nperfunctory applause, there appeared upon the stage, amid the wildest\nenthusiasm upon the part of the audience, a most extraordinary figure."
+    },
+    {
+      "id": 39,
+      "text": "He was a short fat man, neither old nor young, with a bull neck and a\nround, heavy face, which hung in creases in front like the dewlap of an\nox."
+    },
+    {
+      "id": 40,
+      "text": "He was absurdly clad in a short blue tunic, braced at the waist with\na golden belt."
+    },
+    {
+      "id": 41,
+      "text": "His neck and part of his chest were exposed, and his\nshort, fat legs were bare from the buskins below to the middle of his\nthighs, which was as far as his tunic extended."
+    },
+    {
+      "id": 42,
+      "text": "In his hair were two\ngolden wings, and the same upon his heels, after the fashion of the god\nMercury."
+    },
+    {
+      "id": 43,
+      "text": "Behind him walked a negro bearing a harp, and beside him a\nrichly dressed officer who bore rolls of music."
+    },
+    {
+      "id": 44,
+      "text": "This strange creature\ntook the harp from the hands of the attendant, and advanced to the front\nof the stage, whence he bowed and smiled to the cheering audience."
+    },
+    {
+      "id": 45,
+      "text": "\"This\nis some foppish singer from Athens,\" thought Policles to himself, but at\nthe same time he understood that only a great master of song could\nreceive such a reception from a Greek audience."
+    },
+    {
+      "id": 46,
+      "text": "This was evidently some\nwonderful performer whose reputation had preceded him."
+    },
+    {
+      "id": 47,
+      "text": "Policles settled\ndown, therefore, and prepared to give his soul up to the music."
+    },
+    {
+      "id": 48,
+      "text": "The blue-clad player struck several chords upon his lyre, and then\nburst suddenly out into the \"Ode of Niobe.\""
+    },
+    {
+      "id": 49,
+      "text": "Policles sat straight up on\nhis bench and gazed at the stage in amazement."
+    },
+    {
+      "id": 50,
+      "text": "The tune demanded a rapid\ntransition from a low note to a high, and had been purposely chosen for\nthis reason."
+    },
+    {
+      "id": 51,
+      "text": "The low note was a grunting, a rumble, the deep discordant\ngrowling of an ill-conditioned dog."
+    },
+    {
+      "id": 52,
+      "text": "Then suddenly the singer threw up\nhis face, straightened his tubby figure, rose upon his tiptoes, and with\nwagging head and scarlet cheeks emitted such a howl as the same dog\nmight have given had his growl been checked by a kick from his master."
+    },
+    {
+      "id": 53,
+      "text": "All the while the lyre twanged and thrummed, sometimes in front of and\nsometimes behind the voice of the singer."
+    },
+    {
+      "id": 54,
+      "text": "But what amazed Policles most\nof all was the effect of this performance upon the audience."
+    },
+    {
+      "id": 55,
+      "text": "Every Greek\nwas a trained critic, and as unsparing in his hisses as he was lavish in\nhis applause."
+    },
+    {
+      "id": 56,
+      "text": "Many a singer far better than this absurd fop had been\ndriven amid execration and abuse from the platform."
+    },
+    {
+      "id": 57,
+      "text": "But now, as the man\nstopped and wiped the abundant sweat from his fat face, the whole\nassembly burst into a delirium of appreciation."
+    },
+    {
+      "id": 58,
+      "text": "The shepherd held his\nhands to his bursting head, and felt that his reason must be leaving\nhim."
+    },
+    {
+      "id": 59,
+      "text": "It was surely a dreadful musical nightmare, and he would wake soon\nand laugh at the remembrance."
+    },
+    {
+      "id": 60,
+      "text": "But no; the figures were real, the faces\nwere those of his neighbours, the cheers which resounded in his ears\nwere indeed from an audience which filled the theatre of Olympia."
+    },
+    {
+      "id": 61,
+      "text": "The\nwhole chorus was in full blast, the hummers humming, the shouters\nbellowing, the tappers hard at work upon the benches, while every now\nand then came a musical cyclone of \"Incomparable!"
+    },
+    {
+      "id": 62,
+      "text": "Divine!\""
+    },
+    {
+      "id": 63,
+      "text": "from the\ntrained phalanx who intoned their applause, their united voices sweeping\nover the tumult as the drone of the wind dominates the roar of the sea."
+    },
+    {
+      "id": 64,
+      "text": "It was madness--insufferable madness!"
+    },
+    {
+      "id": 65,
+      "text": "If this were allowed to pass,\nthere was an end of all musical justice in Greece."
+    },
+    {
+      "id": 66,
+      "text": "Policles' conscience\nwould not permit him to be still."
+    },
+    {
+      "id": 67,
+      "text": "Standing upon his bench with waving\nhands and up-raised voice, he protested with all the strength of his\nlungs against the mad judgment of the audience."
+    },
+    {
+      "id": 68,
+      "text": "At first, amid the tumult, his action was hardly noticed."
+    },
+    {
+      "id": 69,
+      "text": "His voice was\ndrowned in the universal roar which broke out afresh at each bow and\nsmirk from the fatuous musician."
+    },
+    {
+      "id": 70,
+      "text": "But gradually the folk round Policles\nceased clapping, and stared at him in astonishment."
+    },
+    {
+      "id": 71,
+      "text": "The silence grew in\never widening circles, until the whole great assembly sat mute, staring\nat this wild and magnificent creature who was storming at them from his\nperch near the door."
+    },
+    {
+      "id": 72,
+      "text": "\"Fools!\""
+    },
+    {
+      "id": 73,
+      "text": "he cried."
+    },
+    {
+      "id": 74,
+      "text": "\"What are you clapping at?"
+    },
+    {
+      "id": 75,
+      "text": "What are you cheering?"
+    },
+    {
+      "id": 76,
+      "text": "Is\nthis what you call music?"
+    },
+    {
+      "id": 77,
+      "text": "Is this cat-calling to earn an Olympian prize?"
+    },
+    {
+      "id": 78,
+      "text": "The fellow has not a note in his voice."
+    },
+    {
+      "id": 79,
+      "text": "You are either deaf or mad, and\nI for one cry shame upon you for your folly.\""
+    },
+    {
+      "id": 80,
+      "text": "Soldiers ran to pull him down, and the whole audience was in confusion,\nsome of the bolder cheering the sentiments of the shepherd, and others\ncrying that he should be cast out of the building."
+    },
+    {
+      "id": 81,
+      "text": "Meanwhile the\nsuccessful singer, having handed his lyre to his negro attendant, was\nenquiring from those around him on the stage as to the cause of the\nuproar."
+    },
+    {
+      "id": 82,
+      "text": "Finally a herald with an enormously powerful voice stepped\nforward to the front, and proclaimed that if the foolish person at the\nback of the hall, who appeared to differ from the opinion of the rest\nof the audience, would come forward upon the platform, he might, if he\ndared, exhibit his own powers, and see if he could outdo the admirable\nand wonderful exhibition which they had just had the privilege of\nhearing."
+    },
+    {
+      "id": 83,
+      "text": "Policles sprang readily to his feet at the challenge, and the great\ncompany making way for him to pass, he found himself a minute later\nstanding in his unkempt garb, with his frayed and weather-beaten harp in\nhis hand, before the expectant crowd."
+    },
+    {
+      "id": 84,
+      "text": "He stood for a moment tightening a\nstring here and slackening another there until his chords rang true."
+    },
+    {
+      "id": 85,
+      "text": "Then, amid a murmur of laughter and jeers from the Roman benches\nimmediately before him, he began to sing."
+    },
+    {
+      "id": 86,
+      "text": "He had prepared no composition, but he had trained himself to improvise,\nsinging out of his heart for the joy of the music."
+    },
+    {
+      "id": 87,
+      "text": "He told of the land\nof Elis, beloved of Jupiter, in which they were gathered that day, of\nthe great bare mountain slopes, of the swift shadows of the clouds, of\nthe winding blue river, of the keen air of the uplands, of the chill of\nthe evenings, and the beauties of earth and sky."
+    },
+    {
+      "id": 88,
+      "text": "It was all simple and\nchildlike, but it went to the hearts of the Olympians, for it spoke of\nthe land which they knew and loved."
+    },
+    {
+      "id": 89,
+      "text": "Yet when he at last dropped his\nhand, few of them dared to applaud, and their feeble voices were drowned\nby a storm of hisses and groans from his opponents."
+    },
+    {
+      "id": 90,
+      "text": "He shrank back in\nhorror from so unusual a reception, and in an instant his blue-clad\nrival was in his place."
+    },
+    {
+      "id": 91,
+      "text": "If he had sung badly before, his performance now\nwas inconceivable."
+    },
+    {
+      "id": 92,
+      "text": "His screams, his grunts, his discords, and harsh\njarring cacophonies were an outrage to the very name of music."
+    },
+    {
+      "id": 93,
+      "text": "And yet\nevery time that he paused for breath or to wipe his streaming forehead a\nfresh thunder of applause came rolling back from the audience."
+    },
+    {
+      "id": 94,
+      "text": "Policles\nsank his face in his hands and prayed that he might not be insane."
+    },
+    {
+      "id": 95,
+      "text": "Then,\nwhen the dreadful performance ceased, and the uproar of admiration\nshowed that the crown was certainly awarded to this impostor, a horror\nof the audience, a hatred of this race of fools, and a craving for the\npeace and silence of the pastures mastered every feeling in his mind."
+    },
+    {
+      "id": 96,
+      "text": "He\ndashed through the mass of people waiting at the wings, and emerged in\nthe open air."
+    },
+    {
+      "id": 97,
+      "text": "His old rival and friend Metas of Corinth was waiting\nthere with an anxious face."
+    },
+    {
+      "id": 98,
+      "text": "\"Quick, Policles, quick!\""
+    },
+    {
+      "id": 99,
+      "text": "he cried."
+    },
+    {
+      "id": 100,
+      "text": "\"My pony is tethered behind yonder\ngrove."
+    },
+    {
+      "id": 101,
+      "text": "A grey he is, with red trappings."
+    },
+    {
+      "id": 102,
+      "text": "Get you gone as hard as hoof\nwill bear you, for if you are taken you will have no easy death.\""
+    },
+    {
+      "id": 103,
+      "text": "\"No easy death!"
+    },
+    {
+      "id": 104,
+      "text": "What mean you, Metas?"
+    },
+    {
+      "id": 105,
+      "text": "Who is the fellow?\""
+    },
+    {
+      "id": 106,
+      "text": "\"Great Jupiter!"
+    },
+    {
+      "id": 107,
+      "text": "did you not know?"
+    },
+    {
+      "id": 108,
+      "text": "Where have you lived?"
+    },
+    {
+      "id": 109,
+      "text": "It is Nero the\nEmperor!"
+    },
+    {
+      "id": 110,
+      "text": "Never would he pardon what you have said about his voice."
+    },
+    {
+      "id": 111,
+      "text": "Quick, man, quick, or the guards will be at your heels!\""
+    },
+    {
+      "id": 112,
+      "text": "*       *       *       *       *\n\nAn hour later the shepherd was well on his way to his mountain home, and\nabout the same time the Emperor, having received the Chaplet of Olympia\nfor the incomparable excellence of his performance, was making enquiries\nwith a frowning brow as to who the insolent person might be who had\ndared to utter such contemptuous criticisms."
+    },
+    {
+      "id": 113,
+      "text": "\"Bring him to me here this instant,\" said he, \"and let Marcus with his\nknife and branding-iron be in attendance.\""
+    },
+    {
+      "id": 114,
+      "text": "\"If it please you, great Cæsar,\" said Arsenius Platus, the officer of\nattendance, \"the man cannot be found, and there are some very strange\nrumours flying about.\""
+    },
+    {
+      "id": 115,
+      "text": "\"Rumours!\""
+    },
+    {
+      "id": 116,
+      "text": "cried the angry Nero."
+    },
+    {
+      "id": 117,
+      "text": "\"What do you mean, Arsenius?"
+    },
+    {
+      "id": 118,
+      "text": "I tell you\nthat the fellow was an ignorant upstart with the bearing of a boor and\nthe voice of a peacock."
+    },
+    {
+      "id": 119,
+      "text": "I tell you also that there are a good many who\nare as guilty as he among the people, for I heard them with my own ears\nraise cheers for him when he had sung his ridiculous ode."
+    },
+    {
+      "id": 120,
+      "text": "I have half a\nmind to burn their town about their ears so that they may remember my\nvisit.\""
+    },
+    {
+      "id": 121,
+      "text": "\"It is not to be wondered at if he won their votes, Cæsar,\" said the\nsoldier, \"for from what I hear it would have been no disgrace had you,\neven you, been conquered in this contest.\""
+    },
+    {
+      "id": 122,
+      "text": "\"I conquered!"
+    },
+    {
+      "id": 123,
+      "text": "You are mad, Arsenius."
+    },
+    {
+      "id": 124,
+      "text": "What do you mean?\""
+    },
+    {
+      "id": 125,
+      "text": "\"None know him, great Cæsar!"
+    },
+    {
+      "id": 126,
+      "text": "He came from the mountains, and he\ndisappeared into the mountains."
+    },
+    {
+      "id": 127,
+      "text": "You marked the wildness and strange\nbeauty of his face."
+    },
+    {
+      "id": 128,
+      "text": "It is whispered that for once the great god Pan has\ncondescended to measure himself against a mortal.\""
+    },
+    {
+      "id": 129,
+      "text": "The cloud cleared from Nero's brow."
+    },
+    {
+      "id": 130,
+      "text": "\"Of course, Arsenius!"
+    },
+    {
+      "id": 131,
+      "text": "You are right!"
+    },
+    {
+      "id": 132,
+      "text": "No man would have dared to brave me so."
+    },
+    {
+      "id": 133,
+      "text": "What a story for Rome!"
+    },
+    {
+      "id": 134,
+      "text": "Let the\nmessenger leave this very night, Arsenius, to tell them how their\nEmperor has upheld their honour in Olympia this day.\""
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Singular design unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's singular design"
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Knights marked for death"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Senators",
+          "element": "Marked for death"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's competitive success uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Nero",
+          "element": "Dramatic irony — reader knows Nero loses"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Anticipation of vocal performance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Dramatic irony — futile preparation"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Nero",
+          "element": "Dramatic irony — intense training"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Foreshadowing — introduction of the 'wild' rival"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows his 'strange gifts' will defeat Nero"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Foreshadowing — establishing his superior musical talent"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Foreshadowing of divine nature"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Foreshadowing of conflict"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unknown performance in amphitheatre"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Foreshadowing — reader knows the contest is Nero's"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Unexpected performance in amphitheatre"
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Unknown event at amphitheatre"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero is coming"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Unexplained amphitheatre activity"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Speculation on contest type"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the true cause"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Speculation about hidden contest"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Hope for competition victory"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the stakes"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Unknown event in town"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Reader knows Nero is in town"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Foreshadowing — reader knows Policles will win"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Policles heads to mysterious event"
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Deserted streets, missing people"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Deserted streets signal military control"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the crowd is Nero's"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Deserted streets suggest danger"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Hidden crowd, humming sound"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Hum reveals trapped audience"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Foreshadowing — the hum is Nero's trained applause"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Hearing hidden crowd hum"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unexpected scale of competition"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Entering unknown crowded space"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Soldiers present; Policles unaware of danger"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Neighbors' fixed attention on stage"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Soldiers and foreign youths present"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Soldiers and foreign youths signal danger"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's presence"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Soldiers and foreign youths present"
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Meaning of scene unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Policles unaware of Nero's presence"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Policles cannot imagine the meaning"
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Threatened by soldier for asking"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Silenced by soldier; danger imminent"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the danger"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Soldier prods and silences Policles"
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Soldiers frown at applause"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Soldiers frown; Policles unaware of danger"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Soldiers frown at Policles"
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Social ostracism and soldier hostility"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Reader knows Nero is present; Policles persists"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Policles defies hostile crowd"
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Unforeseen event causing amazement"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Anticipation of Nero's performance"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the figure is Nero"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Something shocking is about to happen"
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Extraordinary figure's identity unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Nero appears; Policles unaware of identity"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Dramatic irony — reader identifies the 'extraordinary figure' as the Emperor"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Extraordinary figure appears on stage"
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Identity of extraordinary figure"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Identity of extraordinary figure"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Identity of extraordinary figure"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Mercury costume implies divine pretension"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Nero's identity"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Retinue confirms high status"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Nero's identity"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unknown performer about to sing"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Nero's identity"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Identity of performer unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Mystery of the performer's identity"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Reputation precedes unknown performer"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Anticipation of a great performance"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Performance begins, outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Sudden musical performance begins"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Unexpected performance quality"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Policles is amazed by the performance"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Technical difficulty, failure risk"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Song chosen to expose weakness"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's terrible singing begins"
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's hideous howl"
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Continuation of the performance"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Audience reaction to poor performance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Audience reaction to bad singing"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Audience reaction contradicts expectation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Shepherd's sanity questioned"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Policles fears he is losing his mind"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Hope of waking from nightmare"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Policles hopes it is a nightmare"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Character outrage at injustice"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles' outrage at the absurdity"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Fear for musical justice"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Character outrage at injustice"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Threat to musical justice in Greece"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Internal conflict against silence"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Policles decides to protest Nero"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's victory"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles defies the crowd"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Public protest against soldiers"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Policles protests against Nero"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — futile protest against Nero"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles protests loudly"
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Unnoticed protest, danger latent"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Protest initially unnoticed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — ignored protest foreshadows conflict"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles is ignored"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Protest drowned, outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Protest ignored; danger imminent"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles is being ignored and mocked"
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Audience turns hostile, isolation"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Attention shifts; isolation begins"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Audience turns hostile to Policles"
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Total silence, confrontation imminent"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Total isolation; confrontation imminent"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Total silence and hostile stares"
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Public defiance against crowd"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles defies the silent crowd"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Confrontation with hostile audience"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles defies the silent crowd"
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Challenge to collective judgment"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles defies the silent crowd"
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Public confrontation with hostile crowd"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's victory"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles challenges the crowd"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Defiance of established musical norms"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's victory"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles questions the music"
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Challenge to imperial authority"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's victory"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles accuses the crowd"
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Insulting Nero's voice invites death"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles defying the crowd"
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Threat of expulsion from venue"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Public shaming of Emperor Nero"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles defying the crowd"
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Soldiers intervene; physical removal imminent"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Soldiers intervene; Policles in danger"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Soldiers attacking Policles"
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Nero",
+          "element": "Uproar cause unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Nero investigating uproar cause"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — Nero's obliviousness"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Uproar threatens Nero's performance"
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Public challenge issued"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Herald challenges Policles publicly"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — challenge to Policles"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Nero",
+          "element": "Challenge to sing against Nero"
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Performance outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Policles",
+          "element": "Policles accepts fatal challenge"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Anticipation — Policles faces Nero"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Nero",
+          "element": "Policies accepts the challenge"
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Preparation before high-stakes performance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows he will win"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Policles prepares to perform"
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Hostile audience reaction to start"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles begins singing"
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Unprepared improvisation under pressure"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Policles improvises without preparation"
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Audience reaction to improvised song"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows success is coming"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Mixed audience reception uncertainty"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the crowd will turn"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Hostile audience reaction to performance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles faces hostile rejection"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero will intervene"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Hostile audience reaction"
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Rival takes stage — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Nero returns to stage; Policles trapped"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Policles will win"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Rival takes stage after his failure"
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Performance quality unknown — anticipation of horror"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Nero's performance intensifies; Policles helpless"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Nero will lose"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Rival's performance described as inconceivable"
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Auditory assault — stress from cacophony"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Audience cheers Nero; Policles isolated"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Nero will lose"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Rival's cacophonous singing"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Audience applause despite poor performance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's victory is political, not artistic"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Audience cheers rival's bad singing"
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Fear of insanity"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles fears insanity; reader knows truth"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Policles is sane, not insane"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles fears he is insane"
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Desire to escape humiliation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Policles realizes defeat; reader knows danger"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero's 'imposture' is sanctioned by power"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Rival wins crown, Policles despairing"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Fleeing confrontation, outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — escape from humiliation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Fleeing the hostile crowd"
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Metas",
+          "element": "Anxious face, urgent warning"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Metas",
+          "element": "Metas anticipates danger for Policles"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Metas",
+          "element": "Dramatic irony — friend's concern"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Metas",
+          "element": "Metas' anxious face"
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Urgent command, immediate danger"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Metas",
+          "element": "Metas urges immediate escape from danger"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Metas",
+          "element": "Dramatic irony — urgent warning"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Urgent warning to flee"
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Threat of death if captured"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Imminent death threat; Policles unaware of Nero"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — threat of death"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Threat of death if caught"
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Uncertainty of impending punishment"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Policles realizes danger; seeks explanation"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — threat of death"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Reiteration of death threat"
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Demand for explanation of threat"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Policles demands identity of threat"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — threat of death"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Demand for explanation of threat"
+        }
+      }
+    },
+    "105": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Identity of rival unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows the rival is Nero"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Identity of the rival"
+        }
+      }
+    },
+    "106": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Shock at revelation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Metas",
+          "element": "Dramatic irony — reader knows the danger is imperial"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Metas",
+          "element": "Urgent warning of danger"
+        }
+      }
+    },
+    "107": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Implication of danger"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Metas",
+          "element": "Dramatic irony — reader knows the rival is Nero"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Metas",
+          "element": "Revelation of hidden threat"
+        }
+      }
+    },
+    "108": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Urgent warning implies hidden danger"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Metas' urgent warning"
+        }
+      }
+    },
+    "109": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Identity reveal: Nero is the singer"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Policles",
+          "element": "Identity reveal confirms mortal danger"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero will be amused"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Revelation of Nero's identity"
+        }
+      }
+    },
+    "110": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Threat of severe punishment for insult"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Explicit threat of retribution for insult"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Dramatic irony — reader knows Nero will be amused"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Threat of execution"
+        }
+      }
+    },
+    "111": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Imminent capture and death threat"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Dramatic irony — escape succeeds"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Guards closing in for capture"
+        }
+      }
+    },
+    "112": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Emperor identifies offender; pursuit begins"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Nero",
+          "element": "Dramatic irony — Nero unaware of escape"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Policles",
+          "element": "Nero identifying the critic"
+        }
+      }
+    },
+    "113": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Order for torture and execution"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Nero",
+          "element": "Dramatic irony — threat is futile"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Order to bring him for torture"
+        }
+      }
+    },
+    "114": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Missing target, strange rumours"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Nero",
+          "element": "Dramatic irony — foreshadowing of mythic escape"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Policles",
+          "element": "Policles is missing and rumors spread"
+        }
+      }
+    },
+    "115": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Nero",
+          "element": "Angry reaction to rumours"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Dramatic irony — reader knows the 'rumour' is true"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Nero",
+          "element": "Nero's anger at the rumors"
+        }
+      }
+    },
+    "116": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Nero",
+          "element": "Imperial anger, threat implied"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Dramatic irony — anger at unknown truth"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Nero",
+          "element": "Nero's angry reaction"
+        }
+      }
+    },
+    "117": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero demands explanation of rumors"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Dramatic irony — reader knows the 'rumours' are divine"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero demands explanation for missing man"
+        }
+      }
+    },
+    "118": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero describes offender's arrogance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Dramatic irony — Nero's anger vs. Policles' safety"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero describes the offender's arrogance"
+        }
+      }
+    },
+    "119": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero identifies multiple guilty spectators"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Dramatic irony — Nero's threat vs. Policles' escape"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero reveals many others are guilty"
+        }
+      }
+    },
+    "120": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Threat of town destruction"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Policles",
+          "element": "Nero threatens to burn town"
+        }
+      }
+    },
+    "121": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's potential humiliation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Soldier implies Nero lost contest"
+        }
+      }
+    },
+    "122": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Nero's defensive reaction"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Nero",
+          "element": "Nero's shocked denial of defeat"
+        }
+      }
+    },
+    "123": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Arsenius",
+          "element": "Nero's angry dismissal of truth"
+        }
+      }
+    },
+    "124": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Nero",
+          "element": "Demanding explanation for missing culprit"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Arsenius",
+          "element": "Nero demands explanation"
+        }
+      }
+    },
+    "125": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Nero",
+          "element": "Culprit vanished; identity unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — mystery of origin"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Arsenius",
+          "element": "Policles has vanished"
+        }
+      }
+    },
+    "126": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "127": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "128": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "129": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "130": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "131": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "132": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "133": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "134": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    }
+  }
+}

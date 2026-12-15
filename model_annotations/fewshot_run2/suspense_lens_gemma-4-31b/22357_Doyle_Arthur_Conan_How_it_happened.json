@@ -1,0 +1,3877 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Arthur Doyle, She was a writing medium. | exported 2026-12-07T06:03:28.326Z | T1: google/gemma-4-31b-it-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T05:51:51.582Z, 105/105 sentences ; T2: google/gemma-4-31b-it-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T05:55:29.121Z, 105/105 sentences ; T3: google/gemma-4-31b-it-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T05:59:20.442Z, 105/105 sentences ; T4: google/gemma-4-31b-it-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T06:03:28.326Z, 105/105 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-07T06:03:28.326Z",
+  "author": "Arthur Doyle",
+  "title": "She was a writing medium.",
+  "runs": {
+    "t1": {
+      "model": "google/gemma-4-31b-it-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T05:47:50.616Z",
+      "model_file": "gemma-4-31B-it-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T05:51:51.582Z",
+      "sentences_total": 105,
+      "sentences_annotated": 105,
+      "sentences_without_answer": [],
+      "requests": 35,
+      "seconds_per_request": 6.88
+    },
+    "t2": {
+      "model": "google/gemma-4-31b-it-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T05:51:51.585Z",
+      "model_file": "gemma-4-31B-it-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T05:55:29.121Z",
+      "sentences_total": 105,
+      "sentences_annotated": 105,
+      "sentences_without_answer": [],
+      "requests": 35,
+      "seconds_per_request": 6.21
+    },
+    "t3": {
+      "model": "google/gemma-4-31b-it-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T05:55:29.124Z",
+      "model_file": "gemma-4-31B-it-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T05:59:20.442Z",
+      "sentences_total": 105,
+      "sentences_annotated": 105,
+      "sentences_without_answer": [],
+      "requests": 35,
+      "seconds_per_request": 6.61
+    },
+    "t4": {
+      "model": "google/gemma-4-31b-it-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T05:59:20.447Z",
+      "model_file": "gemma-4-31B-it-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T06:03:28.326Z",
+      "sentences_total": 105,
+      "sentences_annotated": 105,
+      "sentences_without_answer": [],
+      "requests": 35,
+      "seconds_per_request": 7.08
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "She was a writing medium."
+    },
+    {
+      "id": 1,
+      "text": "This is what she wrote:--"
+    },
+    {
+      "id": 2,
+      "text": "I can remember some things upon that evening most distinctly, and others\nare like some vague, broken dreams."
+    },
+    {
+      "id": 3,
+      "text": "That is what makes it so difficult\nto tell a connected story."
+    },
+    {
+      "id": 4,
+      "text": "I have no idea now what it was that had taken\nme to London and brought me back so late."
+    },
+    {
+      "id": 5,
+      "text": "It just merges into all my\nother visits to London."
+    },
+    {
+      "id": 6,
+      "text": "But from the time that I got out at the little\ncountry station everything is extraordinarily clear."
+    },
+    {
+      "id": 7,
+      "text": "I can live it\nagain--every instant of it."
+    },
+    {
+      "id": 8,
+      "text": "I remember so well walking down the platform and looking at the\nilluminated clock at the end which told me that it was half-past eleven."
+    },
+    {
+      "id": 9,
+      "text": "I remember also my wondering whether I could get home before midnight."
+    },
+    {
+      "id": 10,
+      "text": "Then I remember the big motor, with its glaring headlights and glitter\nof polished brass, waiting for me outside."
+    },
+    {
+      "id": 11,
+      "text": "It was my new\nthirty-horse-power Robur, which had only been delivered that day."
+    },
+    {
+      "id": 12,
+      "text": "I remember also asking Perkins, my chauffeur, how she had gone, and his\nsaying that he thought she was excellent."
+    },
+    {
+      "id": 13,
+      "text": "\"I'll try her myself,\" said I, and I climbed into the driver's seat."
+    },
+    {
+      "id": 14,
+      "text": "\"The gears are not the same,\" said he."
+    },
+    {
+      "id": 15,
+      "text": "\"Perhaps, sir, I had better\ndrive.\""
+    },
+    {
+      "id": 16,
+      "text": "\"No; I should like to try her,\" said I."
+    },
+    {
+      "id": 17,
+      "text": "And so we started on the five-mile drive for home."
+    },
+    {
+      "id": 18,
+      "text": "My old car had the gears as they used always to be in notches on a bar."
+    },
+    {
+      "id": 19,
+      "text": "In this car you passed the gear-lever through a gate to get on the\nhigher ones."
+    },
+    {
+      "id": 20,
+      "text": "It was not difficult to master, and soon I thought that I\nunderstood it."
+    },
+    {
+      "id": 21,
+      "text": "It was foolish, no doubt, to begin to learn a new system\nin the dark, but one often does foolish things, and one has not always\nto pay the full price for them."
+    },
+    {
+      "id": 22,
+      "text": "I got along very well until I came to\nClaystall Hill."
+    },
+    {
+      "id": 23,
+      "text": "It is one of the worst hills in England, a mile and a\nhalf long and one in six in places, with three fairly sharp curves."
+    },
+    {
+      "id": 24,
+      "text": "My\npark gates stand at the very foot of it upon the main London road."
+    },
+    {
+      "id": 25,
+      "text": "We were just over the brow of this hill, where the grade is steepest,\nwhen the trouble began."
+    },
+    {
+      "id": 26,
+      "text": "I had been on the top speed, and wanted to get\nher on the free; but she stuck between gears, and I had to get her back\non the top again."
+    },
+    {
+      "id": 27,
+      "text": "By this time she was going at a great rate, so I\nclapped on both brakes, and one after the other they gave way."
+    },
+    {
+      "id": 28,
+      "text": "I didn't\nmind so much when I felt my footbrake snap, but when I put all my weight\non my side-brake, and the lever clanged to its full limit without a\ncatch, it brought a cold sweat out of me."
+    },
+    {
+      "id": 29,
+      "text": "By this time we were fairly\ntearing down the slope."
+    },
+    {
+      "id": 30,
+      "text": "The lights were brilliant, and I brought her\nround the first curve all right."
+    },
+    {
+      "id": 31,
+      "text": "Then we did the second one, though it\nwas a close shave for the ditch."
+    },
+    {
+      "id": 32,
+      "text": "There was a mile of straight then with\nthe third curve beneath it, and after that the gate of the park."
+    },
+    {
+      "id": 33,
+      "text": "If I\ncould shoot into that harbour all would be well, for the slope up to the\nhouse would bring her to a stand."
+    },
+    {
+      "id": 34,
+      "text": "Perkins behaved splendidly."
+    },
+    {
+      "id": 35,
+      "text": "I should like that to be known."
+    },
+    {
+      "id": 36,
+      "text": "He was\nperfectly cool and alert."
+    },
+    {
+      "id": 37,
+      "text": "I had thought at the very beginning of taking\nthe bank, and he read my intention."
+    },
+    {
+      "id": 38,
+      "text": "\"I wouldn't do it, sir,\" said he."
+    },
+    {
+      "id": 39,
+      "text": "\"At this pace it must go over and we\nshould have it on the top of us.\""
+    },
+    {
+      "id": 40,
+      "text": "Of course he was right."
+    },
+    {
+      "id": 41,
+      "text": "He got to the electric switch and had it off, so\nwe were in the free; but we were still running at a fearful pace."
+    },
+    {
+      "id": 42,
+      "text": "He\nlaid his hands on the wheel."
+    },
+    {
+      "id": 43,
+      "text": "\"I'll keep her steady,\" said he, \"if you care to jump and chance it."
+    },
+    {
+      "id": 44,
+      "text": "We\ncan never get round that curve."
+    },
+    {
+      "id": 45,
+      "text": "Better jump, sir.\""
+    },
+    {
+      "id": 46,
+      "text": "\"No,\" said I; \"I'll stick it out."
+    },
+    {
+      "id": 47,
+      "text": "You can jump if you like.\""
+    },
+    {
+      "id": 48,
+      "text": "\"I'll stick it with you, sir,\" said he."
+    },
+    {
+      "id": 49,
+      "text": "If it had been the old car I should have jammed the gear-lever into the\nreverse, and seen what would happen."
+    },
+    {
+      "id": 50,
+      "text": "I expect she would have stripped\nher gears or smashed up somehow, but it would have been a chance."
+    },
+    {
+      "id": 51,
+      "text": "As it was, I was helpless."
+    },
+    {
+      "id": 52,
+      "text": "Perkins tried to climb across, but you couldn't do\nit going at that pace."
+    },
+    {
+      "id": 53,
+      "text": "The wheels were whirring like a high wind and the\nbig body creaking and groaning with the strain."
+    },
+    {
+      "id": 54,
+      "text": "But the lights were\nbrilliant, and one could steer to an inch."
+    },
+    {
+      "id": 55,
+      "text": "I remember thinking what an\nawful and yet majestic sight we should appear to any one who met us."
+    },
+    {
+      "id": 56,
+      "text": "It\nwas a narrow road, and we were just a great, roaring, golden death to\nany one who came in our path."
+    },
+    {
+      "id": 57,
+      "text": "We got round the corner with one wheel three feet high upon the bank."
+    },
+    {
+      "id": 58,
+      "text": "I\nthought we were surely over, but after staggering for a moment she\nrighted darted onwards."
+    },
+    {
+      "id": 59,
+      "text": "That was the third corner and the last one."
+    },
+    {
+      "id": 60,
+      "text": "There was only the park gate now."
+    },
+    {
+      "id": 61,
+      "text": "It was facing us, but, as luck would\nhave it, not facing us directly."
+    },
+    {
+      "id": 62,
+      "text": "It was about twenty yards to the left\nup the main road into which we ran."
+    },
+    {
+      "id": 63,
+      "text": "Perhaps I could have done it, but I\nexpect that the steering-gear had been jarred when we ran on the bank."
+    },
+    {
+      "id": 64,
+      "text": "The wheel did not turn easily."
+    },
+    {
+      "id": 65,
+      "text": "We shot out of the lane."
+    },
+    {
+      "id": 66,
+      "text": "I saw the open\ngate on the left."
+    },
+    {
+      "id": 67,
+      "text": "I whirled round my wheel with all the strength of my\nwrists."
+    },
+    {
+      "id": 68,
+      "text": "Perkins and I threw our bodies across, and then the next\ninstant, going at fifty miles an hour, my right front wheel struck full\non the right-hand pillar of my own gate."
+    },
+    {
+      "id": 69,
+      "text": "I heard the crash."
+    },
+    {
+      "id": 70,
+      "text": "I was\nconscious of flying through the air, and then--and then----!"
+    },
+    {
+      "id": 71,
+      "text": "When I became aware of my own existence once more I was among some\nbrushwood in the shadow of the oaks upon the lodge side of the drive."
+    },
+    {
+      "id": 72,
+      "text": "A\nman was standing beside me."
+    },
+    {
+      "id": 73,
+      "text": "I imagined at first that it was Perkins, but\nwhen I looked again I saw that it was Stanley, a man whom I had known at\ncollege some years before, and for whom I had a really genuine\naffection."
+    },
+    {
+      "id": 74,
+      "text": "There was always something peculiarly sympathetic to me in\nStanley's personality; and I was proud to think that I had some similar\ninfluence upon him."
+    },
+    {
+      "id": 75,
+      "text": "At the present moment I was surprised to see him,\nbut I was like a man in a dream, giddy and shaken and quite prepared to\ntake things as I found them without questioning them."
+    },
+    {
+      "id": 76,
+      "text": "\"What a smash!\" I said."
+    },
+    {
+      "id": 77,
+      "text": "\"Good Lord, what an awful smash!\""
+    },
+    {
+      "id": 78,
+      "text": "He nodded his head, and even in the gloom I could see that he was\nsmiling the gentle, wistful smile which I connected with him."
+    },
+    {
+      "id": 79,
+      "text": "I was quite unable to move."
+    },
+    {
+      "id": 80,
+      "text": "Indeed, I had not any desire to try to move."
+    },
+    {
+      "id": 81,
+      "text": "But my senses were exceedingly alert."
+    },
+    {
+      "id": 82,
+      "text": "I saw the wreck of the motor lit\nup by the moving lanterns."
+    },
+    {
+      "id": 83,
+      "text": "I saw the little group of people and heard\nthe hushed voices."
+    },
+    {
+      "id": 84,
+      "text": "There were the lodge-keeper and his wife, and one or\ntwo more."
+    },
+    {
+      "id": 85,
+      "text": "They were taking no notice of me, but were very busy round the\ncar."
+    },
+    {
+      "id": 86,
+      "text": "Then suddenly I heard a cry of pain."
+    },
+    {
+      "id": 87,
+      "text": "\"The weight is on him."
+    },
+    {
+      "id": 88,
+      "text": "Lift it easy,\" cried a voice."
+    },
+    {
+      "id": 89,
+      "text": "\"It's only my leg!\" said another one, which I recognised as Perkins's."
+    },
+    {
+      "id": 90,
+      "text": "\"Where's master?\" he cried."
+    },
+    {
+      "id": 91,
+      "text": "\"Here I am,\" I answered, but they did not seem to hear me."
+    },
+    {
+      "id": 92,
+      "text": "They were all\nbending over something which lay in front of the car."
+    },
+    {
+      "id": 93,
+      "text": "Stanley laid his hand upon my shoulder, and his touch was inexpressibly\nsoothing."
+    },
+    {
+      "id": 94,
+      "text": "I felt light and happy, in spite of all."
+    },
+    {
+      "id": 95,
+      "text": "\"No pain, of course?\" said he."
+    },
+    {
+      "id": 96,
+      "text": "\"None,\" said I."
+    },
+    {
+      "id": 97,
+      "text": "\"There never is,\" said he."
+    },
+    {
+      "id": 98,
+      "text": "And then suddenly a wave of amazement passed over me."
+    },
+    {
+      "id": 99,
+      "text": "Stanley!"
+    },
+    {
+      "id": 100,
+      "text": "Stanley!"
+    },
+    {
+      "id": 101,
+      "text": "Why, Stanley had surely died of enteric at Bloemfontein in the Boer War!"
+    },
+    {
+      "id": 102,
+      "text": "\"Stanley!\" I cried, and the words seemed to choke my throat--\"Stanley,\nyou are dead.\""
+    },
+    {
+      "id": 103,
+      "text": "He looked at me with the same old gentle, wistful smile."
+    },
+    {
+      "id": 104,
+      "text": "\"So are you,\" he answered."
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing of supernatural outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unusual occupation"
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Anticipation of written message"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Anticipation of the text"
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Fragmented memory of evening"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — death state"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Fragmented memory"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — narrator is dead"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Unknown purpose of London trip"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — death-state confusion"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Forgotten purpose of London trip"
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — ghostly existence"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — ghost narrator"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — ghost narrator"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Imminent recollection of events"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Arrival time uncertainty"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — narrator is dead"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Getting home before midnight"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows car causes crash"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Unfamiliar gears; potential driving error"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows gear issues cause crash"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unfamiliar gear system"
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows crash is coming"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wants to prevent driver's choice"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows journey ends fatally"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Learning new system in dark"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows crash is coming"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — 'pay the full price'"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Learning new system in dark"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Approaching dangerous Claystall Hill"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows hill leads to crash"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — impending danger"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Arrival at Claystall Hill"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Hazardous road conditions"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows hill's danger causes crash"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy — dangerous terrain"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dangerous road conditions"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Mention of 'trouble' starting"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows narrator died"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "The trouble began"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Car stuck between gears"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Car stuck between gears"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Brakes failing at high speed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Brakes failing during descent"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — death foreknown"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Brakes failing at high speed"
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Total brake failure"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Total brake failure"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — death foreknown"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Both brakes have snapped"
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Uncontrolled descent down steep hill"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Uncontrolled speed down slope"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — death foreknown"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Car accelerating down a slope"
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Brakes failed; outcome of curve unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Brakes failed; imminent crash"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome is death"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Brakes failed, navigating curves"
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Near-miss; risk of crashing remains"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Brakes failed; imminent crash"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome is death"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Nearly driving into ditch"
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Final curve; destination safety uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Brakes failed; imminent crash"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome is death"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Approaching final curve without brakes"
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Uncertainty of stopping the car"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Reader knows crash is inevitable"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Car speeding out of control"
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Outcome of Perkins's actions unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Outcome of the crash"
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Outcome of the crash"
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Car speeding out of control"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Car speeding out of control"
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Attempting dangerous braking maneuver"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Attempting to steer/brake car"
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Expert warns against braking action"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Danger of crashing"
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Car flipping over on passengers"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Perkins",
+          "element": "Car may flip onto them"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Car might flip onto them"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Imminent crash risk"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Realization of imminent danger"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Imminent danger of crash"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Uncontrolled speed toward curve"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Still running at fearful pace"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Car still running at fearful pace"
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Attempt to regain control"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — outcome is death"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Car speeding out of control"
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Life-threatening choice to jump"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Perkins",
+          "element": "Imminent crash; suggests jumping"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Perkins",
+          "element": "Dramatic irony — outcome is death"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Life-threatening choice to jump"
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Inevitability of crash at curve"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Inevitability of crashing curve"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Perkins",
+          "element": "Dramatic irony — outcome is death"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Imminent crash at the curve"
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Imminent crash; survival outcome unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Perkins",
+          "element": "Imminent crash; reader knows outcome"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Imminent crash at high speed"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Decision to stay; death probable"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Narrator refuses to jump; fatal"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Decision to stay in car"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Imminent crash; survival outcome unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Narrator remains in doomed car"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Imminent crash at high speed"
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Decision to stay in runaway car"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Perkins",
+          "element": "Reader knows crash is inevitable"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Perkins",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Car speeding toward curve"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Lack of braking options"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Reader knows crash is inevitable"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Lack of braking options"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Uncertainty of survival chances"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Reader knows crash is inevitable"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Desperate, risky survival chances"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Loss of control; crash imminent"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Helplessness against imminent crash"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Helplessness during high-speed brake failure"
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Failed attempt to intervene"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Unable to escape speeding car"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Perkins",
+          "element": "Failed attempt to take control"
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Mechanical failure; imminent disaster"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Physical signs of imminent wreck"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy — mechanical distress"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Imminent mechanical collapse/crash"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Uncontrolled speed toward curve"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Car speeding out of control"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Potential for fatal collision"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Imminent crash"
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Imminent danger to others"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Foreshadowing — death confirmed"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Potential for killing someone"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Car nearly flipping on bank"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Car nearly flips on bank"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Car nearly flips off road"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Imminent crash outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Belief that crash is inevitable"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Car staggering and nearly crashing"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Final obstacle before safety"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Final obstacle before safety"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Imminent collision with park gate"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows crash is imminent"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony - outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Approaching the final destination"
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Uncertainty of impact angle"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows they will miss gate"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony - outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Gate not directly in path"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Proximity to gate; outcome unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows they will miss gate"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony - outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Risk of missing the gate"
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Steering gear potentially damaged"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Reader knows crash is inevitable"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Damaged steering gear"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Wheel not turning easily"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Reader knows crash is inevitable"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Wheel not turning easily"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Uncontrolled exit from lane"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Reader knows crash is inevitable"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Car leaving the lane"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Attempting to hit the gate"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows crash is imminent"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Attempting to hit the gate"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Urgency of steering the car"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows steering will fail"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony — outcome known"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Desperate attempt to steer"
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Collision with the gate pillar"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Impact occurs; outcome is inevitable"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Foreshadowing confirmed — death occurs"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "High-speed collision with gate pillar"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Immediate aftermath of high-speed crash"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "The crash occurred"
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Unknown outcome of the impact"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Flying through the air"
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Discovery of physical state/location"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Waking up after the crash"
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Unknown identity of man"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows identity"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Unknown man after crash"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Identity revealed as Stanley"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Stanley's status"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Unexpected appearance of Stanley"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows both are dead"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Confusion after the crash"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows Stanley is dead"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Stanley is dead"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Physical paralysis after crash"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — physical state implies death"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Physical inability to move"
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Apathy following trauma"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows he is dead"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Unknown physical condition after crash"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — narrator is dead"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Unknown state of the crash"
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Fate of Perkins unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — narrator is dead"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Seeing the wreck"
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Hushed voices suggest bad news"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — narrator is dead"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Hushed voices near the wreck"
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Condition of Perkins unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Condition of other passengers"
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Cry of pain; injury unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows narrator is dead"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Cry of pain"
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Perkins's condition unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows narrator's fate"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Someone trapped under the car"
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Perkins's condition unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows narrator's fate"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Danger of further injury"
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Perkins",
+          "element": "Extent of leg injury unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Perkins",
+          "element": "Dramatic irony — reader knows narrator's fate"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Perkins",
+          "element": "Perkins is injured"
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Perkins",
+          "element": "Master's location unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Perkins",
+          "element": "Dramatic irony — reader knows narrator's state"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Perkins",
+          "element": "Perkins is looking for the master"
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Ignored by rescuers"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows narrator's state"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Narrator is ignored by the group"
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown object/person before car"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Reader knows they see his corpse"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows narrator's state"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Unknown object/person in front of car"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Identity of body in front car"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — ghost's touch"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "What is in front of car"
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Identity of body in front car"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — death's peace"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "What is in front of car"
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Identity of body in front car"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — state of death"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "What is in front of car"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Stanley's odd response; meaning unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows narrator is dead"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — death's lack of pain"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Stanley's odd response"
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Sudden realization; outcome unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Narrator realizing his own death"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Sudden wave of amazement"
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Sudden realization of Stanley's presence"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Confusion over Stanley's presence"
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Confusion over Stanley's identity"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Confusion over Stanley's presence"
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Stanley's death; supernatural implication"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Realizes Stanley is dead"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Stanley is supposed to be dead"
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Confronting dead man; reality uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Realization of Stanley's death"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Stanley is supposed to be dead"
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Stanley's reaction to accusation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Stanley's reaction to accusation"
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Revelation of narrator's own death"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Realization of own death"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Narrator is also dead"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2557 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Hector Munro, A DEFENSIVE DIAMOND | exported 2026-12-08T19:36:20.188Z | T1: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-08T03:16:53.558Z, 67/67 sentences ; T2: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-08T19:36:17.446Z, 67/67 sentences ; T3: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-08T03:21:22.659Z, 67/67 sentences ; T4: allenai/olmo-3.1-32b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-08T19:36:20.188Z, 67/67 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-08T19:36:20.188Z",
+  "author": "Hector Munro",
+  "title": "A DEFENSIVE DIAMOND",
+  "runs": {
+    "t1": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T03:14:45.531Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-08T03:16:53.558Z",
+      "sentences_total": 67,
+      "sentences_annotated": 67,
+      "sentences_without_answer": [],
+      "requests": 23,
+      "seconds_per_request": 5.56
+    },
+    "t2": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T19:36:14.066Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1241",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-08T03:16:53.560Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-08T03:18:54.081Z",
+        "sentences_total": 67,
+        "sentences_annotated": 66,
+        "sentences_without_answer": [
+          2
+        ],
+        "requests": 23,
+        "seconds_per_request": 5.24
+      },
+      "status": "completed",
+      "finished": "2026-12-08T19:36:17.446Z",
+      "sentences_total": 67,
+      "sentences_annotated": 67,
+      "sentences_without_answer": [],
+      "requests": 1,
+      "seconds_per_request": 3.38
+    },
+    "t3": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T03:18:54.084Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-08T03:21:22.659Z",
+      "sentences_total": 67,
+      "sentences_annotated": 67,
+      "sentences_without_answer": [],
+      "requests": 23,
+      "seconds_per_request": 6.46
+    },
+    "t4": {
+      "model": "allenai/olmo-3.1-32b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-08T19:36:17.451Z",
+      "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "allenai/olmo-3.1-32b-instruct-q8",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1241",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-08T03:21:22.663Z",
+        "model_file": "Olmo-3.1-32B-Instruct-Q8_0.gguf",
+        "quantization": "Q8_0",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-08T03:23:28.782Z",
+        "sentences_total": 67,
+        "sentences_annotated": 66,
+        "sentences_without_answer": [
+          14
+        ],
+        "requests": 23,
+        "seconds_per_request": 5.48
+      },
+      "status": "completed",
+      "finished": "2026-12-08T19:36:20.188Z",
+      "sentences_total": 67,
+      "sentences_annotated": 67,
+      "sentences_without_answer": [],
+      "requests": 1,
+      "seconds_per_request": 2.74
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "A DEFENSIVE DIAMOND"
+    },
+    {
+      "id": 1,
+      "text": "Treddleford sat in an easeful arm-chair in front of a slumberous fire,\nwith a volume of verse in his hand and the comfortable consciousness that\noutside the club windows the rain was dripping and pattering with\npersistent purpose."
+    },
+    {
+      "id": 2,
+      "text": "A chill, wet October afternoon was merging into a\nbleak, wet October evening, and the club smoking-room seemed warmer and\ncosier by contrast."
+    },
+    {
+      "id": 3,
+      "text": "It was an afternoon on which to be wafted away from\none’s climatic surroundings, and “The Golden Journey to Samarkand”\npromised to bear Treddleford well and bravely into other lands and under\nother skies."
+    },
+    {
+      "id": 4,
+      "text": "He had already migrated from London the rain-swept to\nBagdad the Beautiful, and stood by the Sun Gate “in the olden time” when\nan icy breath of imminent annoyance seemed to creep between the book and\nhimself."
+    },
+    {
+      "id": 5,
+      "text": "Amblecope, the man with the restless, prominent eyes and the\nmouth ready mobilised for conversational openings, had planted himself in\na neighbouring arm-chair."
+    },
+    {
+      "id": 6,
+      "text": "For a twelvemonth and some odd weeks\nTreddleford had skilfully avoided making the acquaintance of his voluble\nfellow-clubman; he had marvellously escaped from the infliction of his\nrelentless record of tedious personal achievements, or alleged\nachievements, on golf links, turf, and gaming table, by flood and field\nand covert-side."
+    },
+    {
+      "id": 7,
+      "text": "Now his season of immunity was coming to an end."
+    },
+    {
+      "id": 8,
+      "text": "There\nwas no escape; in another moment he would be numbered among those who\nknew Amblecope to speak to—or rather, to suffer being spoken to."
+    },
+    {
+      "id": 9,
+      "text": "The intruder was armed with a copy of _Country Life_, not for purposes of\nreading, but as an aid to conversational ice-breaking."
+    },
+    {
+      "id": 10,
+      "text": "“Rather a good portrait of Throstlewing,” he remarked explosively,\nturning his large challenging eyes on Treddleford; “somehow it reminds me\nvery much of Yellowstep, who was supposed to be such a good thing for the\nGrand Prix in 1903."
+    },
+    {
+      "id": 11,
+      "text": "Curious race that was; I suppose I’ve seen every\nrace for the Grand Prix for the last—”"
+    },
+    {
+      "id": 12,
+      "text": "“Be kind enough never to mention the Grand Prix in my hearing,” said\nTreddleford desperately; “it awakens acutely distressing memories."
+    },
+    {
+      "id": 13,
+      "text": "I can’t explain why without going into a long and complicated story.”"
+    },
+    {
+      "id": 14,
+      "text": "“Oh, certainly, certainly,” said Amblecope hastily; long and complicated\nstories that were not told by himself were abominable in his eyes."
+    },
+    {
+      "id": 15,
+      "text": "He\nturned the pages of _Country Life_ and became spuriously interested in\nthe picture of a Mongolian pheasant."
+    },
+    {
+      "id": 16,
+      "text": "“Not a bad representation of the Mongolian variety,” he exclaimed,\nholding it up for his neighbour’s inspection."
+    },
+    {
+      "id": 17,
+      "text": "“They do very well in some\ncovers."
+    },
+    {
+      "id": 18,
+      "text": "Take some stopping too, once they’re fairly on the wing."
+    },
+    {
+      "id": 19,
+      "text": "I suppose the biggest bag I ever made in two successive days—”"
+    },
+    {
+      "id": 20,
+      "text": "“My aunt, who owns the greater part of Lincolnshire,” broke in\nTreddleford, with dramatic abruptness, “possesses perhaps the most\nremarkable record in the way of a pheasant bag that has ever been\nachieved."
+    },
+    {
+      "id": 21,
+      "text": "She is seventy-five and can’t hit a thing, but she always goes\nout with the guns."
+    },
+    {
+      "id": 22,
+      "text": "When I say she can’t hit a thing, I don’t mean to say\nthat she doesn’t occasionally endanger the lives of her fellow-guns,\nbecause that wouldn’t be true."
+    },
+    {
+      "id": 23,
+      "text": "In fact, the chief Government Whip won’t\nallow Ministerial M.P.’s to go out with her; ‘We don’t want to incur\nby-elections needlessly,’ he quite reasonably observed."
+    },
+    {
+      "id": 24,
+      "text": "Well, the other\nday she winged a pheasant, and brought it to earth with a feather or two\nknocked out of it; it was a runner, and my aunt saw herself in danger of\nbeing done out of about the only bird she’d hit during the present reign."
+    },
+    {
+      "id": 25,
+      "text": "Of course she wasn’t going to stand that; she followed it through bracken\nand brushwood, and when it took to the open country and started across a\nploughed field she jumped on to the shooting pony and went after it."
+    },
+    {
+      "id": 26,
+      "text": "The\nchase was a long one, and when my aunt at last ran the bird to a\nstandstill she was nearer home than she was to the shooting party; she\nhad left that some five miles behind her.”"
+    },
+    {
+      "id": 27,
+      "text": "“Rather a long run for a wounded pheasant,” snapped Amblecope."
+    },
+    {
+      "id": 28,
+      "text": "“The story rests on my aunt’s authority,” said Treddleford coldly, “and\nshe is local vice-president of the Young Women’s Christian Association."
+    },
+    {
+      "id": 29,
+      "text": "She trotted three miles or so to her home, and it was not till the middle\nof the afternoon that it was discovered that the lunch for the entire\nshooting party was in a pannier attached to the pony’s saddle."
+    },
+    {
+      "id": 30,
+      "text": "Anyway, she got her bird.”"
+    },
+    {
+      "id": 31,
+      "text": "“Some birds, of course, take a lot of killing,” said Amblecope; “so do\nsome fish."
+    },
+    {
+      "id": 32,
+      "text": "I remember once I was fishing in the Exe, lovely trout\nstream, lots of fish, though they don’t run to any great size—”"
+    },
+    {
+      "id": 33,
+      "text": "“One of them did,” announced Treddleford, with emphasis."
+    },
+    {
+      "id": 34,
+      "text": "“My uncle, the\nBishop of Southmolton, came across a giant trout in a pool just off the\nmain stream of the Exe near Ugworthy; he tried it with every kind of fly\nand worm every day for three weeks without an atom of success, and then\nFate intervened on his behalf."
+    },
+    {
+      "id": 35,
+      "text": "There was a low stone bridge just over\nthis pool, and on the last day of his fishing holiday a motor van ran\nviolently into the parapet and turned completely over; no one was hurt,\nbut part of the parapet was knocked away, and the entire load that the\nvan was carrying was pitched over and fell a little way into the pool."
+    },
+    {
+      "id": 36,
+      "text": "In a couple of minutes the giant trout was flapping and twisting on bare\nmud at the bottom of a waterless pool, and my uncle was able to walk down\nto him and fold him to his breast."
+    },
+    {
+      "id": 37,
+      "text": "The van-load consisted of\nblotting-paper, and every drop of water in that pool had been sucked up\ninto the mass of spilt cargo.”"
+    },
+    {
+      "id": 38,
+      "text": "There was silence for nearly half a minute in the smoking-room, and\nTreddleford began to let his mind steal back towards the golden road that\nled to Samarkand."
+    },
+    {
+      "id": 39,
+      "text": "Amblecope, however, rallied, and remarked in a rather\ntired and dispirited voice:"
+    },
+    {
+      "id": 40,
+      "text": "“Talking of motor accidents, the narrowest squeak I ever had was the\nother day, motoring with old Tommy Yarby in North Wales."
+    },
+    {
+      "id": 41,
+      "text": "Awfully good\nsort, old Yarby, thorough good sportsman, and the best—”"
+    },
+    {
+      "id": 42,
+      "text": "“It was in North Wales,” said Treddleford, “that my sister met with her\nsensational carriage accident last year."
+    },
+    {
+      "id": 43,
+      "text": "She was on her way to a\ngarden-party at Lady Nineveh’s, about the only garden-party that ever\ncomes to pass in those parts in the course of the year, and therefore a\nthing that she would have been very sorry to miss."
+    },
+    {
+      "id": 44,
+      "text": "She was driving a\nyoung horse that she’d only bought a week or two previously, warranted to\nbe perfectly steady with motor traffic, bicycles, and other common\nobjects of the roadside."
+    },
+    {
+      "id": 45,
+      "text": "The animal lived up to its reputation, and\npassed the most explosive of motor-bikes with an indifference that almost\namounted to apathy."
+    },
+    {
+      "id": 46,
+      "text": "However, I suppose we all draw the line somewhere,\nand this particular cob drew it at travelling wild beast shows."
+    },
+    {
+      "id": 47,
+      "text": "Of\ncourse my sister didn’t know that, but she knew it very distinctly when\nshe turned a sharp corner and found herself in a mixed company of camels,\npiebald horses, and canary-coloured vans."
+    },
+    {
+      "id": 48,
+      "text": "The dogcart was overturned in\na ditch and kicked to splinters, and the cob went home across country."
+    },
+    {
+      "id": 49,
+      "text": "Neither my sister nor the groom was hurt, but the problem of how to get\nto the Nineveh garden-party, some three miles distant, seemed rather\ndifficult to solve; once there, of course, my sister would easily find\nsome one to drive her home."
+    },
+    {
+      "id": 50,
+      "text": "‘I suppose you wouldn’t care for the loan of\na couple of my camels?’ the showman suggested, in humorous sympathy."
+    },
+    {
+      "id": 51,
+      "text": "‘I\nwould,’ said my sister, who had ridden camel-back in Egypt, and she\noverruled the objections of the groom, who hadn’t."
+    },
+    {
+      "id": 52,
+      "text": "She picked out two of\nthe most presentable-looking of the beasts and had them dusted and made\nas tidy as was possible at short notice, and set out for the Nineveh\nmansion."
+    },
+    {
+      "id": 53,
+      "text": "You may imagine the sensation that her small but imposing\ncaravan created when she arrived at the hall door."
+    },
+    {
+      "id": 54,
+      "text": "The entire\ngarden-party flocked up to gape."
+    },
+    {
+      "id": 55,
+      "text": "My sister was rather glad to slip down\nfrom her camel, and the groom was thankful to scramble down from his."
+    },
+    {
+      "id": 56,
+      "text": "Then young Billy Doulton, of the Dragoon Guards, who has been a lot at\nAden and thinks he knows camel-language backwards, thought he would show\noff by making the beasts kneel down in orthodox fashion."
+    },
+    {
+      "id": 57,
+      "text": "Unfortunately\ncamel words-of-command are not the same all the world over; these were\nmagnificent Turkestan camels, accustomed to stride up the stony terraces\nof mountain passes, and when Doulton shouted at them they went side by\nside up the front steps, into the entrance hall, and up the grand\nstaircase."
+    },
+    {
+      "id": 58,
+      "text": "The German governess met them just at the turn of the\ncorridor."
+    },
+    {
+      "id": 59,
+      "text": "The Ninevehs nursed her with devoted attention for weeks, and\nwhen I last heard from them she was well enough to go about her duties\nagain, but the doctor says she will always suffer from Hagenbeck heart.”"
+    },
+    {
+      "id": 60,
+      "text": "Amblecope got up from his chair and moved to another part of the room."
+    },
+    {
+      "id": 61,
+      "text": "Treddleford reopened his book and betook himself once more across The dragon-green, the luminous, the dark, the serpent-haunted sea."
+    },
+    {
+      "id": 62,
+      "text": "For a blessed half-hour he disported himself in imagination by the “gay\nAleppo-Gate,” and listened to the bird-voiced singing-man."
+    },
+    {
+      "id": 63,
+      "text": "Then the\nworld of to-day called him back; a page summoned him to speak with a\nfriend on the telephone."
+    },
+    {
+      "id": 64,
+      "text": "As Treddleford was about to pass out of the room he encountered\nAmblecope, also passing out, on his way to the billiard-room, where,\nperchance, some luckless wight might be secured and held fast to listen\nto the number of his attendances at the Grand Prix, with subsequent\nremarks on Newmarket and the Cambridgeshire."
+    },
+    {
+      "id": 65,
+      "text": "Amblecope made as if to\npass out first, but a new-born pride was surging in Treddleford’s breast\nand he waved him back."
+    },
+    {
+      "id": 66,
+      "text": "“I believe I take precedence,” he said coldly; “you are merely the club\nBore; I am the club Liar.”"
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Pathetic fallacy — rain outside, warmth inside"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Atmospheric contrast"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Unknown journey outcome"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows outcome is not literal migration"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Intrusive cold interrupts immersion"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Treddleford remains in club"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Icy breath interrupts reading"
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Imminent forced acquaintance"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Imminent forced conversation"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Dramatic irony — reader knows Amblecope will soon be unavoidable"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Imminent forced acquaintance"
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "End of immunity period"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "End of immunity"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Foreshadowing — end of immunity"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "End of immunity"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Inevitable confrontation with Amblecope"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "No escape from Amblecope"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Treddleford",
+          "element": "Imminent confrontation"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Treddleford",
+          "element": "Inevitable confrontation with Amblecope"
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Conversational ice-breaking with stranger"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows Amblecope's topic will soon be challenged"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Conversational ice-breaking with stranger"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Unpredictable stranger's remarks"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Dramatic irony — reader anticipates Treddleford's defensive reaction"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Unwanted attention from Amblecope"
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader expects Amblecope's boastful tone to escalate"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "distressing memories unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Desperate plea, foreshadows conflict"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Treddleford",
+          "element": "Dramatic irony — reader knows Amblecope will talk about the race anyway"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Distressing memories mentioned"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "unexplained past hinted"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Unspoken painful memory"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "Treddleford",
+          "element": "Foreshadowing — reader anticipates refusal to elaborate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Unexplained painful past"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "story withheld by other"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Amblecope",
+          "element": "None"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Tension about untold stories"
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows Amblecope's trivial interests will contrast with later tension"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader anticipates Amblecope's inability to shift focus to serious matters"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy — rain outside mirrors Amblecope's oppressive presence"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Abrupt interruption — outcome unclear"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Tension — secret record revealed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Dramatic irony — reader knows Amblecope's boast will be interrupted"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Abrupt interruption shifts power"
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unclear danger level"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Elderly person's shooting danger"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Potential for mishap"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Potential accidental harm"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Political consequence uncertainty"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Government Whip",
+          "element": "Dramatic irony — reader may anticipate danger, Whip is cautious"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Political concern over safety"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "narrator",
+          "element": "outcome of aunt's chase uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "my aunt",
+          "element": "Aunt may lose her only bird."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader knows Amblecope's fate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Aunt's unexpected pursuit"
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "aunt",
+          "element": "will she catch the pheasant"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "my aunt",
+          "element": "She risks much to chase bird."
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader anticipates comic outcome"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Chase across open field"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "my aunt",
+          "element": "She is far from party."
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Distance from party revealed"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Wounded pheasant's fate unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Dramatic irony — reader knows Amblecope's story will be interrupted"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Winged pheasant chase continues"
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — Treddleford's retort hints at future conflict"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Lunch missing — consequence uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Lunch forgotten on pony"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Foreshadowing — lunch mishap foreshadows further complications"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Missing lunch discovered late"
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Outcome of the uncle's fishing uncertain."
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Dramatic irony — reader knows Amblecope's story will be interrupted"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Treddleford's emphatic announcement hints at a revelation."
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Fate's intervention unknown."
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Uncle's fishing struggle foreshadows accident"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Bishop's persistent failure to catch trout."
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Consequence of accident unclear."
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Van accident threatens uncle's safety"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — impending accident aligns with reader's foreknowledge"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Accident disrupts the tranquil fishing scene."
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Giant trout outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Foreshadowing — trout's fate known to reader"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Giant trout retrieved unexpectedly"
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Blotting-paper consequence unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows the water is gone"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Water sucked into blotting paper"
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Tension broken, mind drifts"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Dramatic irony — reader anticipates Treddleford's retreat to imagination"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Tension broken by silence"
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unexpected topic shift"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — accident reference"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Amblecope attempts to redirect conversation"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Narrow escape foreshadowed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Dramatic irony — reader knows danger ahead"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Narrow escape story begins"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Interruption hints at story"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Dramatic irony — reader anticipates peril in story"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Abrupt interruption of story"
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "sister's accident outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Foreshadows accident; reader wants to warn sister."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Foreshadowing — accident outcome known"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "sister's carriage accident"
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "sister",
+          "element": "will she miss party?"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Only one party a year; reader desires to ensure attendance."
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Treddleford's sister",
+          "element": "Dramatic irony — reader knows accident happened"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "missing important party"
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "horse's reliability unknown"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford's sister",
+          "element": "Unreliable horse; reader anticipates danger."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Foreshadowing — horse's steadiness questioned"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "unreliable young horse"
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Unknown outcome with motorbike"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates danger for sister"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "sister",
+          "element": "foreshadowing — impending accident"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "sister",
+          "element": "unexpected wild beast show"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Sudden unexpected obstacle"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Line drawn at wild beasts"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "sister",
+          "element": "dramatic irony — reader knows danger is coming"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "cob's unpredictable behavior"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "sister",
+          "element": "Confrontation with wild animals"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Sister faces unexpected peril"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "sister",
+          "element": "dramatic irony — reader foresees chaos"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "sister",
+          "element": "sudden appearance of animals"
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "sister",
+          "element": "uncertain rescue options"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates sister's difficulty ahead."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "sister",
+          "element": "Dramatic irony — reader knows outcome is safe"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dogcart destroyed, transport lost"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "sister",
+          "element": "uncertain transportation solution"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "my sister",
+          "element": "No way to solve transport problem."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "sister",
+          "element": "Foreshadowing — reader anticipates difficulty"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "sister",
+          "element": "Distance to party, no transport"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "showman",
+          "element": "unexpected offer"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Showman offers camels; odd solution."
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "showman",
+          "element": "Dramatic irony — reader knows offer is not serious"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "showman",
+          "element": "Offering camels unexpectedly"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "sister",
+          "element": "uncertain camel ride"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "sister",
+          "element": "Dramatic irony — reader knows outcome is harmless but sister faces social awkwardness"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "riding camels to party"
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "sister",
+          "element": "outcome of arrival"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "sister",
+          "element": "Foreshadowing — reader anticipates social consequences of her choice"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "sister",
+          "element": "uncertain reception ahead"
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "unexpected arrival impact"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy (implied)"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "arrival causes sensation"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "garden-party reaction unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader anticipates trouble from camels."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Sister",
+          "element": "Dramatic irony — reader knows Amblecope's fate but not sister's embarrassment"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Unexpected attention on arrival"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Groom",
+          "element": "Foreshadowing — reader anticipates social awkwardness"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Billy Doulton",
+          "element": "outcome of showing off"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Camels' unpredictable reaction foreshadowed."
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Billy Doulton",
+          "element": "Dramatic irony — reader knows outcome of camel display"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Billy Doulton",
+          "element": "Trying to impress with camels"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Camels in the house — unpredictable outcome"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Billy Doulton",
+          "element": "Camels go indoors; danger imminent"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "German governess",
+          "element": "Foreshadowing — impending chaos"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Camels invade the house"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Governess appears — unknown intent"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "German governess",
+          "element": "About to be trampled"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "German governess",
+          "element": "Dramatic irony — reader knows outcome is disorderly"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Governess appears unexpectedly"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Governess’s health uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "German governess",
+          "element": "Pathetic fallacy — aftermath tension"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Governess’s health uncertain"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Return to Samarkand narrative"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Dramatic irony — reader knows outcome"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Return to Samarkand narrative"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Imaginative anticipation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Imaginative escape — partial foreknowledge"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Imaginative immersion"
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "summons to telephone call"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "Interruption of escape"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "summoned to speak urgently"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "encounter with Amblecope"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Dramatic irony — reader knows Amblecope's fate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "unlucky wight held captive"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Treddleford",
+          "element": "new-born pride conflict"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Treddleford",
+          "element": "Pride surges; tension rises"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "Social confrontation foreshadowed"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Treddleford",
+          "element": "new-born pride rising"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "social confrontation unknown outcome"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Amblecope",
+          "element": "Dramatic irony — reader knows Treddleford's pride will lead to confrontation"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Amblecope",
+          "element": "Tension over precedence"
+        }
+      }
+    }
+  }
+}

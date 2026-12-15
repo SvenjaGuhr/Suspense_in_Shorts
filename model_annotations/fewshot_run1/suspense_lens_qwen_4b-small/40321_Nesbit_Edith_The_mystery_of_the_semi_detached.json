@@ -1,0 +1,2545 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Edith Nesbit, THE MYSTERY OF THE SEMI-DETACHED | exported 2026-12-06T05:02:03.015Z | T1: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-06T05:01:20.533Z, 68/68 sentences ; T2: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-06T05:01:34.903Z, 68/68 sentences ; T3: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-06T05:01:49.891Z, 68/68 sentences ; T4: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-06T05:02:03.015Z, 68/68 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-06T05:02:03.015Z",
+  "author": "Edith Nesbit",
+  "title": "THE MYSTERY OF THE SEMI-DETACHED",
+  "runs": {
+    "t1": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-06T05:01:06.675Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-06T05:01:20.533Z",
+      "sentences_total": 68,
+      "sentences_annotated": 68,
+      "sentences_without_answer": [],
+      "requests": 23,
+      "seconds_per_request": 0.6
+    },
+    "t2": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-06T05:01:20.535Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-06T05:01:34.903Z",
+      "sentences_total": 68,
+      "sentences_annotated": 68,
+      "sentences_without_answer": [],
+      "requests": 23,
+      "seconds_per_request": 0.62
+    },
+    "t3": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-06T05:01:34.906Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-06T05:01:49.891Z",
+      "sentences_total": 68,
+      "sentences_annotated": 68,
+      "sentences_without_answer": [],
+      "requests": 23,
+      "seconds_per_request": 0.65
+    },
+    "t4": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-06T05:01:49.895Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-06T05:02:03.015Z",
+      "sentences_total": 68,
+      "sentences_annotated": 68,
+      "sentences_without_answer": [],
+      "requests": 23,
+      "seconds_per_request": 0.57
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "THE MYSTERY OF THE SEMI-DETACHED"
+    },
+    {
+      "id": 1,
+      "text": "He was waiting for her; he had been waiting an hour and a half in a dusty suburban lane, with a row of big elms on one side and some eligible building sites on the other--and far away to the south-west the twinkling yellow lights of the Crystal Palace."
+    },
+    {
+      "id": 2,
+      "text": "It was not quite like a country lane, for it had a pavement and lamp-posts, but it was not a bad place for a meeting all the same; and farther up, towards the cemetery, it was really quite rural, and almost pretty, especially in twilight."
+    },
+    {
+      "id": 3,
+      "text": "But twilight had long deepened into night, and still he waited."
+    },
+    {
+      "id": 4,
+      "text": "He loved her, and he was engaged to be married to her, with the complete disapproval of every reasonable person who had been consulted."
+    },
+    {
+      "id": 5,
+      "text": "And this half-clandestine meeting was to-night to take the place of the grudgingly sanctioned weekly interview--because a certain rich uncle was visiting at her house, and her mother was not the woman to acknowledge to a moneyed uncle, who might \"go off\" any day, a match so deeply ineligible as hers with him."
+    },
+    {
+      "id": 6,
+      "text": "So he waited for her, and the chill of an unusually severe May evening entered into his bones."
+    },
+    {
+      "id": 7,
+      "text": "The policeman passed him with but a surly response to his \"Good night.\""
+    },
+    {
+      "id": 8,
+      "text": "The bicyclists went by him like grey ghosts with fog-horns; and it was nearly ten o'clock, and she had not come."
+    },
+    {
+      "id": 9,
+      "text": "He shrugged his shoulders and turned towards his lodgings."
+    },
+    {
+      "id": 10,
+      "text": "His road led him by her house--desirable, commodious, semi-detached--and he walked slowly as he neared it."
+    },
+    {
+      "id": 11,
+      "text": "She might, even now, be coming out."
+    },
+    {
+      "id": 12,
+      "text": "But she was not."
+    },
+    {
+      "id": 13,
+      "text": "There was no sign of movement about the house, no sign of life, no lights even in the windows."
+    },
+    {
+      "id": 14,
+      "text": "And her people were not early people."
+    },
+    {
+      "id": 15,
+      "text": "He paused by the gate, wondering."
+    },
+    {
+      "id": 16,
+      "text": "Then he noticed that the front door was open--wide open--and the street lamp shone a little way into the dark hall."
+    },
+    {
+      "id": 17,
+      "text": "There was something about all this that did not please him--that scared him a little, indeed."
+    },
+    {
+      "id": 18,
+      "text": "The house had a gloomy and deserted air."
+    },
+    {
+      "id": 19,
+      "text": "It was obviously impossible that it harboured a rich uncle."
+    },
+    {
+      "id": 20,
+      "text": "The old man must have left early."
+    },
+    {
+      "id": 21,
+      "text": "In which case----"
+    },
+    {
+      "id": 22,
+      "text": "He walked up the path of patent-glazed tiles, and listened."
+    },
+    {
+      "id": 23,
+      "text": "No sign of life."
+    },
+    {
+      "id": 24,
+      "text": "He passed into the hall."
+    },
+    {
+      "id": 25,
+      "text": "There was no light anywhere."
+    },
+    {
+      "id": 26,
+      "text": "Where was everybody, and why was the front door open?"
+    },
+    {
+      "id": 27,
+      "text": "There was no one in the drawing-room, the dining-room and the study (nine feet by seven) were equally blank."
+    },
+    {
+      "id": 28,
+      "text": "Every one was out, evidently."
+    },
+    {
+      "id": 29,
+      "text": "But the unpleasant sense that he was, perhaps, not the first casual visitor to walk through that open door impelled him to look through the house before he went away and closed it after him."
+    },
+    {
+      "id": 30,
+      "text": "So he went upstairs, and at the door of the first bedroom he came to he struck a wax match, as he had done in the sitting-rooms."
+    },
+    {
+      "id": 31,
+      "text": "Even as he did so he felt that he was not alone."
+    },
+    {
+      "id": 32,
+      "text": "And he was prepared to see _something_; but for what he saw he was not prepared."
+    },
+    {
+      "id": 33,
+      "text": "For what he saw lay on the bed, in a white loose gown--and it was his sweetheart, and its throat was cut from ear to ear."
+    },
+    {
+      "id": 34,
+      "text": "He doesn't know what happened then, nor how he got downstairs and into the street; but he got out somehow, and the policeman found him in a fit, under the lamp-post at the corner of the street."
+    },
+    {
+      "id": 35,
+      "text": "He couldn't speak when they picked him up, and he passed the night in the police-cells, because the policeman had seen plenty of drunken men before, but never one in a fit."
+    },
+    {
+      "id": 36,
+      "text": "The next morning he was better, though still very white and shaky."
+    },
+    {
+      "id": 37,
+      "text": "But the tale he told the magistrate was convincing, and they sent a couple of constables with him to her house."
+    },
+    {
+      "id": 38,
+      "text": "There was no crowd about it as he had fancied there would be, and the blinds were not down."
+    },
+    {
+      "id": 39,
+      "text": "As he stood, dazed, in front of the door, it opened, and she came out."
+    },
+    {
+      "id": 40,
+      "text": "He held on to the door-post for support."
+    },
+    {
+      "id": 41,
+      "text": "\"_She's_ all right, you see,\" said the constable, who had found him under the lamp."
+    },
+    {
+      "id": 42,
+      "text": "\"I told you you was drunk, but you _would_ know best----\""
+    },
+    {
+      "id": 43,
+      "text": "When he was alone with her he told her--not all--for that would not bear telling--but how he had come into the commodious semi-detached, and how he had found the door open and the lights out, and that he had been into that long back room facing the stairs, and had seen something--in even trying to hint at which he turned sick and broke down and had to have brandy given him."
+    },
+    {
+      "id": 44,
+      "text": "\"But, my dearest,\" she said,"
+    },
+    {
+      "id": 45,
+      "text": "\"I dare say the house was dark, for we were all at the Crystal Palace with my uncle, and no doubt the door was open, for the maids _will_ run out if they're left."
+    },
+    {
+      "id": 46,
+      "text": "But you could not have been in that room, because I locked it when I came away, and the key was in my pocket."
+    },
+    {
+      "id": 47,
+      "text": "I dressed in a hurry and I left all my odds and ends lying about.\""
+    },
+    {
+      "id": 48,
+      "text": "\"I know,\""
+    },
+    {
+      "id": 49,
+      "text": "he said;"
+    },
+    {
+      "id": 50,
+      "text": "\"I saw a green scarf on a chair, and some long brown gloves, and a lot of hairpins and ribbons, and a prayer-book, and a lace handkerchief on the dressing-table."
+    },
+    {
+      "id": 51,
+      "text": "Why, I even noticed the almanack on the mantelpiece--October 21."
+    },
+    {
+      "id": 52,
+      "text": "At least it couldn't be that, because this is May."
+    },
+    {
+      "id": 53,
+      "text": "And yet it was."
+    },
+    {
+      "id": 54,
+      "text": "Your almanac is at October 21, isn't it?\""
+    },
+    {
+      "id": 55,
+      "text": "\"No, of course it isn't,\""
+    },
+    {
+      "id": 56,
+      "text": "she said, smiling rather anxiously;"
+    },
+    {
+      "id": 57,
+      "text": "\"but all the other things were just as you say."
+    },
+    {
+      "id": 58,
+      "text": "You must have had a dream, or a vision, or something.\""
+    },
+    {
+      "id": 59,
+      "text": "He was a very ordinary, commonplace, City young man, and he didn't believe in visions, but he never rested day or night till he got his sweetheart and her mother away from that commodious semi-detached, and settled them in a quite distant suburb."
+    },
+    {
+      "id": 60,
+      "text": "In the course of the removal he incidentally married her, and the mother went on living with them."
+    },
+    {
+      "id": 61,
+      "text": "His nerves must have been a good bit shaken, because he was very queer for a long time, and was always inquiring if any one had taken the desirable semi-detached; and when an old stockbroker with a family took it, he went the length of calling on the old gentleman and imploring him by all that he held dear, not to live in that fatal house."
+    },
+    {
+      "id": 62,
+      "text": "\"Why?\""
+    },
+    {
+      "id": 63,
+      "text": "said the stockbroker, not unnaturally."
+    },
+    {
+      "id": 64,
+      "text": "And then he got so vague and confused, between trying to tell why and trying not to tell why, that the stockbroker showed him out, and thanked his God he was not such a fool as to allow a lunatic to stand in the way of his taking that really remarkably cheap and desirable semi-detached residence."
+    },
+    {
+      "id": 65,
+      "text": "Now the curious and quite inexplicable part of this story is that when she came down to breakfast on the morning of the 22nd of October she found him looking like death, with the morning paper in his hand."
+    },
+    {
+      "id": 66,
+      "text": "He caught hers--he couldn't speak, and pointed to the paper."
+    },
+    {
+      "id": 67,
+      "text": "And there she read that on the night of the 21st a young lady, the stockbroker's daughter, had been found, with her throat cut from ear to ear, on the bed in the long back bedroom facing the stairs of that desirable semi-detached."
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Waiting duration unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He waits hours for her"
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Lane setting ambiguous"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Meeting in rural lane"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "Still waiting at night"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "He",
+          "element": "Foreshadowing — waiting in dark lane"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "Still waiting in the dark"
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Engaged despite disapproval"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "He",
+          "element": "Dramatic irony — reader knows engagement is doomed"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "He",
+          "element": "Engaged to be married"
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Her mother",
+          "element": "Uncle may leave any day"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "He",
+          "element": "Foreshadowing — engagement disapproved by society"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Uncle might go off any day"
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "He",
+          "element": "Her arrival uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "He",
+          "element": "Foreshadowing — anticipation of delay"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "She hasn't come yet"
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "He",
+          "element": "Policeman's response unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "He",
+          "element": "Dramatic irony — reader knows outcome but character feels rejection"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "He",
+          "element": "Policeman ignores him"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "He",
+          "element": "She will not come — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 4,
+          "character": "He",
+          "element": "Foreshadowing — growing unease about her absence"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "She still hasn't come"
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "He",
+          "element": "Shrug — emotional uncertainty"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He shrugs and turns away"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "Approach to her house — unknown outcome"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Approaching her house"
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "She might be coming — outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "She might be coming out"
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "She is not present — unknown outcome"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "He",
+          "element": "She not coming; danger imminent"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "She is not there"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "No signs of life — total absence of activity"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "He",
+          "element": "No life in house; door open"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "No signs of life at house"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Her people are not early — social background uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "He",
+          "element": "People not early; danger possible"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Her family is late"
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "Front door open — unknown cause"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "He",
+          "element": "Door open; danger possible"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "He",
+          "element": "Foreshadowing — open door suggests intrusion"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He pauses by the gate"
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "Door open — intrusion possible"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Front door wide open; house empty"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "He",
+          "element": "Pathetic fallacy — lamp shining into hall evokes unease"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Front door is open"
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Unusual situation — source unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "House deserted; something wrong"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "He",
+          "element": "Dramatic irony — reader knows outcome is tragic but he feels dread"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Something feels wrong"
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "House deserted and gloomy"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "He",
+          "element": "Door open; house deserted"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — deserted air implies danger"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "House feels deserted and gloomy"
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Uncle not present — contradiction to prior belief"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Rich uncle impossible"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Dramatic irony — reader knows uncle is absent, but character assumes presence"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Rich uncle unlikely here"
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "Old man left early — timeline uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "Uncle left early; door open"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — early departure hints at hidden events"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Uncle left early"
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Uncertain outcome of situation"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "He",
+          "element": "Uncle left early; murder likely"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Uncertain situation begins"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Listening for signs of life"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "He",
+          "element": "No one at home; danger present"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "He listens carefully"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Hughie",
+          "element": "No life detected"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "He",
+          "element": "No life in house; murder possible"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "No life detected"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Front door open — cause unknown"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "He",
+          "element": "Door open, no light"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "He",
+          "element": "Foreshadowing — reader knows front door open signals disturbance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "Front door is open"
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "No light — source and reason uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "No light anywhere"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "He",
+          "element": "Pathetic fallacy — dark hall evokes unease"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "No lights in house"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Everyone missing — explanation absent"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Door open, everyone gone"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "Dramatic irony — reader knows the outcome is tragic but character feels uncertainty"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "Everyone missing"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "No one in key rooms"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "He",
+          "element": "Sees empty rooms; knows murder likely"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "He",
+          "element": "Foreshadowing — reader knows the house is haunted but character feels unease"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "No one in the rooms"
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "All out — no one present"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "He",
+          "element": "All out; door open; no one home"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "He",
+          "element": "Dramatic irony — reader knows the house is dangerous but character feels growing dread"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Everyone is out"
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Unseen visitor possible"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "He",
+          "element": "Fears intruder; wants to warn himself"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "He",
+          "element": "Pathetic fallacy — reader senses danger in the house, character feels increasing anxiety"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "Uncomfortable visitor"
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "Wax match struck — unknown presence"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "He",
+          "element": "Sees open door; knows danger near"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 3,
+          "character": "He",
+          "element": "Foreshadowing — reader knows outcome is ominous but not yet revealed"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Wax match struck in dark room"
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Feeling of being watched — unknown observer"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "He",
+          "element": "Feels presence; knows something is wrong"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "He",
+          "element": "Dramatic irony — reader knows presence is not human but feels his terror"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Feeling not alone in house"
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "Unexpected sight — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 4,
+          "character": "He",
+          "element": "Sees body; knows murder occurred"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "He",
+          "element": "Foreshadowing confirmed — reader anticipates horror but sees only what is not what it seems"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Unexpected sight revealed"
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "He",
+          "element": "Sweetheart dead; murder unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "He",
+          "element": "Sees girlfriend dead"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows the outcome but character feels horror"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "He",
+          "element": "His sweetheart is dead"
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "Fits; unconscious state"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "He",
+          "element": "Falls into fit after seeing body"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Foreshadowing confirmed — reader knows the violence and trauma"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "He is found in a fit"
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Police cells; no explanation"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "He",
+          "element": "Cannot speak in police cells"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — reader senses the trauma through physical collapse"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "He can't speak"
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Recovery from shock unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Visit to house uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Blinds up — reason unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "He",
+          "element": "She emerges unexpectedly"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Woman",
+          "element": "She comes out unexpectedly"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Holds door-post for support"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "He",
+          "element": "Holding on to door-post"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Constable",
+          "element": "She is safe — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Constable",
+          "element": "She's all right"
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Drunk accusation unresolved"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "He accuses her of drunkenness"
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Revelation of discovery"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "He",
+          "element": "Dramatic irony — reader knows the outcome is death but He feels horror at the revelation"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "He reveals horror of discovery"
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "She",
+          "element": "Emotional response to truth"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "She",
+          "element": "Foreshadowing — reader knows the outcome but feels her concern"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "She",
+          "element": "She responds gently"
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "She",
+          "element": "Door open explanation unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "She",
+          "element": "Door open explained away"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "She",
+          "element": "Dramatic irony — reader knows the house was dark but she believes it was open"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "She",
+          "element": "Door was open at Crystal Palace"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "She",
+          "element": "Room locked contradiction"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "She",
+          "element": "Room locked; key in pocket"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "She",
+          "element": "Foreshadowing confirmed — reader knows the room was locked but she claims it was open"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "She",
+          "element": "Room locked and key in pocket"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "She",
+          "element": "Odds and ends left unattended"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "She",
+          "element": "Odd items left behind"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy — reader senses unease in her hurried actions"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "She",
+          "element": "Left belongings behind"
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Green scarf discovered"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader knows body missing; cannot warn her"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "He mentions a green scarf"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Gloves and hairpins found"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader knows body missing; cannot warn her"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "He confirms seeing items"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Prayer-book and handkerchief revealed"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader sees murder details; cannot warn her"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — reader knows the items are evidence of a murder"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Strange items found in room"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Almanack shows wrong date"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Almanac shows wrong date"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows the murder occurred on October 21, but the date is wrong in the story world"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Hughie",
+          "element": "Almanack shows wrong date"
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Date inconsistency revealed"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "May vs October date conflict"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Foreshadowing confirmed — reader knows the date is impossible, yet the narrative implies a timeline error"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Hughie",
+          "element": "Contradiction in season"
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Contradiction confirmed"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Date contradiction revealed"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — reader senses contradiction, and the world feels unstable despite knowing the outcome"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Hughie",
+          "element": "Date discrepancy confirmed"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "She",
+          "element": "Almanac date mismatch"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Almanac shows wrong date"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "She",
+          "element": "Dramatic irony — reader knows the almanac is falsified"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "She",
+          "element": "Almanac date mismatch"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "She",
+          "element": "Denial of almanac date"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Almanac is wrong date"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "She",
+          "element": "Dramatic irony — reader knows the date is wrong"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "She",
+          "element": "Denies almanac date"
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "She",
+          "element": "Anxious smile reveals uncertainty"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "She smiles anxiously"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "She",
+          "element": "Foreshadowing confirmed — reader senses inconsistency"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "She",
+          "element": "Smiling anxiously"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Almanac discrepancy unresolved"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader knows murder occurred; cannot warn her"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "He",
+          "element": "She claims the dream was real"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Dream or vision claimed"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader knows almanac is wrong; cannot warn her"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "He",
+          "element": "Doubt about the vision"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Reality vs. illusion conflict"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader knows house is cursed; cannot warn her"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Must leave the house immediately"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Marriage during removal — unexpected and unexplained"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He married her during removal"
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Living in fatal house — outcome and consequences uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Stockbroker",
+          "element": "Dramatic irony — reader knows the house is fatal but stockbroker doesn't"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "He calls on stockbroker to stop living there"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Reason for avoidance — cause unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Stockbroker",
+          "element": "Foreshadowing — reader knows the outcome is tragic"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Stockbroker",
+          "element": "Unclear motive — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Stockbroker",
+          "element": "Knows murder happened; cannot warn him"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Stockbroker",
+          "element": "Dramatic irony — reader knows the house is fatal but stockbroker hides it"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "stockbroker",
+          "element": "Stockbroker questions motive"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Stockbroker",
+          "element": "Why refuse house — reason hidden"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Stockbroker",
+          "element": "Hides truth of murder; cannot stop it"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Stockbroker",
+          "element": "Foreshadowing confirmed — reader knows the house is deadly and stockbroker is anxious"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "stockbroker",
+          "element": "Stockbroker confused and vague"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Almanac date mismatch — past event uncertain"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Murderer found in paper; reader knows truth, cannot intervene"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Hughie",
+          "element": "Dramatic irony — reader knows the murder occurred but Hughie is terrified"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "She finds him looking like death"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Paper reveals murder"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "She",
+          "element": "Sees body in back room"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "He",
+          "element": "Dramatic irony — reader knows the outcome but feels his anguish"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "He catches hers, can't speak"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Murder details confirmed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Resolution — no gap remains"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "She",
+          "element": "Foreshadowing confirmed — reader knows the outcome and feels her horror"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "She",
+          "element": "Body found, throat cut"
+        }
+      }
+    }
+  }
+}

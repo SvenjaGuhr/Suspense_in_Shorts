@@ -1,0 +1,4921 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Karen Anderson, The Piebald Hippogriff | exported 2026-12-07T09:19:00.905Z | T1: mistralai/mistral-small-3.2-24b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T08:51:18.815Z, 134/134 sentences ; T2: mistralai/mistral-small-3.2-24b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T08:54:34.499Z, 134/134 sentences ; T3: mistralai/mistral-small-3.2-24b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T08:57:33.428Z, 134/134 sentences ; T4: mistralai/mistral-small-3.2-24b-instruct-q8 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T09:19:00.905Z, 134/134 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-07T09:19:00.905Z",
+  "author": "Karen Anderson",
+  "title": "The Piebald Hippogriff",
+  "runs": {
+    "t1": {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T08:38:29.384Z",
+      "model_file": "Mistral-Small-3.2-24B-Instruct-2506-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "status": "completed",
+      "finished": "2026-12-07T08:51:18.815Z",
+      "sentences_total": 134,
+      "sentences_annotated": 134,
+      "sentences_without_answer": [],
+      "requests": 52,
+      "seconds_per_request": 14.8
+    },
+    "t2": {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T08:51:18.818Z",
+      "model_file": "Mistral-Small-3.2-24B-Instruct-2506-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "status": "completed",
+      "finished": "2026-12-07T08:54:34.499Z",
+      "sentences_total": 134,
+      "sentences_annotated": 134,
+      "sentences_without_answer": [],
+      "requests": 46,
+      "seconds_per_request": 4.25
+    },
+    "t3": {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T08:54:34.501Z",
+      "model_file": "Mistral-Small-3.2-24B-Instruct-2506-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "status": "completed",
+      "finished": "2026-12-07T08:57:33.428Z",
+      "sentences_total": 134,
+      "sentences_annotated": 134,
+      "sentences_without_answer": [],
+      "requests": 45,
+      "seconds_per_request": 3.98
+    },
+    "t4": {
+      "model": "mistralai/mistral-small-3.2-24b-instruct-q8",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1240",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T08:57:33.430Z",
+      "model_file": "Mistral-Small-3.2-24B-Instruct-2506-Q8_0.gguf",
+      "quantization": "Q8_0",
+      "request_timeout_s": 300,
+      "status": "completed",
+      "finished": "2026-12-07T09:19:00.905Z",
+      "sentences_total": 134,
+      "sentences_annotated": 134,
+      "sentences_without_answer": [],
+      "requests": 56,
+      "seconds_per_request": 22.99
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "The Piebald Hippogriff"
+    },
+    {
+      "id": 1,
+      "text": "The edge of the world is fenced off stoutly enough, but the fence isn't\n\nmade that will stop a boy."
+    },
+    {
+      "id": 2,
+      "text": "Johnny tossed his pack and coil of rope over\n\nit and started climbing."
+    },
+    {
+      "id": 3,
+      "text": "The top three strands were barbed wire."
+    },
+    {
+      "id": 4,
+      "text": "He\n\ncaught his shirt as he went over, and had to stop for a moment to ease\n\nhimself off."
+    },
+    {
+      "id": 5,
+      "text": "Then he dropped lightly to the grass on the other side."
+    },
+    {
+      "id": 6,
+      "text": "The pack had landed in a clump of white clover."
+    },
+    {
+      "id": 7,
+      "text": "A cloud of disturbed\n\nbees hung above, and he snatched it away quickly lest they should notice\n\nthe honeycomb inside."
+    },
+    {
+      "id": 8,
+      "text": "For a minute he stood still, looking out over the edge."
+    },
+    {
+      "id": 9,
+      "text": "This was\n\ndifferent from looking through the fence, and when he moved it was\n\nslowly."
+    },
+    {
+      "id": 10,
+      "text": "He eased himself to the ground where a corner of rock rose clear\n\nof the thick larkspur and lay on his belly, the stone hard and cool\n\nunder his chin, and looked down."
+    },
+    {
+      "id": 11,
+      "text": "The granite cliff curved away out of sight, and he couldn't see if it\n\nhad a foot."
+    },
+    {
+      "id": 12,
+      "text": "He saw only endless blue, beyond, below, and on both sides."
+    },
+    {
+      "id": 13,
+      "text": "Clouds passed slowly."
+    },
+    {
+      "id": 14,
+      "text": "Directly beneath him there was a ledge covered with long grass where\n\nclusters of stars bloomed on tall, slender stalks."
+    },
+    {
+      "id": 15,
+      "text": "He uncoiled his rope and found a stout beech tree not too close to the\n\nedge."
+    },
+    {
+      "id": 16,
+      "text": "Doubling the rope around the bole, he tied one end around his\n\nwaist, slung the pack on his back, and belayed himself down the cliff."
+    },
+    {
+      "id": 17,
+      "text": "Pebbles clattered, saxifrage brushed his arms and tickled his ears; once\n\nhe groped for a hold with his face in a patch of rustling ferns."
+    },
+    {
+      "id": 18,
+      "text": "The climb was hard, but not too much."
+    },
+    {
+      "id": 19,
+      "text": "Less than half an hour later he\n\nwas stretched out on the grass with stars nodding about him."
+    },
+    {
+      "id": 20,
+      "text": "They had a\n\nsharp, gingery smell."
+    },
+    {
+      "id": 21,
+      "text": "He lay in the cool shadow of the world's edge for\n\na while, eating apples and honeycomb from his pack."
+    },
+    {
+      "id": 22,
+      "text": "When he was finished\n\nhe licked the honey off his fingers and threw the apple cores over,\n\nwatching them fall into the blue."
+    },
+    {
+      "id": 23,
+      "text": "Little islands floated along, rocking gently in air eddies."
+    },
+    {
+      "id": 24,
+      "text": "Sunlight\n\nflashed on glossy leaves of bushes growing there."
+    },
+    {
+      "id": 25,
+      "text": "When an island drifted\n\ninto the shadow of the cliff, the blossoming stars shone out."
+    },
+    {
+      "id": 26,
+      "text": "Beyond the\n\nshadows, deep in the light-filled gulf, he saw the hippogriffs at play."
+    },
+    {
+      "id": 27,
+      "text": "* * * * *\n\n\n\nThere were dozens of them, frisking and cavorting in the air."
+    },
+    {
+      "id": 28,
+      "text": "He gazed\n\nat them full of wonder."
+    },
+    {
+      "id": 29,
+      "text": "They pretended to fight, stooped at one another,\n\nsoared off in long spirals to stoop and soar and stoop again."
+    },
+    {
+      "id": 30,
+      "text": "One\n\nflashed by him, a golden palomino that shone like polished wood."
+    },
+    {
+      "id": 31,
+      "text": "The\n\nwind whistled in its wings."
+    },
+    {
+      "id": 32,
+      "text": "Away to the left, the cliff fell back in a wide crescent, and nearly\n\nopposite him a river tumbled over the edge."
+    },
+    {
+      "id": 33,
+      "text": "A pool on a ledge beneath\n\ncaught most of the water, and there were hippogriffs drinking."
+    },
+    {
+      "id": 34,
+      "text": "One side\n\nof the broad pool was notched."
+    },
+    {
+      "id": 35,
+      "text": "The overflow fell sheer in a white plume\n\nblown sideways by the wind."
+    },
+    {
+      "id": 36,
+      "text": "As the sun grew hotter, the hippogriffs began to settle and browse on\n\nthe islands that floated past."
+    },
+    {
+      "id": 37,
+      "text": "Not far below, he noticed, a dozen or so\n\nstood drowsily on an island that was floating through the cliff's shadow\n\ntoward his ledge."
+    },
+    {
+      "id": 38,
+      "text": "It would pass directly below him."
+    },
+    {
+      "id": 39,
+      "text": "With a sudden resolution, Johnny jerked his rope down from the tree\n\nabove and tied the end to a projecting knob on the cliff."
+    },
+    {
+      "id": 40,
+      "text": "Slinging on\n\nhis pack again, he slid over the edge and down the rope."
+    },
+    {
+      "id": 41,
+      "text": "The island was already passing."
+    },
+    {
+      "id": 42,
+      "text": "The end of the rope trailed through the\n\ngrass."
+    },
+    {
+      "id": 43,
+      "text": "He slithered down and cut a piece off his line."
+    },
+    {
+      "id": 44,
+      "text": "It was barely long enough after he had tied a noose in the end."
+    },
+    {
+      "id": 45,
+      "text": "He\n\nlooked around at the hippogriffs."
+    },
+    {
+      "id": 46,
+      "text": "They had shied away when he dropped\n\nonto the island, but now they stood still, watching him warily."
+    },
+    {
+      "id": 47,
+      "text": "Johnny started to take an apple out of his pack, then changed his mind\n\nand took a piece of honeycomb."
+    },
+    {
+      "id": 48,
+      "text": "He broke off one corner and tossed it\n\ntoward them."
+    },
+    {
+      "id": 49,
+      "text": "They fluttered their wings and backed off a few steps, then\n\nstood still again."
+    },
+    {
+      "id": 50,
+      "text": "Johnny sat down to wait."
+    },
+    {
+      "id": 51,
+      "text": "They were mostly chestnuts and blacks, and some\n\nhad white stockings."
+    },
+    {
+      "id": 52,
+      "text": "One was piebald."
+    },
+    {
+      "id": 53,
+      "text": "That was the one which, after a\n\nwhile, began edging closer to where the honeycomb had fallen."
+    },
+    {
+      "id": 54,
+      "text": "Johnny sat\n\nvery still."
+    },
+    {
+      "id": 55,
+      "text": "* * * * *\n\n\n\nThe piebald sniffed at the honeycomb, then jerked up its head to watch\n\nhim suspiciously."
+    },
+    {
+      "id": 56,
+      "text": "He didn't move."
+    },
+    {
+      "id": 57,
+      "text": "After a moment it took the honeycomb."
+    },
+    {
+      "id": 58,
+      "text": "When he threw another bit, the piebald hippogriff wheeled away, but\n\nreturned almost at once and ate it."
+    },
+    {
+      "id": 59,
+      "text": "Johnny tossed a third piece only a\n\nfew yards from where he was sitting."
+    },
+    {
+      "id": 60,
+      "text": "It was bigger than the others, and the hippogriff had to bite it in two."
+    },
+    {
+      "id": 61,
+      "text": "When the hippogriff bent its head to take the rest Johnny was on his\n\nfeet instantly, swinging his lariat."
+    },
+    {
+      "id": 62,
+      "text": "He dropped the noose over the\n\nhippogriff's head."
+    },
+    {
+      "id": 63,
+      "text": "For a moment the animal was too startled to do\n\nanything; then Johnny was on its back, clinging tight."
+    },
+    {
+      "id": 64,
+      "text": "The piebald hippogriff leaped into the air, and Johnny clamped his legs\n\nabout convulsed muscles."
+    },
+    {
+      "id": 65,
+      "text": "Pinions whipped against his knees and wind\n\nblasted his eyes."
+    },
+    {
+      "id": 66,
+      "text": "The world tilted; they were rushing downward."
+    },
+    {
+      "id": 67,
+      "text": "His\n\nknees pressed the sockets of the enormous wings."
+    },
+    {
+      "id": 68,
+      "text": "The distant ramparts of the world swung madly, and he seemed to fall\n\nupward, away from the sun that suddenly glared under the hippogriff's\n\ntalons."
+    },
+    {
+      "id": 69,
+      "text": "He forced his knees under the roots of the beating wings and dug\n\nheels into prickling hair."
+    },
+    {
+      "id": 70,
+      "text": "A sob caught his breath and he clenched his\n\nteeth."
+    },
+    {
+      "id": 71,
+      "text": "The universe righted itself about him for a moment and he pulled breath\n\ninto his lungs."
+    },
+    {
+      "id": 72,
+      "text": "Then they plunged again."
+    },
+    {
+      "id": 73,
+      "text": "Wind searched under his shirt."
+    },
+    {
+      "id": 74,
+      "text": "Once he looked down."
+    },
+    {
+      "id": 75,
+      "text": "After that he kept his eyes on the flutter of the\n\nfeather-mane."
+    },
+    {
+      "id": 76,
+      "text": "* * * * *\n\n\n\nA jolt sent him sliding backward."
+    },
+    {
+      "id": 77,
+      "text": "He clutched the rope with slippery\n\nfingers."
+    },
+    {
+      "id": 78,
+      "text": "The wings missed a beat and the hippogriff shook its head as\n\nthe rope momentarily checked its breath."
+    },
+    {
+      "id": 79,
+      "text": "It tried to fly straight up,\n\nlost way, and fell stiff-winged."
+    },
+    {
+      "id": 80,
+      "text": "The long muscles stretched under him as\n\nit arched its back, then bunched when it kicked straight out behind."
+    },
+    {
+      "id": 81,
+      "text": "The\n\nviolence loosened his knees and he trembled with fatigue, but he wound\n\nthe rope around his wrists and pressed his forehead against whitened\n\nknuckles."
+    },
+    {
+      "id": 82,
+      "text": "Another kick, and another."
+    },
+    {
+      "id": 83,
+      "text": "Johnny dragged at the rope."
+    },
+    {
+      "id": 84,
+      "text": "The tense wings flailed, caught air, and brought the hippogriff upright\n\nagain."
+    },
+    {
+      "id": 85,
+      "text": "The rope slackened and he heard huge gasps."
+    },
+    {
+      "id": 86,
+      "text": "Sunlight was hot on\n\nhim again and a drop of sweat crawled down his temple."
+    },
+    {
+      "id": 87,
+      "text": "It tickled."
+    },
+    {
+      "id": 88,
+      "text": "He\n\nloosened one hand to dab at the annoyance."
+    },
+    {
+      "id": 89,
+      "text": "A new twist sent him sliding\n\nand he grabbed the rope."
+    },
+    {
+      "id": 90,
+      "text": "The tickle continued until he nearly screamed."
+    },
+    {
+      "id": 91,
+      "text": "He no longer dared let go."
+    },
+    {
+      "id": 92,
+      "text": "Another tickle developed beside the first."
+    },
+    {
+      "id": 93,
+      "text": "He\n\nscrubbed his face against the coarse fibre of the rope; the relief was\n\nlike a world conquered."
+    },
+    {
+      "id": 94,
+      "text": "Then they glided in a steady spiral that carried them upward with\n\nscarcely a feather's motion."
+    },
+    {
+      "id": 95,
+      "text": "When the next plunge came Johnny was ready\n\nfor it and leaned back until the hippogriff arched its neck, trying to\n\nfree itself from the pressure on its windpipe."
+    },
+    {
+      "id": 96,
+      "text": "Half choked, it glided\n\nagain, and Johnny gave it breath."
+    },
+    {
+      "id": 97,
+      "text": "They landed on one of the little islands."
+    },
+    {
+      "id": 98,
+      "text": "The hippogriff drooped its\n\nhead and wings, trembling."
+    },
+    {
+      "id": 99,
+      "text": "He took another piece of honeycomb from his pack and tossed it to the\n\nground where the hippogriff could reach it easily."
+    },
+    {
+      "id": 100,
+      "text": "While it ate he\n\nstroked it and talked to it."
+    },
+    {
+      "id": 101,
+      "text": "When he dismounted the hippogriff took\n\nhoneycomb from his hand."
+    },
+    {
+      "id": 102,
+      "text": "He stroked its neck, breathing the sweet warm\n\nfeathery smell, and laughed aloud when it snuffled the back of his neck."
+    },
+    {
+      "id": 103,
+      "text": "Tying the rope into a sort of hackamore, he mounted again and rode the\n\nhippogriff to the pool below the thunder and cold spray of the\n\nwaterfall."
+    },
+    {
+      "id": 104,
+      "text": "He took care that it did not drink too much."
+    },
+    {
+      "id": 105,
+      "text": "When he ate some\n\napples for his lunch, the hippogriff ate the cores."
+    },
+    {
+      "id": 106,
+      "text": "Afterward he rode to one of the drifting islands and let his mount\n\ngraze."
+    },
+    {
+      "id": 107,
+      "text": "For a while he kept by its side, making much of it."
+    },
+    {
+      "id": 108,
+      "text": "With his\n\nfingers, he combed out the soft flowing plumes of its mane, and examined\n\nits hoofs and the sickle-like talons of the forelegs."
+    },
+    {
+      "id": 109,
+      "text": "He saw how the\n\nsmooth feathers on its forequarters became finer and finer until he\n\ncould scarcely see where the hair on the hindquarters began."
+    },
+    {
+      "id": 110,
+      "text": "Delicate\n\nfeathers covered its head."
+    },
+    {
+      "id": 111,
+      "text": "The island glided further and further away from the cliffs, and he\n\nwatched the waterfall dwindle away to a streak and disappear."
+    },
+    {
+      "id": 112,
+      "text": "After a\n\nwhile he fell asleep."
+    },
+    {
+      "id": 113,
+      "text": "* * * * *\n\n\n\nHe woke with a start, suddenly cold: the setting sun was below his\n\nisland."
+    },
+    {
+      "id": 114,
+      "text": "The feathery odor was still on his hands."
+    },
+    {
+      "id": 115,
+      "text": "He looked around for\n\nthe hippogriff and saw it sniffing at his pack."
+    },
+    {
+      "id": 116,
+      "text": "When it saw him move, it trotted up to him with an expectant air."
+    },
+    {
+      "id": 117,
+      "text": "He\n\nthrew his arms about the great flat-muscled neck and pressed his face\n\nagainst the warm feathers, with a faint sense of embarrassment at\n\nfeeling tears in his eyes."
+    },
+    {
+      "id": 118,
+      "text": "\"Good old Patch,\" he said, and got his pack."
+    },
+    {
+      "id": 119,
+      "text": "He shared the last piece of\n\nhoneycomb with his hippogriff and watched the sun sink still further."
+    },
+    {
+      "id": 120,
+      "text": "The clouds were turning red."
+    },
+    {
+      "id": 121,
+      "text": "\"Let's go see those clouds,\" Johnny said."
+    },
+    {
+      "id": 122,
+      "text": "He mounted the piebald\n\nhippogriff and they flew off, up through the golden air to the sunset\n\nclouds."
+    },
+    {
+      "id": 123,
+      "text": "There they stopped and Johnny dismounted on the highest cloud of\n\nall, stood there as it turned slowly gray, and looked into dimming\n\ndepths."
+    },
+    {
+      "id": 124,
+      "text": "When he turned to look at the world, he saw only a wide smudge\n\nof darkness spread in the distance."
+    },
+    {
+      "id": 125,
+      "text": "The cloud they were standing on turned silver."
+    },
+    {
+      "id": 126,
+      "text": "Johnny glanced up and saw\n\nthe moon, a crescent shore far above."
+    },
+    {
+      "id": 127,
+      "text": "He ate an apple and gave one to his hippogriff."
+    },
+    {
+      "id": 128,
+      "text": "While he chewed he gazed\n\nback at the world."
+    },
+    {
+      "id": 129,
+      "text": "When he finished his apple, he was about to toss the\n\ncore to the hippogriff, but stopped himself and carefully took out the\n\nseeds first."
+    },
+    {
+      "id": 130,
+      "text": "With the seeds in his pocket, he mounted again."
+    },
+    {
+      "id": 131,
+      "text": "He took a deep breath."
+    },
+    {
+      "id": 132,
+      "text": "\"Come on, Patch,\" he said."
+    },
+    {
+      "id": 133,
+      "text": "\"Let's homestead the\n\nmoon.\""
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Boy's determination"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Boy might climb"
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Climbing the fence"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows Johnny will reach the moon"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny climbing fence"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Barbed wire danger"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Obstacle"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny might get hurt"
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Bees might notice"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Bees might attack"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Looking over edge"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Looking over edge"
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Unknown landscape"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader knows cliff is dangerous"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny is cautious"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Unknown landscape"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader knows cliff is dangerous"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny is cautious"
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Cliff's safety unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader knows cliff is dangerous"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny can't see"
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny's safety"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Climbing down cliff"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader knows cliff danger"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Climbing down cliff"
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Climbing down cliff"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader knows cliff danger"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Climbing down cliff"
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Islands floating"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriffs at play"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny sees hippogriffs"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows hippogriffs will be important"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs at play"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "River's impact unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs approaching ledge"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs approaching"
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriffs passing directly"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs approaching"
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's sudden action"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's sudden action"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's descent risky"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny sliding down"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Island passing quickly"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny may miss island"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Island passing quickly"
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader knows rope barely long enough"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs' reaction unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs wary"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriffs' reaction unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Will the hippogriffs accept"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriffs' next move"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Will the hippogriffs accept"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Piebald hippogriff approaches"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Piebald hippogriff approaching"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foreshadowing — piebald hippogriff"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Piebald hippogriff"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Piebald's reaction unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny's stillness may scare hippogriff"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny is waiting"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Piebald's next move"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Hippogriff may flee"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Piebald hippogriff is suspicious"
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Piebald's reaction unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny's stillness may scare hippogriff"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny is waiting"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff may flee"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Will the hippogriff eat?"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's behavior uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Will the hippogriff return?"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff's reaction unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Will the hippogriff eat?"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff's reaction"
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Will he catch"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader anticipates capture"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's sudden move"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Will he succeed"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Reader fears capture failure"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Will he succeed?"
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's control uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's safety at risk"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny on hippogriff"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's ability to stay"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's safety at risk"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny clinging tight"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's ability to stay"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's safety at risk"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Wind blasting eyes"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertainty of flight"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's descent"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Rushing downward"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's descent"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Knees pressed"
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertainty of flight"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's descent"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Swinging madly"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Clinging to hippogriff"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's struggle to control"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's struggle"
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Struggling to breathe"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's fear of falling"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's struggle"
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Momentary relief"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's relief temporary"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny's struggle"
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Unpredictable flight"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's life at risk"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's fall"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's life at risk"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny's precarious position"
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Height and danger"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's life at risk"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny's fall"
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's life at risk"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny's focus"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Unexpected jolt — danger"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's life at risk"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny sliding backward"
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Slippery fingers — falling"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's life at risk"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny clutching rope"
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's resistance — outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Hippogriff struggles to breathe"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff struggles"
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Hippogriff's fall — Johnny's fate unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Hippogriff loses control"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Hippogriff falls"
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's movement — Johnny's hold uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Hippogriff kicks violently"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff arches back"
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Hippogriff's violent struggle"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's struggle to stay on"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's struggle"
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's repeated kicks"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's struggle to stay on"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's struggle"
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's resistance continues"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Johnny's struggle to stay on"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's struggle"
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff regains flight"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff regains flight"
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff's heavy breathing"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff gasping for air"
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's sudden movement"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny sliding; reader and Johnny both know danger of falling"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny might fall"
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Tickle distracts rider"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's discomfort"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Physical discomfort"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's discomfort"
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Cannot let go"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's discomfort"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 4,
+          "character": "Johnny",
+          "element": "Fear of falling"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's fear"
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Second tickle develops"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's discomfort"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Physical discomfort"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's discomfort"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Foreshadowing confirmed"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Hippogriff's reaction unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny's struggle continues"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff's reaction unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Character's struggle"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny's control"
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Hippogriff",
+          "element": "Character's exhaustion"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Riding hippogriff"
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff drinking too much"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Hippogriff drinking"
+        }
+      }
+    },
+    "105": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "106": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "107": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "108": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "109": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "110": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "111": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "112": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "113": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Sudden wake-up — reason unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowing — reader knows the clouds will turn red"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Sudden awakening"
+        }
+      }
+    },
+    "114": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "115": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "116": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "117": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Pathetic fallacy"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "118": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "119": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Sun sinking — nightfall unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "120": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Pathetic fallacy"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "121": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Pathetic fallacy"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny's curiosity"
+        }
+      }
+    },
+    "122": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Unknown outcome of flight"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Pathetic fallacy"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Johnny's adventure continues"
+        }
+      }
+    },
+    "123": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Unknown depths"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny is alone"
+        }
+      }
+    },
+    "124": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Darkness spread"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Johnny",
+          "element": "Johnny can't see"
+        }
+      }
+    },
+    "125": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Pathetic fallacy"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "126": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Moon's location"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foreshadowing — moon"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Moon as shore"
+        }
+      }
+    },
+    "127": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "128": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Gazing at world"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Dramatic irony — world"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Gazing at world"
+        }
+      }
+    },
+    "129": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Unknown reason for removing seeds"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Johnny's actions hint"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Foreshadowing — seeds"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Johnny's careful action"
+        }
+      }
+    },
+    "130": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Johnny's preparation for"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foreshadowing — seeds"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "131": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Johnny's deep breath hints"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Johnny",
+          "element": "Anticipation — moon"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "132": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Foreshadowing"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "133": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Uncertainty of moon homesteading"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Johnny",
+          "element": "Dramatic irony"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Johnny",
+          "element": "Johnny's bold plan"
+        }
+      }
+    }
+  }
+}

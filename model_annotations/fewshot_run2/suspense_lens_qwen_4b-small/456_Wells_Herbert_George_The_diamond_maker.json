@@ -1,0 +1,6927 @@
+{
+  "suspenselens_run": "SuspenseLens 3.8 (build 2026-10-02d) | Herbert Wells, THE DIAMOND MAKER | exported 2026-12-07T18:01:05.936Z | T1: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T13:18:27.398Z, 189/189 sentences ; T2: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 1, temperature 0.1, completed (resumed) 2026-12-07T18:01:05.936Z, 189/189 sentences ; T3: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T13:20:03.783Z, 189/189 sentences ; T4: qwen/qwen3-4b-2507 (llama-server (LM Studio runtime)), context per theory, batch 3, temperature 0.1, completed 2026-12-07T13:20:43.298Z, 189/189 sentences",
+  "version": 3,
+  "exportedAt": "2026-12-07T18:01:05.936Z",
+  "author": "Herbert Wells",
+  "title": "THE DIAMOND MAKER",
+  "runs": {
+    "t1": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T13:17:46.865Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T13:18:27.398Z",
+      "sentences_total": 189,
+      "sentences_annotated": 189,
+      "sentences_without_answer": [],
+      "requests": 63,
+      "seconds_per_request": 0.64
+    },
+    "t2": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1241",
+      "context": "theory",
+      "batch_size": 1,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T18:01:04.247Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 300,
+      "resumed": true,
+      "previous": {
+        "model": "qwen/qwen3-4b-2507",
+        "backend": "llama-server (LM Studio runtime)",
+        "server": "http://127.0.0.1:1242",
+        "context": "theory",
+        "batch_size": 3,
+        "temperature": 0.1,
+        "reasoning": "requested off (/no_think, enable_thinking=false)",
+        "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+        "started": "2026-12-07T13:18:27.402Z",
+        "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+        "quantization": "Q4_K - Medium",
+        "request_timeout_s": 120,
+        "status": "completed",
+        "finished": "2026-12-07T13:19:14.944Z",
+        "sentences_total": 189,
+        "sentences_annotated": 186,
+        "sentences_without_answer": [
+          20,
+          124,
+          125
+        ],
+        "requests": 63,
+        "seconds_per_request": 0.75
+      },
+      "status": "completed",
+      "finished": "2026-12-07T18:01:05.936Z",
+      "sentences_total": 189,
+      "sentences_annotated": 189,
+      "sentences_without_answer": [],
+      "requests": 3,
+      "seconds_per_request": 0.56
+    },
+    "t3": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T13:19:14.950Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T13:20:03.783Z",
+      "sentences_total": 189,
+      "sentences_annotated": 189,
+      "sentences_without_answer": [],
+      "requests": 63,
+      "seconds_per_request": 0.77
+    },
+    "t4": {
+      "model": "qwen/qwen3-4b-2507",
+      "backend": "llama-server (LM Studio runtime)",
+      "server": "http://127.0.0.1:1242",
+      "context": "theory",
+      "batch_size": 3,
+      "temperature": 0.1,
+      "reasoning": "requested off (/no_think, enable_thinking=false)",
+      "suspenselens": "3.8 (build 2026-10-02d) · suspenselens_batch.py 1.0",
+      "started": "2026-12-07T13:20:03.790Z",
+      "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "quantization": "Q4_K - Medium",
+      "request_timeout_s": 120,
+      "status": "completed",
+      "finished": "2026-12-07T13:20:43.298Z",
+      "sentences_total": 189,
+      "sentences_annotated": 189,
+      "sentences_without_answer": [],
+      "requests": 63,
+      "seconds_per_request": 0.62
+    }
+  },
+  "sentences": [
+    {
+      "id": 0,
+      "text": "THE DIAMOND MAKER"
+    },
+    {
+      "id": 1,
+      "text": "Some business had detained me in Chancery Lane until nine in the evening, and thereafter, having some inkling of a headache, I was disinclined either for entertainment or further work."
+    },
+    {
+      "id": 2,
+      "text": "So much of the sky as the high cliffs of that narrow canon of traffic left visible spoke of a serene night, and I determined to make my way down to the Embankment, and rest my eyes and cool my head by watching the variegated lights upon the river."
+    },
+    {
+      "id": 3,
+      "text": "Beyond comparison the night is the best time for this place; a merciful darkness hides the dirt of the waters, and the lights of this transitional age, red glaring orange, gas-yellow, and electric white, are set in shadowy outlines of every possible shade between grey and deep purple."
+    },
+    {
+      "id": 4,
+      "text": "Through the arches of Waterloo Bridge a hundred points of light mark the sweep of the Embankment, and above its parapet rise the towers of Westminster, warm grey against the starlight."
+    },
+    {
+      "id": 5,
+      "text": "The black river goes by with only a rare ripple breaking its silence, and disturbing the reflections of the lights that swim upon its surface."
+    },
+    {
+      "id": 6,
+      "text": "“A warm night,” said a voice at my side."
+    },
+    {
+      "id": 7,
+      "text": "I turned my head, and saw the profile of a man who was leaning over the parapet beside me."
+    },
+    {
+      "id": 8,
+      "text": "It was a refined face, not unhandsome, though pinched and pale enough, and the coat collar turned up and pinned round the throat marked his status in life as sharply as a uniform."
+    },
+    {
+      "id": 9,
+      "text": "I felt I was committed to the price of a bed and breakfast if I answered him."
+    },
+    {
+      "id": 10,
+      "text": "I looked at him curiously."
+    },
+    {
+      "id": 11,
+      "text": "Would he have anything to tell me worth the money, or was he the common incapable—incapable even of telling his own story?"
+    },
+    {
+      "id": 12,
+      "text": "There was a quality of intelligence in his forehead and eyes, and a certain tremulousness in his nether lip that decided me."
+    },
+    {
+      "id": 13,
+      "text": "“Very warm,” said I; “but not too warm for us here.” “No,” he said, still looking across the water, “it is pleasant enough here ... just now.\""
+    },
+    {
+      "id": 14,
+      "text": "“It is good,” he continued after a pause, “to find anything so restful as this in London."
+    },
+    {
+      "id": 15,
+      "text": "After one has been fretting about business all day, about getting on, meeting obligations, and parrying dangers, I do not know what one would do if it were not for such pacific corners.” He spoke with long pauses between the sentences."
+    },
+    {
+      "id": 16,
+      "text": "“You must know a little of the irksome labour of the world, or you would not be here."
+    },
+    {
+      "id": 17,
+      "text": "But I doubt if you can be so brain-weary and footsore as I am ..."
+    },
+    {
+      "id": 18,
+      "text": "Bah!"
+    },
+    {
+      "id": 19,
+      "text": "Sometimes I doubt if the game is worth the candle."
+    },
+    {
+      "id": 20,
+      "text": "I feel inclined to throw the whole thing over—name, wealth and position—and take to some modest trade."
+    },
+    {
+      "id": 21,
+      "text": "But I know if I abandoned my ambition—hardly as she uses me—I should have nothing but remorse left for the rest of my days.”"
+    },
+    {
+      "id": 22,
+      "text": "He became silent."
+    },
+    {
+      "id": 23,
+      "text": "I looked at him in astonishment."
+    },
+    {
+      "id": 24,
+      "text": "If ever I saw a man hopelessly hard-up it was the man in front of me."
+    },
+    {
+      "id": 25,
+      "text": "He was ragged and he was dirty, unshaven and unkempt; he looked as though he had been left in a dust-bin for a week."
+    },
+    {
+      "id": 26,
+      "text": "And he was talking to _me_ of the irksome worries of a large business."
+    },
+    {
+      "id": 27,
+      "text": "I almost laughed outright."
+    },
+    {
+      "id": 28,
+      "text": "Either he was mad or playing a sorry jest on his own poverty."
+    },
+    {
+      "id": 29,
+      "text": "“If high aims and high positions,” said I, “have their drawbacks of hard work and anxiety, they have their compensations."
+    },
+    {
+      "id": 30,
+      "text": "Influence, the power of doing good, of assisting those weaker and poorer than ourselves; and there is even a certain gratification in display ....\""
+    },
+    {
+      "id": 31,
+      "text": "My banter under the circumstances was in very vile taste."
+    },
+    {
+      "id": 32,
+      "text": "I spoke on the spur of the contrast of his appearance and speech."
+    },
+    {
+      "id": 33,
+      "text": "I was sorry even while I was speaking."
+    },
+    {
+      "id": 34,
+      "text": "He turned a haggard but very composed face upon me."
+    },
+    {
+      "id": 35,
+      "text": "Said he: “I forgot myself."
+    },
+    {
+      "id": 36,
+      "text": "Of course you would not understand.”"
+    },
+    {
+      "id": 37,
+      "text": "He measured me for a moment."
+    },
+    {
+      "id": 38,
+      "text": "“No doubt it is very absurd."
+    },
+    {
+      "id": 39,
+      "text": "You will not believe me even when I tell you, so that it is fairly safe to tell you."
+    },
+    {
+      "id": 40,
+      "text": "And it will be a comfort to tell someone."
+    },
+    {
+      "id": 41,
+      "text": "I really have a big business in hand, a very big business."
+    },
+    {
+      "id": 42,
+      "text": "But there are troubles just now."
+    },
+    {
+      "id": 43,
+      "text": "The fact is ...."
+    },
+    {
+      "id": 44,
+      "text": "I make diamonds.”"
+    },
+    {
+      "id": 45,
+      "text": "“I suppose,” said I, “you are out of work just at present?”"
+    },
+    {
+      "id": 46,
+      "text": "“I am sick of being disbelieved,” he said impatiently, and suddenly unbuttoning his wretched coat he pulled out a little canvas bag that was hanging by a cord round his neck."
+    },
+    {
+      "id": 47,
+      "text": "From this he produced a brown pebble."
+    },
+    {
+      "id": 48,
+      "text": "“I wonder if you know enough to know what that is?” He handed it to me."
+    },
+    {
+      "id": 49,
+      "text": "Now, a year or so ago, I had occupied my leisure in taking a London science degree, so that I have a smattering of physics and mineralogy."
+    },
+    {
+      "id": 50,
+      "text": "The thing was not unlike an uncut diamond of the darker sort, though far too large, being almost as big as the top of my thumb."
+    },
+    {
+      "id": 51,
+      "text": "I took it, and saw it had the form of a regular octahedron, with the curved faces peculiar to the most precious of minerals."
+    },
+    {
+      "id": 52,
+      "text": "I took out my penknife and tried to scratch it—vainly."
+    },
+    {
+      "id": 53,
+      "text": "Leaning forward towards the gas-lamp, I tried the thing on my watch-glass, and scored a white line across that with the greatest ease."
+    },
+    {
+      "id": 54,
+      "text": "I looked at my interlocutor with rising curiosity."
+    },
+    {
+      "id": 55,
+      "text": "“It certainly is rather like a diamond."
+    },
+    {
+      "id": 56,
+      "text": "But, if so, it is a Behemoth of diamonds."
+    },
+    {
+      "id": 57,
+      "text": "Where did you get it?”"
+    },
+    {
+      "id": 58,
+      "text": "“I tell you I made it,” he said."
+    },
+    {
+      "id": 59,
+      "text": "“Give it back to me.”"
+    },
+    {
+      "id": 60,
+      "text": "He replaced it hastily and buttoned his jacket."
+    },
+    {
+      "id": 61,
+      "text": "“I will sell it you for one hundred pounds,” he suddenly whispered eagerly."
+    },
+    {
+      "id": 62,
+      "text": "With that my suspicions returned."
+    },
+    {
+      "id": 63,
+      "text": "The thing might, after all, be merely a lump of that almost equally hard substance, corundum, with an accidental resemblance in shape to the diamond."
+    },
+    {
+      "id": 64,
+      "text": "Or if it was a diamond, how came he by it, and why should he offer it at a hundred pounds?"
+    },
+    {
+      "id": 65,
+      "text": "We looked into one another’s eyes."
+    },
+    {
+      "id": 66,
+      "text": "He seemed eager, but honestly eager."
+    },
+    {
+      "id": 67,
+      "text": "At that moment I believed it was a diamond he was trying to sell."
+    },
+    {
+      "id": 68,
+      "text": "Yet I am a poor man, a hundred pounds would leave a visible gap in my fortunes and no sane man would buy a diamond by gaslight from a ragged tramp on his personal warranty only."
+    },
+    {
+      "id": 69,
+      "text": "Still, a diamond that size conjured up a vision of many thousands of pounds."
+    },
+    {
+      "id": 70,
+      "text": "Then, thought I, such a stone could scarcely exist without being mentioned in every book on gems, and again I called to mind the stories of contraband and light-fingered Kaffirs at the Cape."
+    },
+    {
+      "id": 71,
+      "text": "I put the question of purchase on one side."
+    },
+    {
+      "id": 72,
+      "text": "“How did you get it?” said I."
+    },
+    {
+      "id": 73,
+      "text": "“I made it.”"
+    },
+    {
+      "id": 74,
+      "text": "I had heard something of Moissan, but I knew his artificial diamonds were very small."
+    },
+    {
+      "id": 75,
+      "text": "I shook my head."
+    },
+    {
+      "id": 76,
+      "text": "“You seem to know something of this kind of thing."
+    },
+    {
+      "id": 77,
+      "text": "I will tell you a little about myself."
+    },
+    {
+      "id": 78,
+      "text": "Perhaps then you may think better of the purchase.” He turned round with his back to the river, and put his hands in his pockets."
+    },
+    {
+      "id": 79,
+      "text": "He sighed."
+    },
+    {
+      "id": 80,
+      "text": "“I know you will not believe me.”"
+    },
+    {
+      "id": 81,
+      "text": "“Diamonds,” he began—and as he spoke his voice lost its faint flavour of the tramp and assumed something of the easy tone of an educated man—“are to be made by throwing carbon out of combination in a suitable flux and under a suitable pressure; the carbon crystallises out, not as black-lead or charcoal-powder, but as small diamonds."
+    },
+    {
+      "id": 82,
+      "text": "So much has been known to chemists for years, but no one yet had hit upon exactly the right flux in which to melt up the carbon, or exactly the right pressure for the best results."
+    },
+    {
+      "id": 83,
+      "text": "Consequently the diamonds made by chemists are small and dark, and worthless as jewels."
+    },
+    {
+      "id": 84,
+      "text": "Now I, you know, have given up my life to this problem—given my life to it."
+    },
+    {
+      "id": 85,
+      "text": "“I began to work at the conditions of diamond making when I was seventeen, and now I am thirty-two."
+    },
+    {
+      "id": 86,
+      "text": "It seemed to me that it might take all the thought and energies of a man for ten years, or twenty years, but, even if it did, the game was still worth the candle."
+    },
+    {
+      "id": 87,
+      "text": "Suppose one to have at last just hit the right trick before the secret got out and diamonds became as common as coal, one might realize millions. Millions!”"
+    },
+    {
+      "id": 88,
+      "text": "He paused and looked for my sympathy."
+    },
+    {
+      "id": 89,
+      "text": "His eyes shone hungrily."
+    },
+    {
+      "id": 90,
+      "text": "“To think,” said he, “that I am on the verge of it all, and here!"
+    },
+    {
+      "id": 91,
+      "text": "“I had,” he proceeded, “about a thousand pounds when I was twenty-one, and this, I thought, eked out by a little teaching, would keep my researches going."
+    },
+    {
+      "id": 92,
+      "text": "A year or two was spent in study, at Berlin chiefly, and then I continued on my own account."
+    },
+    {
+      "id": 93,
+      "text": "The trouble was the secrecy."
+    },
+    {
+      "id": 94,
+      "text": "You see, if once I had let out what I was doing, other men might have been spurred on by my belief in the practicability of the idea; and I do not pretend to be such a genius as to have been sure of coming in first, in the case of a race for the discovery."
+    },
+    {
+      "id": 95,
+      "text": "And you see it was important that if I really meant to make a pile, people should not know it was an artificial process and capable of turning out diamonds by the ton."
+    },
+    {
+      "id": 96,
+      "text": "So I had to work all alone."
+    },
+    {
+      "id": 97,
+      "text": "At first I had a little laboratory, but as my resources began to run out I had to conduct my experiments in a wretched unfurnished room in Kentish Town, where I slept at last on a straw mattress on the floor among all my apparatus."
+    },
+    {
+      "id": 98,
+      "text": "The money simply flowed away."
+    },
+    {
+      "id": 99,
+      "text": "I grudged myself everything except scientific appliances."
+    },
+    {
+      "id": 100,
+      "text": "I tried to keep things going by a little teaching, but I am not a very good teacher, and I have no university degree, nor very much education except in chemistry, and I found I had to give a lot of time and labour for precious little money."
+    },
+    {
+      "id": 101,
+      "text": "But I got nearer and nearer the thing."
+    },
+    {
+      "id": 102,
+      "text": "Three years ago I settled the problem of the composition of the flux, and got near the pressure by putting this flux of mine and a certain carbon composition into a closed-up gun-barrel, filling up with water, sealing tightly, and heating.”"
+    },
+    {
+      "id": 103,
+      "text": "He paused."
+    },
+    {
+      "id": 104,
+      "text": "“Rather risky,” said I."
+    },
+    {
+      "id": 105,
+      "text": "“Yes."
+    },
+    {
+      "id": 106,
+      "text": "It burst, and smashed all my windows and a lot of my apparatus; but I got a kind of diamond powder nevertheless."
+    },
+    {
+      "id": 107,
+      "text": "Following out the problem of getting a big pressure upon the molten mixture from which the things were to crystallise, I hit upon some researches of Daubree’s at the Paris _Laboratorie des Poudres et Salpetres_."
+    },
+    {
+      "id": 108,
+      "text": "He exploded dynamite in a tightly screwed steel cylinder, too strong to burst, and I found he could crush rocks into a muck not unlike the South African bed in which diamonds are found."
+    },
+    {
+      "id": 109,
+      "text": "It was a tremendous strain on my resources, but I got a steel cylinder made for my purpose after his pattern."
+    },
+    {
+      "id": 110,
+      "text": "I put in all my stuff and my explosives, built up a fire in my furnace, put the whole concern in, and—went out for a walk.”"
+    },
+    {
+      "id": 111,
+      "text": "I could not help laughing at his matter-of-fact manner."
+    },
+    {
+      "id": 112,
+      "text": "“Did you not think it would blow up the house?"
+    },
+    {
+      "id": 113,
+      "text": "Were there other people in the place?”"
+    },
+    {
+      "id": 114,
+      "text": "“It was in the interest of science,” he said, ultimately."
+    },
+    {
+      "id": 115,
+      "text": "“There was a costermonger family on the floor below, a begging-letter writer in the room behind mine, and two flower-women were upstairs."
+    },
+    {
+      "id": 116,
+      "text": "Perhaps it was a bit thoughtless."
+    },
+    {
+      "id": 117,
+      "text": "But possibly some of them were out."
+    },
+    {
+      "id": 118,
+      "text": "“When I came back the thing was just where I left it, among the white-hot coals."
+    },
+    {
+      "id": 119,
+      "text": "The explosive hadn’t burst the case."
+    },
+    {
+      "id": 120,
+      "text": "And then I had a problem to face."
+    },
+    {
+      "id": 121,
+      "text": "You know time is an important element in crystallisation."
+    },
+    {
+      "id": 122,
+      "text": "If you hurry the process the crystals are small—it is only by prolonged standing that they grow to any size."
+    },
+    {
+      "id": 123,
+      "text": "I resolved to let this apparatus cool for two years, letting the temperature go down slowly during the time."
+    },
+    {
+      "id": 124,
+      "text": "And I was now quite out of money; and with a big fire and the rent of my room, as well as my hunger to satisfy, I had scarcely a penny in the world."
+    },
+    {
+      "id": 125,
+      "text": "“I can hardly tell you all the shifts I was put to while I was making the diamonds."
+    },
+    {
+      "id": 126,
+      "text": "I have sold newspapers, held horses, opened cab-doors."
+    },
+    {
+      "id": 127,
+      "text": "For many weeks I addressed envelopes."
+    },
+    {
+      "id": 128,
+      "text": "I had a place as assistant to a man who owned a barrow, and used to call down one side of the road while he called down the other."
+    },
+    {
+      "id": 129,
+      "text": "“Once for a week I had absolutely nothing to do, and I begged."
+    },
+    {
+      "id": 130,
+      "text": "What a week that was!"
+    },
+    {
+      "id": 131,
+      "text": "One day the fire was going out and I had eaten nothing all day, and a little chap taking his girl out, gave me sixpence—to show off."
+    },
+    {
+      "id": 132,
+      "text": "Thank heaven for vanity!"
+    },
+    {
+      "id": 133,
+      "text": "How the fish-shops smelt!"
+    },
+    {
+      "id": 134,
+      "text": "But I went and spent it all on coals, and had the furnace bright red again, and then—Well, hunger makes a fool of a man."
+    },
+    {
+      "id": 135,
+      "text": "“At last, three weeks ago, I let the fire out."
+    },
+    {
+      "id": 136,
+      "text": "I took my cylinder and unscrewed it while it was still so hot that it punished my hands, and I scraped out the crumbling lava-like mass with a chisel, and hammered it into a powder upon an iron plate."
+    },
+    {
+      "id": 137,
+      "text": "And I found three big diamonds and five small ones."
+    },
+    {
+      "id": 138,
+      "text": "As I sat on the floor hammering, my door opened, and my neighbour, the begging-letter writer came in."
+    },
+    {
+      "id": 139,
+      "text": "He was drunk—as he usually is."
+    },
+    {
+      "id": 140,
+      "text": "‘Nerchist,’ said he."
+    },
+    {
+      "id": 141,
+      "text": "‘You’re drunk,’ said I."
+    },
+    {
+      "id": 142,
+      "text": "‘’Structive scoundrel,’ said he."
+    },
+    {
+      "id": 143,
+      "text": "‘Go to your father,’ said I, meaning the Father of Lies."
+    },
+    {
+      "id": 144,
+      "text": "‘Never you mind,’ said he, and gave me a cunning wink, and hiccuped, and leaning up against the door, with his other eye against the door-post, began to babble of how he had been prying in my room, and how he had gone to the police that morning, and how they had taken down everything he had to say—‘’siffiwas a ge’m,’ said he."
+    },
+    {
+      "id": 145,
+      "text": "Then I suddenly realised I was in a hole."
+    },
+    {
+      "id": 146,
+      "text": "Either I should have to tell these police my little secret, and get the whole thing blown upon, or be lagged as an Anarchist."
+    },
+    {
+      "id": 147,
+      "text": "So I went up to my neighbour and took him by the collar, and rolled him about a bit, and then I gathered up my diamonds and cleared out."
+    },
+    {
+      "id": 148,
+      "text": "The evening newspapers called my den the Kentish Town Bomb Factory."
+    },
+    {
+      "id": 149,
+      "text": "And now I cannot part with the things for love or money."
+    },
+    {
+      "id": 150,
+      "text": "“If I go in to respectable jewellers they ask me to wait, and go and whisper to a clerk to fetch a policeman, and then I say I cannot wait."
+    },
+    {
+      "id": 151,
+      "text": "And I found out a receiver of stolen goods, and he simply stuck to the one I gave him and told me to prosecute if I wanted it back."
+    },
+    {
+      "id": 152,
+      "text": "I am going about now with several hundred thousand pounds-worth of diamonds round my neck, and without either food or shelter."
+    },
+    {
+      "id": 153,
+      "text": "You are the first person I have taken into my confidence."
+    },
+    {
+      "id": 154,
+      "text": "But I like your face and I am hard-driven.”"
+    },
+    {
+      "id": 155,
+      "text": "He looked into my eyes."
+    },
+    {
+      "id": 156,
+      "text": "“It would be madness,” said I, “for me to buy a diamond under the circumstances."
+    },
+    {
+      "id": 157,
+      "text": "Besides, I do not carry hundreds of pounds about in my pocket."
+    },
+    {
+      "id": 158,
+      "text": "Yet I more than half believe your story."
+    },
+    {
+      "id": 159,
+      "text": "I will, if you like, do this: come to my office to-morrow ....\""
+    },
+    {
+      "id": 160,
+      "text": "“You think I am a thief!” said he keenly."
+    },
+    {
+      "id": 161,
+      "text": "“You will tell the police."
+    },
+    {
+      "id": 162,
+      "text": "I am not coming into a trap.”"
+    },
+    {
+      "id": 163,
+      "text": "“Somehow I am assured you are no thief."
+    },
+    {
+      "id": 164,
+      "text": "Here is my card."
+    },
+    {
+      "id": 165,
+      "text": "Take that, anyhow."
+    },
+    {
+      "id": 166,
+      "text": "You need not come to any appointment."
+    },
+    {
+      "id": 167,
+      "text": "Come when you will.”"
+    },
+    {
+      "id": 168,
+      "text": "He took the card, and an earnest of my good-will."
+    },
+    {
+      "id": 169,
+      "text": "“Think better of it and come,” said I."
+    },
+    {
+      "id": 170,
+      "text": "He shook his head doubtfully."
+    },
+    {
+      "id": 171,
+      "text": "“I will pay back your half-crown with interest some day—such interest as will amaze you,” said he."
+    },
+    {
+      "id": 172,
+      "text": "“Anyhow, you will keep the secret?"
+    },
+    {
+      "id": 173,
+      "text": "Don’t follow me.”"
+    },
+    {
+      "id": 174,
+      "text": "He crossed the road and went into the darkness towards the little steps under the archway leading into Essex Street, and I let him go."
+    },
+    {
+      "id": 175,
+      "text": "And that was the last I ever saw of him."
+    },
+    {
+      "id": 176,
+      "text": "Afterwards I had two letters from him asking me to send bank-notes—not cheques—to certain addresses."
+    },
+    {
+      "id": 177,
+      "text": "I weighed the matter over and took what I conceived to be the wisest course."
+    },
+    {
+      "id": 178,
+      "text": "Once he called upon me when I was out."
+    },
+    {
+      "id": 179,
+      "text": "My urchin described him as a very thin, dirty, and ragged man, with a dreadful cough."
+    },
+    {
+      "id": 180,
+      "text": "He left no message."
+    },
+    {
+      "id": 181,
+      "text": "That was the finish of him so far as my story goes."
+    },
+    {
+      "id": 182,
+      "text": "I wonder sometimes what has become of him."
+    },
+    {
+      "id": 183,
+      "text": "Was he an ingenious monomaniac, or a fraudulent dealer in pebbles, or has he really made diamonds as he asserted?"
+    },
+    {
+      "id": 184,
+      "text": "The latter is just sufficiently credible to make me think at times that I have missed the most brilliant opportunity of my life."
+    },
+    {
+      "id": 185,
+      "text": "He may of course be dead, and his diamonds carelessly thrown aside—one, I repeat, was almost as big as my thumb."
+    },
+    {
+      "id": 186,
+      "text": "Or he may be still wandering about trying to sell the things."
+    },
+    {
+      "id": 187,
+      "text": "It is just possible he may yet emerge upon society, and, passing athwart my heavens in the serene altitude sacred to the wealthy and the well-advertised, reproach me silently for my want of enterprise."
+    },
+    {
+      "id": 188,
+      "text": "I sometimes think I might at least have risked five pounds."
+    }
+  ],
+  "annotations": {
+    "0": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "1": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Headache onset — cause unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Headache suggests unease"
+        }
+      }
+    },
+    "2": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Night journey — destination uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Going to Embankment at night"
+        }
+      }
+    },
+    "3": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Lights in darkness — unknown meaning"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Darkness hides water's dirt"
+        }
+      }
+    },
+    "4": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Bridge lights — spatial unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Waterloo Bridge lights glow"
+        }
+      }
+    },
+    "5": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "River ripple — cause and consequence unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "River ripple breaks silence"
+        }
+      }
+    },
+    "6": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Voice identity unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "A voice at my side"
+        }
+      }
+    },
+    "7": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Man's presence unexplained"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Man leans over parapet"
+        }
+      }
+    },
+    "8": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Man's status and condition ambiguous"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Man's refined but pale face"
+        }
+      }
+    },
+    "9": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "I",
+          "element": "Commitment to bed and breakfast unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "I",
+          "element": "Foreshadowing — reader anticipates financial risk"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "I",
+          "element": "Commitment to bed and breakfast"
+        }
+      }
+    },
+    "10": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "I",
+          "element": "Unseen man's intentions unclear"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "11": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "I",
+          "element": "Man's capability and worth uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "I",
+          "element": "Dramatic irony — reader knows outcome but feels uncertainty about the man's worth"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "I",
+          "element": "Uncertain if man has worth"
+        }
+      }
+    },
+    "12": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "I",
+          "element": "Tremulousness in lip — emotional state unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — intelligence and tremulousness hint at future significance"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Tremulousness in his lip"
+        }
+      }
+    },
+    "13": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "I",
+          "element": "Response to warmth — tone and intent ambiguous"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Dramatic irony — reader knows the man's words are later revealed to be false"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Man speaks of pleasant weather"
+        }
+      }
+    },
+    "14": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "He",
+          "element": "Restful quality in London — meaning and significance uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Foreshadowing — restful setting contrasts with later turmoil"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Man finds restfulness in London"
+        }
+      }
+    },
+    "15": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Unknown outcome of fretting"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Man speaks of exhaustion and peace"
+        }
+      }
+    },
+    "16": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Unspoken world labor"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Man implies shared hardship"
+        }
+      }
+    },
+    "17": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Self-comparison uncertainty"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Man compares own weariness to others"
+        }
+      }
+    },
+    "18": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Abrupt dismissal — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "A sharp exclamation"
+        }
+      }
+    },
+    "19": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Value of pursuit — uncertain consequence"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Doubts about ambition"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Doubt about the game's value"
+        }
+      }
+    },
+    "20": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Abandoning status — future path unknown"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome is benign but narrator feels risk"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Decision to abandon status"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He plans to abandon ambition"
+        }
+      }
+    },
+    "21": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Abandoning ambition — consequences unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows the outcome is negative but narrator still feels remorse"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Abandoning ambition feels dangerous"
+        }
+      }
+    },
+    "22": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Silence — unspoken thoughts hidden"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — silence signals impending loss"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Silence after confession"
+        }
+      }
+    },
+    "23": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Unexpected reaction — emotional shift"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows the outcome is negative but narrator is startled by the silence"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Unexpected reaction from the Man"
+        }
+      }
+    },
+    "24": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Man's financial state unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The man",
+          "element": "Dramatic irony — reader knows outcome is benign but man feels desperation"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Man appears desperate and talks of business"
+        }
+      }
+    },
+    "25": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Physical condition reveals hidden struggle"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The man",
+          "element": "Foreshadowing — reader anticipates man's poverty and future obscurity"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Man looks filthy and neglected"
+        }
+      }
+    },
+    "26": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Business worries contradict appearance"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "The man",
+          "element": "Pathetic fallacy — reader senses man's vulnerability amid urban decay"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Man discusses business despite his poverty"
+        }
+      }
+    },
+    "27": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Man's madness or jest unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows the man's desperation but feels the narrator's initial disbelief"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "The man is mad or joking"
+        }
+      }
+    },
+    "28": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Poverty's truth uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader anticipates the man's instability"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "The man's poverty is mocked"
+        }
+      }
+    },
+    "29": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "High aims' compensations unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — reader senses the narrator's reflective tone amid the man's claims"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "High aims have drawbacks"
+        }
+      }
+    },
+    "30": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Influence and gratification unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Discusses influence and power"
+        }
+      }
+    },
+    "31": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Banter's taste and consequence uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "Self-criticism of banter"
+        }
+      }
+    },
+    "32": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Contrast between appearance and speech"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Contrast between appearance and speech"
+        }
+      }
+    },
+    "33": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Self-reflection on apology — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He admits forgetting himself"
+        }
+      }
+    },
+    "34": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Man",
+          "element": "Haggard face — emotional state uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He turns haggard face to speaker"
+        }
+      }
+    },
+    "35": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Man",
+          "element": "Forgotten self — identity and motives concealed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He says he forgot himself"
+        }
+      }
+    },
+    "36": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "His true intentions unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the outcome is benign but the man feels absurdity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He speaks unexpectedly"
+        }
+      }
+    },
+    "37": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Unpredictable reaction to assessment"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Foreshadowing — reader anticipates future interactions with the man"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He stares at the narrator"
+        }
+      }
+    },
+    "38": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Rejection of absurdity — outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the man's claims are false but feels his desperation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He dismisses the idea"
+        }
+      }
+    },
+    "39": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secret business revealed"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he's hiding a secret"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the secret is safe but the man fears exposure"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He has a big business"
+        }
+      }
+    },
+    "40": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Confession of burden"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he's hiding a secret"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Foreshadowing — reader anticipates future contact"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He shares a secret"
+        }
+      }
+    },
+    "41": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Scale of business unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he's making diamonds"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the business is significant and risky"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Big business revealed"
+        }
+      }
+    },
+    "42": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Troubles unknown in business"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "He claims to make diamonds"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows outcome is dramatic but not yet revealed"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He has a big business"
+        }
+      }
+    },
+    "43": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Truth concealed about business"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He reveals the truth behind his business"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the man's claim is central to the story's resolution"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secrets about his business"
+        }
+      }
+    },
+    "44": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Diamonds — origin and nature unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He makes diamonds — a dangerous secret"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Foreshadowing confirmed — reader anticipates the diamond-making claim as pivotal"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "He makes diamonds"
+        }
+      }
+    },
+    "45": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Diamond maker's employment unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Foreshadowing — pebble as key to diamond claim"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He reveals a pebble"
+        }
+      }
+    },
+    "46": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Reveals hidden object — identity uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the claim is false but man acts as if it is true"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He pulls out a canvas bag"
+        }
+      }
+    },
+    "47": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Pebble's true nature concealed"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Foreshadowing confirmed — pebble as precursor to diamond revelation"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "He produces a brown pebble"
+        }
+      }
+    },
+    "48": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Nature of pebble unknown"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows pebble is diamond"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the pebble is a diamond but does not yet know its significance"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "What is that pebble?"
+        }
+      }
+    },
+    "49": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Background knowledge uncertain"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows pebble is diamond"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows the man's claim is credible but lacks evidence"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Background knowledge revealed"
+        }
+      }
+    },
+    "50": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Pebble size and type ambiguous"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows pebble is large diamond"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Foreshadowing confirmed — reader knows the pebble is large and diamond-like, heightening belief in the man's claim"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Pebble resembles uncut diamond"
+        }
+      }
+    },
+    "51": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Shape of pebble unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader sees diamond-like pebble"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — reader knows outcome is benign but uncertain"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "The pebble is a diamond"
+        }
+      }
+    },
+    "52": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Scratch test fails"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows pebble is hard"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Dramatic irony — reader knows the pebble is not diamond but still feels the test as significant"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "The pebble resists scratching"
+        }
+      }
+    },
+    "53": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "",
+          "element": "Pebble scratches easily"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader confirms pebble is diamond"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "",
+          "element": "Foreshadowing confirmed — reader sees the test succeed but knows it is not a real diamond"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "The pebble scratches easily"
+        }
+      }
+    },
+    "54": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Unrecognized object — identity unknown"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader sees diamond-like pebble"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows the pebble is a diamond but narrator is unaware"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Unusual object revealed"
+        }
+      }
+    },
+    "55": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Diamond-like object — nature uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader suspects artificial diamond"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Foreshadowing — reader anticipates the diamond's significance"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Diamond-like pebble described"
+        }
+      }
+    },
+    "56": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Behemoth diamond — scale and origin unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader fears large artificial diamond"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Foreshadowing confirmed — reader knows the claim is exaggerated but still feels tension"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Behemoth diamond claim"
+        }
+      }
+    },
+    "57": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Origin of diamond unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he made it; wants to warn him but can't"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the diamond is real but the man believes it is a fraud"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He claims to have made the diamond"
+        }
+      }
+    },
+    "58": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Claim of creation unverified"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he made diamonds; wants to stop him but can't"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the man's claim is central to the outcome"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He asserts he made the diamond"
+        }
+      }
+    },
+    "59": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Demand for return risky"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he made diamonds; wants to stop him from selling but can't"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Pathetic fallacy — reader senses the man's desperation as the outcome is uncertain"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "He demands the diamond back"
+        }
+      }
+    },
+    "60": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Hides diamond — origin unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he has diamonds; wants to warn narrator but cannot"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the pebble is real but the man is desperate"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He hides the diamond"
+        }
+      }
+    },
+    "61": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Sells diamond — price and intent uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he has diamonds; desires to stop sale but cannot"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the offer is too good to be true and the man is vulnerable"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "He offers a price abruptly"
+        }
+      }
+    },
+    "62": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Suspicion returns — truth concealed"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he has diamonds; fears sale will lead to exposure"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Foreshadowing confirmed — reader senses deception but the man remains hopeful"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Suspicion returns suddenly"
+        }
+      }
+    },
+    "63": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Nature of pebble uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader doubts pebble's origin"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — reader knows the pebble is not a real diamond but suspects it may be"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Is it really a diamond?"
+        }
+      }
+    },
+    "64": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Origin and motive unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader suspects diamond origin and sale motive"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Dramatic irony — reader knows the outcome is benign but the man's motives remain uncertain"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "How did he get it?"
+        }
+      }
+    },
+    "65": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Mutual gaze unexplained"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader sees man's sincerity"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Dramatic irony — reader knows the man's claim is false but feels the tension of mutual suspicion"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "They stare at each other"
+        }
+      }
+    },
+    "66": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Eagerness authenticity unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader knows he's selling diamonds; wants to warn narrator but can't"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome is benign but narrator feels urgency"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He seems eager and sincere"
+        }
+      }
+    },
+    "67": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Diamond authenticity uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader knows he's selling diamonds; narrator believes it"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader anticipates diamond authenticity but lacks confirmation"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Diamond sale believed"
+        }
+      }
+    },
+    "68": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Purchase feasibility unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — narrator's financial anxiety reflects uncertainty of outcome"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Hundred pounds risk"
+        }
+      }
+    },
+    "69": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Diamond size implies value"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Diamond size implies wealth"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — large diamond implies wealth and possibility"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "A diamond that size is impossible"
+        }
+      }
+    },
+    "70": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "",
+          "element": "Diamond unrecorded in literature"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Diamonds unmentioned in books"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "",
+          "element": "Dramatic irony — reader knows the stone is fictional but still anticipates its significance"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "",
+          "element": "Diamonds not in books at Cape"
+        }
+      }
+    },
+    "71": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Purchase decision deferred"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Purchase deferred"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — decision to dismiss purchase hints at future uncertainty"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Purchase decision postponed"
+        }
+      }
+    },
+    "72": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Origin of diamond unknown"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he made it; wants to warn narrator"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome is false but still feels tension"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Origin of the diamond is unclear"
+        }
+      }
+    },
+    "73": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Claim of creation unverified"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he made diamonds; cannot stop belief"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the claim is dubious but feels the man's conviction"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He claims to have made it"
+        }
+      }
+    },
+    "74": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Moissan's limitations known"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows Moissan's diamonds are small; fears breakthrough"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Pathetic fallacy — reader senses the man's credibility is low"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Moissan's diamonds are small"
+        }
+      }
+    },
+    "75": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Shaking head — unknown meaning"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome is benign but character's doubt evokes suspense"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Shaking head at mystery"
+        }
+      }
+    },
+    "76": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Question about knowledge — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Foreshadowing — reader anticipates revelation of character's background"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Question about his knowledge"
+        }
+      }
+    },
+    "77": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Self-disclosure — content and implications uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Foreshadowing — reader expects disclosure of identity or secret"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Self-disclosure begins"
+        }
+      }
+    },
+    "78": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Purchase reconsidered — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "He reveals diamond-making secret"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the purchase is unwise but feels the man's desperation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He turns away from river"
+        }
+      }
+    },
+    "79": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Sigh — emotional state uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "He sighs, revealing vulnerability"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — reader senses the man's emotional collapse ahead"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He sighs deeply"
+        }
+      }
+    },
+    "80": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Unbelievability — truth concealed"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "He admits disbelief will follow"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the man's claim is false but feels his anxiety"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He admits he won't be believed"
+        }
+      }
+    },
+    "81": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Artificial diamonds possible"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "He reveals diamond-making method"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows he makes diamonds but doesn't yet know if it's real"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "The man knows chemistry"
+        }
+      }
+    },
+    "82": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Right flux and pressure unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "Exact flux and pressure unknown"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the method is possible but suspects it's not viable"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Secret flux and pressure"
+        }
+      }
+    },
+    "83": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Chemically made diamonds worthless"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "Chemically made diamonds worthless"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the diamonds are not valuable, yet still feels tension about his claim"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Chemically made diamonds are worthless"
+        }
+      }
+    },
+    "84": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Life devoted to diamond making"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secret of diamond making revealed"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows he has dedicated his life to making diamonds"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He has dedicated his life to making diamonds"
+        }
+      }
+    },
+    "85": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Age and dedication timeline"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Age and dedication to research"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows his age and dedication but sees the man as unstable"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He started at 17, now 32"
+        }
+      }
+    },
+    "86": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Ten or twenty years of effort"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Long-term effort justified"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Foreshadowing confirmed — reader sees the man's long-term commitment as both admirable and risky"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "The effort is worth the candle"
+        }
+      }
+    },
+    "87": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Diamonds become common"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secret could be exposed soon"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows outcome is benign but man feels desperate excitement"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He might realize millions"
+        }
+      }
+    },
+    "88": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Seeking sympathy"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Needs sympathy but fears exposure"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — reader anticipates future success but man seeks validation"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He waits for sympathy"
+        }
+      }
+    },
+    "89": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Gleaming eyes"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Eyes shine with desperation"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Pathetic fallacy — man's hunger mirrors reader's anticipation of diamonds"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "His eyes shine hungrily"
+        }
+      }
+    },
+    "90": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "On verge of success — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secret about to be exposed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows outcome is positive but character feels near success"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He is on the verge of success"
+        }
+      }
+    },
+    "91": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Financial past — stability uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Financial collapse imminent"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the outcome is benign but character believes he has financial stability"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He has financial history"
+        }
+      }
+    },
+    "92": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Study location — path unclear"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Research funds dwindling"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — reader anticipates research success but character feels uncertain about progress"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He studied in Berlin"
+        }
+      }
+    },
+    "93": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Secrecy of discovery"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secret will be exposed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — secrecy as key to success"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Secrecy is the core threat"
+        }
+      }
+    },
+    "94": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Rivalry and exposure"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Others will be spurred by secret"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the secret is vital but the man fears exposure"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Others might copy his work"
+        }
+      }
+    },
+    "95": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Mass production risk"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Artificial diamonds will be known"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Foreshadowing confirmed — artificial diamonds and public secrecy"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Artificial diamonds could become common"
+        }
+      }
+    },
+    "96": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Working alone — isolation and effort unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secrets of research exposed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — isolation and financial strain"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Working alone with no support"
+        }
+      }
+    },
+    "97": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Lab in Kentish Town — conditions and progress uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Living in squalor for experiments"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows outcome is failure but feels his hardship"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Experiments in poor conditions"
+        }
+      }
+    },
+    "98": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Money flowing away — financial collapse imminent"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Financial collapse imminent"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Pathetic fallacy — financial collapse"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Money disappearing rapidly"
+        }
+      }
+    },
+    "99": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Progress toward diamond making unknown"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Research funds dwindling"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "The narrator",
+          "element": "Foreshadowing — progress toward diamond making"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Progress toward secret discovery"
+        }
+      }
+    },
+    "100": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Teaching effort and income uncertain"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Income from teaching low"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The narrator",
+          "element": "Dramatic irony — reader knows the effort is futile but narrator persists"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Teaching effort and lack of credentials"
+        }
+      }
+    },
+    "101": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Approach to success increasingly uncertain"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Progress toward success"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The narrator",
+          "element": "Foreshadowing — near success in diamond creation"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Closer to breakthrough"
+        }
+      }
+    },
+    "102": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Flux and pressure breakthrough"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Experiment risks explosion"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the breakthrough is imminent"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "He reveals key breakthrough"
+        }
+      }
+    },
+    "103": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Pause before revelation"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the experiment is dangerous but the man remains calm"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Pause before revelation"
+        }
+      }
+    },
+    "104": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Risk of experiment"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Explosion risk noted"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the risk but the man is still confident"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Narrator questions safety"
+        }
+      }
+    },
+    "105": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Yes — outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows outcome is positive but uncertainty remains about success"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He says yes to what?"
+        }
+      }
+    },
+    "106": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Explosion — damage and result uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Apparatus bursts; diamonds in powder"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows explosion yields diamond powder but character feels loss and risk"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Experiment explodes"
+        }
+      }
+    },
+    "107": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Daubree's research — validity and impact unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Discovered Daubree's research"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Foreshadowing — reader anticipates breakthrough but uncertainty about practicality"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Daubree's researches"
+        }
+      }
+    },
+    "108": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dynamite explosion in steel cylinder"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Dynamite explosion in sealed cylinder"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Maker",
+          "element": "Foreshadowing — diamonds from explosion"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "He explodes dynamite in steel cylinder"
+        }
+      }
+    },
+    "109": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Steel cylinder made for experiment"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Steel cylinder made for experiment"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Maker",
+          "element": "Foreshadowing — steel cylinder for pressure"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Steel cylinder made for purpose"
+        }
+      }
+    },
+    "110": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Furnace explosion and walk"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Fires furnace and leaves for walk"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Maker",
+          "element": "Dramatic irony — reader knows outcome is successful but maker feels risk"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "",
+          "element": "Furnace explosion imminent"
+        }
+      }
+    },
+    "111": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Matter-of-fact manner unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He speaks matter-of-fact"
+        }
+      }
+    },
+    "112": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Explosion risk uncertain"
+        },
+        "t2": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Experiment may explode"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "House might blow up"
+        }
+      }
+    },
+    "113": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Other people present?"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Others present in room"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Others in the place"
+        }
+      }
+    },
+    "114": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Scientific interest unknown"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Secret experiment exposed"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — reader knows outcome is scientific breakthrough"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He reveals scientific interest"
+        }
+      }
+    },
+    "115": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Neighbors' lives concealed"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Neighbors at risk"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Pathetic fallacy — reader senses danger in environment"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Explosive experiment risks"
+        }
+      }
+    },
+    "116": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Thoughtlessness questioned"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Risk of discovery"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Dramatic irony — reader knows the cost of the experiment is high"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Unthoughtful action"
+        }
+      }
+    },
+    "117": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Explosive failure unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Explosion risk to neighbors"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — outcome unknown"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Some were out"
+        }
+      }
+    },
+    "118": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Diamonds unharmed after blast"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Apparatus intact after blast"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Dramatic irony — reader knows explosion failed but character feels danger"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Thing just where left"
+        }
+      }
+    },
+    "119": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Case integrity unverified"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Case not exploded"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Pathetic fallacy — failure implies risk"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Explosive didn't burst"
+        }
+      }
+    },
+    "120": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Problem to face — nature and outcome unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the outcome is uncertain but the man's anxiety is palpable"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "A problem arises"
+        }
+      }
+    },
+    "121": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Time's role in crystallisation — critical and uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows time is critical but the man is unaware of its role"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Time affects crystals"
+        }
+      }
+    },
+    "122": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Hurry vs. growth — consequences of action unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing confirmed — reader knows the process requires time, but the man's anxiety grows over the slow progress"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Crystals grow slowly"
+        }
+      }
+    },
+    "123": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Cooling process duration unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Apparatus will explode"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "The Maker",
+          "element": "Foreshadowing — reader knows outcome is benign but Maker feels anxiety over failure"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Apparatus cooling for two years"
+        }
+      }
+    },
+    "124": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "",
+          "element": "Financial situation dire"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Maker",
+          "element": "Dramatic irony — reader knows Maker is poor and desperate but Maker feels financial and existential dread"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "",
+          "element": "Out of money and hungry"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secret of diamonds at risk"
+        }
+      }
+    },
+    "125": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Diamond-making hardships revealed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Maker",
+          "element": "Foreshadowing confirmed — reader anticipates failure despite Maker's belief in success"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Telling all shifts in making diamonds"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Secret of diamonds exposed"
+        }
+      }
+    },
+    "126": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Secrets about his work exposed"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "127": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Work details revealed"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "128": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Job role disclosed"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "129": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "",
+          "element": "No work for a week"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Begging reveals poverty and vulnerability"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "The Maker",
+          "element": "Foreshadowing — reader knows the outcome is uncertain but feels the maker's desperation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "",
+          "element": "No work for a week"
+        }
+      }
+    },
+    "130": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Week described as good"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Week of hunger and deprivation"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Maker",
+          "element": "Dramatic irony — reader knows the outcome is benign but the maker feels the weight of poverty"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Week was terrible"
+        }
+      }
+    },
+    "131": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "",
+          "element": "Received sixpence"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Child gives money to survive"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "The Maker",
+          "element": "Pathetic fallacy — reader sees the moment as symbolic of the maker's struggle"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "",
+          "element": "Gets sixpence for food"
+        }
+      }
+    },
+    "132": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Vanity's unexpected value"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "133": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Fish-shops' smell unknown"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        }
+      }
+    },
+    "134": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Furnace red, hunger drives action"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "",
+          "element": "Pathetic fallacy — reader senses hunger-driven desperation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Hunger makes a fool of a man"
+        }
+      }
+    },
+    "135": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Fire extinguished — diamonds unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Diamonds imminent; secret exposed"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Maker",
+          "element": "Foreshadowing confirmed"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Diamonds found in fire"
+        }
+      }
+    },
+    "136": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Hot cylinder handled — outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Apparatus cooling; diamonds forming"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Maker",
+          "element": "Dramatic irony — reader knows outcome is positive but maker feels danger"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Hot cylinder being opened"
+        }
+      }
+    },
+    "137": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Diamonds discovered — quantity and value unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Diamonds discovered; escape impossible"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Maker",
+          "element": "Foreshadowing confirmed"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Multiple diamonds discovered"
+        }
+      }
+    },
+    "138": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The beggar",
+          "element": "Neighbour enters unexpectedly"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The man",
+          "element": "Neighbour enters drunk"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The begging-letter writer",
+          "element": "Dramatic irony — reader knows the man is drunk and likely to disrupt the lab but feels his intrusion as a threat"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The begging-letter writer",
+          "element": "Neighbour enters drunk"
+        }
+      }
+    },
+    "139": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The beggar",
+          "element": "Drunk state unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The man",
+          "element": "Drunk neighbour speaks"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The begging-letter writer",
+          "element": "Pathetic fallacy — reader senses the man's drunkenness as a sign of instability"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The begging-letter writer",
+          "element": "Drunk and unpredictable"
+        }
+      }
+    },
+    "140": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The beggar",
+          "element": "Unfamiliar word spoken"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The man",
+          "element": "Says 'Nerchist'"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The begging-letter writer",
+          "element": "Foreshadowing — reader knows the phrase 'Nerchist' may be a coded reference to the diamond-making process"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The begging-letter writer",
+          "element": "Says 'Nerchist' unexpectedly"
+        }
+      }
+    },
+    "141": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Drunk man's identity unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The beggar",
+          "element": "Beggar reveals drunkenness; reader knows he's been prying in room; desires to warn him but cannot"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Drunk man insults narrator"
+        }
+      }
+    },
+    "142": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Offensive insult revealed"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The beggar",
+          "element": "Beggar calls him a scoundrel; reader knows he's been spying; desires to stop him but cannot"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Drunk man curses loudly"
+        }
+      }
+    },
+    "143": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Reference to Father of Lies"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The beggar",
+          "element": "Beggar accused of lying; reader knows he's been spying; reader fears exposure and wants to intervene"
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Drunk man threatens with blasphemy"
+        }
+      }
+    },
+    "144": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Begging-Writer",
+          "element": "Police investigation begins"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Neighbour reveals secret"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the man is lying but feels his anxiety"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The beggar",
+          "element": "Beggar spies on him"
+        }
+      }
+    },
+    "145": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Narrator",
+          "element": "Secret exposed to authorities"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Realises secret exposed"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the secret is exposed but feels the man's panic"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The narrator",
+          "element": "Secret exposed"
+        }
+      }
+    },
+    "146": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Narrator",
+          "element": "Legal consequences uncertain"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Fate of secret revealed"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the man is in danger but feels his dread"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The narrator",
+          "element": "Arrest as anarchist"
+        }
+      }
+    },
+    "147": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Seizes neighbor — action unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Must hide diamonds, cannot warn him"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Foreshadowing confirmed"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "",
+          "element": "He threatens to expose secret"
+        }
+      }
+    },
+    "148": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Public exposure — outcome uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Narrator",
+          "element": "Public exposure imminent"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows the outcome is benign but narrator fears exposure"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Public exposure imminent"
+        }
+      }
+    },
+    "149": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Loss of diamonds — future unknown"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Cannot sell diamonds, trapped"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "Narrator",
+          "element": "Pathetic fallacy — narrator's anxiety reflects the world's judgment"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "He cannot sell diamonds"
+        }
+      }
+    },
+    "150": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Jewellers demand police"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Police will discover diamonds"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows diamonds exist but character fears exposure"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "",
+          "element": "Jewellers will call police"
+        }
+      }
+    },
+    "151": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Stolen goods receiver"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Stolen goods receiver refuses return"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the diamonds are real and hidden"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "",
+          "element": "Stolen goods receiver"
+        }
+      }
+    },
+    "152": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Diamonds without shelter"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Diamonds exposed to public"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Pathetic fallacy — reader sees diamonds as burden, character feels existential dread"
+        },
+        "t4": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "",
+          "element": "Diamonds without shelter"
+        }
+      }
+    },
+    "153": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Confidence revealed — unknown consequences"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Reader knows secret will be exposed; man fears exposure and loss of control"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Maker",
+          "element": "Dramatic irony — reader knows the diamonds are real but the maker fears exposure"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He reveals a secret to me"
+        }
+      }
+    },
+    "154": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Emotional intensity — unspoken motives"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Man desperate to keep secret; reader desires to warn him"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Maker",
+          "element": "Foreshadowing — reader anticipates the maker's vulnerability and desperation"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He expresses deep desire"
+        }
+      }
+    },
+    "155": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Gaze into eyes — hidden meaning"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Man vulnerable to betrayal; reader sees imminent danger"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Maker",
+          "element": "Pathetic fallacy — reader senses the maker's emotional instability"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "He stares into my eyes"
+        }
+      }
+    },
+    "156": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Buying diamond under circumstances"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Reader knows secret will be exposed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows the man has diamonds but narrator doubts purchase"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Buying a diamond is madness"
+        }
+      }
+    },
+    "157": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Carry hundreds of pounds"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Financial impossibility"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows narrator's financial state"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "No money carried about"
+        }
+      }
+    },
+    "158": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "Narrator",
+          "element": "Believe story of diamond maker"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "Narrator",
+          "element": "Belief in secret"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "Dramatic irony — reader knows outcome is benign but narrator remains uncertain"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Belief in the story"
+        }
+      }
+    },
+    "159": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Will buy diamonds"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "Reader knows diamonds exist; wants to warn narrator but cannot"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows he will reveal the diamonds but feels his anxiety over exposure"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Will he reveal the secret?"
+        }
+      }
+    },
+    "160": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Accusation of theft"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "Man",
+          "element": "Man fears exposure; reader wants to stop it"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the accusation is false but feels his panic at being accused"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Accusation of theft"
+        }
+      }
+    },
+    "161": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Police involvement"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "Man",
+          "element": "Man fears arrest; reader wants to intervene"
+        },
+        "t3": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "The Man",
+          "element": "Foreshadowing confirmed — reader knows the threat of police involvement is real and imminent"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Will he go to police?"
+        }
+      }
+    },
+    "162": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Will he be arrested?"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Police will discover secret"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the man is not a thief but fears exposure"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He claims he's not a thief"
+        }
+      }
+    },
+    "163": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Truth of identity unknown"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Secret will be exposed"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the man is not a thief but still feels his anxiety"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He is being trusted"
+        }
+      }
+    },
+    "164": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Card reveals secret"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Card reveals danger"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Foreshadowing — reader anticipates the man's future actions"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "He offers a card to leave"
+        }
+      }
+    },
+    "165": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Unresolved threat — action unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "Reader knows diamonds exist; cannot warn him to hide them"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the diamonds are real but the man fears exposure"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He offers a threat"
+        }
+      }
+    },
+    "166": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Appointment denied — future uncertain"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "Reader knows diamonds exist; cannot warn him to hide them"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows the man is vulnerable and at risk of arrest"
+        },
+        "t4": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": "No appointment needed"
+        }
+      }
+    },
+    "167": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Open invitation — outcome ambiguous"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "The Man",
+          "element": "Reader knows diamonds exist; cannot warn him to hide them"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Pathetic fallacy — reader senses the man's desperation and isolation"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He invites freely"
+        }
+      }
+    },
+    "168": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Receiver of diamonds"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He takes the card"
+        }
+      }
+    },
+    "169": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Appointment uncertain"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "He hesitates to come"
+        }
+      }
+    },
+    "170": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "His doubt reveals hidden fear"
+        },
+        "t2": {
+          "reader_level": 0,
+          "char_level": 0,
+          "character": "",
+          "element": ""
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows the outcome is benign but the man feels uncertainty"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "He doubts his fate"
+        }
+      }
+    },
+    "171": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Promise of repayment unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He promises repayment; reader knows secret will be exposed if revealed"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Maker",
+          "element": "Dramatic irony — reader knows he will eventually succeed but feels his anxiety over being exposed"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "The Man",
+          "element": "He promises to pay back"
+        }
+      }
+    },
+    "172": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Secret kept uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He asks for secret to be kept; reader knows disclosure would lead to arrest"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "The Maker",
+          "element": "Foreshadowing — reader knows secret will be revealed but maker fears exposure"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Secret might be exposed"
+        }
+      }
+    },
+    "173": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Escape imminent"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He warns reader to leave; reader knows danger of staying"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 5,
+          "character": "The Maker",
+          "element": "Pathetic fallacy — maker's urgency reflects reader's dread of discovery"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "He turns to leave"
+        }
+      }
+    },
+    "174": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Disappears into darkness"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "He will return with diamonds"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Foreshadowing — reader knows he will vanish but feels his anxiety"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "He disappears into darkness"
+        }
+      }
+    },
+    "175": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Final encounter lost"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "Narrator",
+          "element": "He may return with diamonds"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Dramatic irony — reader knows outcome is benign but feels his absence"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "The Man",
+          "element": "Final disappearance"
+        }
+      }
+    },
+    "176": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "The Man",
+          "element": "Unexplained letters arrive"
+        },
+        "t2": {
+          "reader_level": 5,
+          "char_level": 2,
+          "character": "Narrator",
+          "element": "He will reclaim diamonds"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "The Man",
+          "element": "Foreshadowing — reader anticipates letters as signs of continued presence"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Unexplained letters arrive"
+        }
+      }
+    },
+    "177": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Decides on course of action"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows diamonds exist; cannot warn character"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Foreshadowing — reader knows outcome is benign but suspects deception"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Reflecting on the man's fate"
+        }
+      }
+    },
+    "178": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Unexplained visit to narrator"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Character unaware of danger; reader sees threat"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Dramatic irony — reader knows visit is uneventful but feels tension over secret"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "He visits me unexpectedly"
+        }
+      }
+    },
+    "179": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "Child's description of man"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "",
+          "element": "Reader knows man is ill; character unaware of risk"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Pathetic fallacy — reader feels dread from description of man"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "The boy describes the man's appearance"
+        }
+      }
+    },
+    "180": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "No message left behind"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he left no message; desires to warn or intervene"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Dramatic irony — reader knows he left no message but suspects his fate"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "No message left behind"
+        }
+      }
+    },
+    "181": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "End of contact confirmed"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Finality of his disappearance; reader desires to act"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 3,
+          "character": "",
+          "element": "Foreshadowing — reader knows the end but feels unresolved tension"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "End of contact with him"
+        }
+      }
+    },
+    "182": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "His fate remains unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader wonders about his fate; desires to know or act"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 4,
+          "character": "",
+          "element": "Pathetic fallacy — reader feels anxiety over his uncertain fate"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "Uncertain fate of him"
+        }
+      }
+    },
+    "183": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 5,
+          "char_level": 5,
+          "character": "",
+          "element": "True identity unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows truth is hidden; desires to warn narrator but cannot"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome is benign but suspects deception"
+        },
+        "t4": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Did he make real diamonds?"
+        }
+      }
+    },
+    "184": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "",
+          "element": "Past opportunity lost"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he made diamonds; desires to intervene but cannot"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 3,
+          "character": "",
+          "element": "Foreshadowing — reader reflects on missed opportunity"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "I missed a life-changing opportunity"
+        }
+      }
+    },
+    "185": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 4,
+          "char_level": 2,
+          "character": "",
+          "element": "Diamonds lost or destroyed"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows diamonds exist; desires to save them but cannot"
+        },
+        "t3": {
+          "reader_level": 4,
+          "char_level": 4,
+          "character": "",
+          "element": "Foreshadowing — reader anticipates loss of diamonds"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "His diamonds may be lost"
+        }
+      }
+    },
+    "186": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 2,
+          "char_level": 2,
+          "character": "",
+          "element": "His current whereabouts unknown"
+        },
+        "t2": {
+          "reader_level": 3,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader knows he may sell diamonds"
+        },
+        "t3": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "Foreshadowing — reader knows he may still sell diamonds"
+        },
+        "t4": {
+          "reader_level": 2,
+          "char_level": 1,
+          "character": "",
+          "element": "He may still sell diamonds"
+        }
+      }
+    },
+    "187": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 3,
+          "char_level": 3,
+          "character": "",
+          "element": "His future emergence uncertain"
+        },
+        "t2": {
+          "reader_level": 4,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader fears he will be exposed"
+        },
+        "t3": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "Dramatic irony — reader knows outcome is benign but character may still be active"
+        },
+        "t4": {
+          "reader_level": 3,
+          "char_level": 2,
+          "character": "",
+          "element": "He may enter society"
+        }
+      }
+    },
+    "188": {
+      "reader_level": 0,
+      "char_level": 0,
+      "character": "",
+      "element": "",
+      "theories": {
+        "t1": {
+          "reader_level": 1,
+          "char_level": 1,
+          "character": "",
+          "element": "Past opportunity reconsidered"
+        },
+        "t2": {
+          "reader_level": 2,
+          "char_level": 0,
+          "character": "",
+          "element": "Reader regrets missed opportunity"
+        },
+        "t3": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Residual tension — reader reflects on missed opportunity"
+        },
+        "t4": {
+          "reader_level": 1,
+          "char_level": 0,
+          "character": "",
+          "element": "Risking five pounds"
+        }
+      }
+    }
+  }
+}

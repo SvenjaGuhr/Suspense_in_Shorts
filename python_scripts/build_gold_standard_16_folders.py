@@ -28,9 +28,9 @@ Usage
 -----
     pip install pandas openpyxl
     # all story folders below one root folder, one gold file per story:
-    python build_gold_standard.py --root-dir 16_suspense-annotated_short_stories --output-dir gold_standards
+    python build_gold_standard_16_folders.py --root-dir 16_suspense-annotated_short_stories --output-dir gold_standards_16_stories
     # a single story folder:
-    python build_gold_standard.py --input-dir 16_suspense-annotated_short_stories/Doyle_How_it_happened \
+    python build_gold_standard_16_folders.py --input-dir 16_suspense-annotated_short_stories/Doyle_How_it_happened \
         --output Doyle_How_it_happened_gold.xlsx
 """
 
@@ -185,13 +185,21 @@ def agreement_rows(theory, annotators, gold):
     return out
 
 
-def warn_duplicates(all_sheets):
-    """Flag annotator sheets with near-identical reader levels (possible copy errors)."""
+def warn_duplicates(all_sheets, min_nonzero=10):
+    """Flag same-theory annotator pairs that agree on (nearly) every sentence either of them marked as
+    suspenseful (possible copied sheet). Sentences both rated 0 are left out, so that two annotators who
+    independently mark almost nothing are not flagged."""
     for (k1, d1), (k2, d2) in itertools.combinations(all_sheets.items(), 2):
+        if k1[:2] != k2[:2]:
+            continue
         common = d1.index.intersection(d2.index)
-        same = (d1.loc[common, "reader"].fillna(-1) == d2.loc[common, "reader"].fillna(-1)).mean()
+        a, b = d1.loc[common, "reader"].fillna(0), d2.loc[common, "reader"].fillna(0)
+        mask = (a != 0) | (b != 0)
+        if mask.sum() < min_nonzero:
+            continue
+        same = (a[mask] == b[mask]).mean()
         if same >= DUPLICATE_WARN_THRESHOLD:
-            print(f"  ! {k1} and {k2} agree on {same:.0%} of reader levels: check for a copied sheet")
+            print(f"  ! {k1} and {k2} agree on {same:.0%} of {mask.sum()} suspenseful sentences: check for a copied sheet")
 
 
 # ── main ──────────────────────────────────────────────────────────────────

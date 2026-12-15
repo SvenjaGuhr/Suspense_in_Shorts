@@ -4,7 +4,7 @@
 
 This repository documents the annotation data, corpus preparation, and evaluation
 pipeline for the URAP project *Measuring Suspense in Fiction* at UC Berkeley
-(summer term 2026). It is the companion data-and-analysis repository to
+(spring, summer, and fall semesters of 2026). It is the companion data-and-analysis repository to
 [**SuspenseLens**](https://github.com/SvenjaGuhr/SuspenseLens), the browser-based
 annotation tool.
 

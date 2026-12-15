@@ -349,4 +349,4 @@ human gold-standard annotations in this repository.
 
 Released under the terms of the [LICENSE](LICENSE) file in this repository.
 
-*Part of the URAP project "Measuring Suspense in Fiction," UC Berkeley, summer 2026.*
+*Part of the URAP project "Measuring Suspense in Fiction," UC Berkeley, spring, summer, and fall semesters of 2026.*
